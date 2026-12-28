@@ -6,6 +6,8 @@ import { format } from 'date-fns';
 import { ArrowLeft, Clock, Calendar, Eye } from 'lucide-react';
 import authorAvatar from '@/assets/author.png';
 import { blogService, getAllBlogSlugs } from '@/lib/blogService';
+import { withRevisedContent } from '@/lib/blogContent';
+import { coverImage } from '@/lib/coverImage';
 import { JsonLd, breadcrumbSchema, blogPostingSchema } from '@/components/seo/JsonLd';
 import { pageMetadata, absoluteUrl, site } from '@/lib/site';
 import ReadingProgressBar from '@/components/blog/ReadingProgressBar';
@@ -19,7 +21,7 @@ export const dynamicParams = true;
 
 const getPost = cache(async (slug) => {
   const { data } = await blogService.getBlogBySlug(slug);
-  return data;
+  return withRevisedContent(data);
 });
 
 export async function generateStaticParams() {
@@ -66,6 +68,8 @@ export default async function BlogDetailPage({ params }) {
     : { data: [] };
 
   const formattedDate = blog.published_at ? format(new Date(blog.published_at), 'MMM d, yyyy') : '';
+  const updatedDate = blog.updated_at && blog.published_at && new Date(blog.updated_at) - new Date(blog.published_at) > 864e5
+    ? format(new Date(blog.updated_at), 'MMM d, yyyy') : '';
   const currentUrl = absoluteUrl(`/blog/${slug}`);
   const authorName = blog.author?.full_name || site.name;
 
@@ -105,6 +109,9 @@ export default async function BlogDetailPage({ params }) {
                 <Calendar size={14} /> {formattedDate}
               </time>
             )}
+            {updatedDate && (
+              <time dateTime={blog.updated_at} className="border-l border-outline-variant pl-6">Updated {updatedDate}</time>
+            )}
             {blog.reading_time_minutes && (
               <span className="flex items-center gap-1.5 border-l border-outline-variant pl-6">
                 <Clock size={14} /> {blog.reading_time_minutes} min read
@@ -120,7 +127,7 @@ export default async function BlogDetailPage({ params }) {
 
         {blog.cover_image_url && (
           <div className="w-full aspect-[21/9] md:aspect-[2.5/1] bg-surface-container border border-outline-variant mb-16 overflow-hidden">
-            <img src={blog.cover_image_url} alt={blog.title} fetchPriority="high" className="w-full h-full object-cover" />
+            <img src={coverImage(blog.cover_image_url, 1200)} srcSet={coverImage(blog.cover_image_url, 640) + ' 640w, ' + coverImage(blog.cover_image_url, 1200) + ' 1200w'} sizes="(max-width: 1200px) 100vw, 1200px" width={1200} height={480} alt="" fetchPriority="high" className="w-full h-full object-cover" />
           </div>
         )}
 

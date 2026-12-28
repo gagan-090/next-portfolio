@@ -28,11 +28,10 @@ for (const path of paths) {
   const title = decode(html.match(/<title>(.*?)<\/title>/s)?.[1]);
   const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1]);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1]?.replace(/\/$/, '');
-  const blog = path.startsWith('/blog/'); // titles and descriptions come from the CMS
   if (!title) fail(path, 'no title'); else unique('title', title, path);
-  if (!blog && title.length > 65) fail(path, `title is ${title.length} characters`);
+  if (title.length > 65) fail(path, `title is ${title.length} characters`);
   if (!description) fail(path, 'no description'); else unique('description', description, path);
-  if (!blog && (description.length < 70 || description.length > 160)) fail(path, `description is ${description.length} characters`);
+  if (description.length < 70 || description.length > 160) fail(path, `description is ${description.length} characters`);
   if (canonical !== (site + path).replace(/\/$/, '')) fail(path, `canonical is ${canonical}`);
   if (/<meta name="robots" content="[^"]*noindex/.test(html)) fail(path, 'noindex page in sitemap');
   const h1 = (html.match(/<h1[\s>]/g) || []).length;

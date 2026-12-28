@@ -1,4 +1,5 @@
 import { supabase } from './supabase';
+import { withRevision } from './blogRevisions';
 
 // Helper: fetch view counts for a list of blog IDs
 async function fetchViewCounts(blogIds) {
@@ -31,7 +32,7 @@ export const blogService = {
       let query = client()
         .from('blogs')
         .select(`
-          id, slug, title, excerpt, cover_image_url, reading_time_minutes, published_at,
+          id, slug, title, excerpt, cover_image_url, reading_time_minutes, published_at, updated_at,
           category:blog_categories!category_id(name, slug),
           author:blog_authors(full_name, avatar_url)
         `, { count: 'exact' })
@@ -42,14 +43,9 @@ export const blogService = {
         query = query.eq('category_slug', category);
       }
 
-      if (search) {
-        const safe = search.replace(/[%,()*]/g, ' ').trim();
-        if (safe) query = query.or(`title.ilike.%${safe}%,excerpt.ilike.%${safe}%`);
-      }
-
       const from = (page - 1) * limit;
-      const to = from + limit - 1;
-      query = query.range(from, to);
+      // Search runs on the revised titles below, so fetch every match of the category first.
+      query = search ? query.range(0, 199) : query.range(from, from + limit - 1);
 
       const { data, error, count } = await query;
       if (error) throw error;
@@ -58,9 +54,18 @@ export const blogService = {
       const blogIds = (data || []).map(b => b.id);
       const viewCounts = await fetchViewCounts(blogIds);
       const dataWithViews = (data || []).map(b => ({
-        ...b,
+        ...withRevision(b),
         view_count: viewCounts[b.id] || 0,
       }));
+
+      if (search) {
+        const words = search.toLowerCase().split(/\s+/).filter(Boolean);
+        const found = dataWithViews.filter((b) => {
+          const text = `${b.title} ${b.excerpt}`.toLowerCase();
+          return words.every((word) => text.includes(word));
+        });
+        return { data: found.slice(from, from + limit), count: found.length, error: null };
+      }
 
       return { data: dataWithViews, count, error: null };
     } catch (error) {
@@ -75,7 +80,7 @@ export const blogService = {
       const { data, error } = await client()
         .from('blogs')
         .select(`
-          id, slug, title, excerpt, cover_image_url, reading_time_minutes, published_at,
+          id, slug, title, excerpt, cover_image_url, reading_time_minutes, published_at, updated_at,
           category:blog_categories!category_id(name, slug),
           author:blog_authors(full_name, avatar_url)
         `)
@@ -89,7 +94,7 @@ export const blogService = {
       const blogIds = (data || []).map(b => b.id);
       const viewCounts = await fetchViewCounts(blogIds);
       const dataWithViews = (data || []).map(b => ({
-        ...b,
+        ...withRevision(b),
         view_count: viewCounts[b.id] || 0,
       }));
 
@@ -128,7 +133,7 @@ export const blogService = {
 
       return { 
         data: { 
-          ...data, 
+          ...withRevision(data),
           view_count: viewCount || 0,
           like_count: likeCount || 0
         }, 
@@ -206,7 +211,7 @@ export const blogService = {
     try {
       const { data, error } = await client()
         .from('blogs')
-        .select(`id, slug, title, excerpt, cover_image_url, reading_time_minutes, published_at, category:blog_categories!category_id(name, slug)`)
+        .select(`id, slug, title, excerpt, cover_image_url, reading_time_minutes, published_at, updated_at, category:blog_categories!category_id(name, slug)`)
         .eq('status', 'published')
         .eq('category_slug', categorySlug)
         .neq('slug', currentSlug)
@@ -217,7 +222,7 @@ export const blogService = {
       const blogIds = (data || []).map(b => b.id);
       const viewCounts = await fetchViewCounts(blogIds);
       const dataWithViews = (data || []).map(b => ({
-        ...b,
+        ...withRevision(b),
         view_count: viewCounts[b.id] || 0,
       }));
 
@@ -256,7 +261,7 @@ export async function getAllBlogSlugs() {
         .range(from, from + 999);
       if (error) throw error;
       if (!data?.length) break;
-      posts.push(...data);
+      posts.push(...data.map(withRevision));
       // Advance by actual rows returned: projects can configure a limit below 1,000.
       from += data.length;
     }

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Clock, Calendar, ArrowRight, Eye } from 'lucide-react';
 import { format } from 'date-fns';
+import { coverImage } from '@/lib/coverImage';
 
 const FeaturedBlogCard = ({ slug, title, excerpt, cover_image_url, reading_time_minutes, published_at, category, view_count }) => {
   const formattedDate = published_at
@@ -57,7 +58,7 @@ const FeaturedBlogCard = ({ slug, title, excerpt, cover_image_url, reading_time_
                 {reading_time_minutes} min read
               </span>
             )}
-            {view_count !== undefined && (
+            {view_count > 0 && (
               <span className="flex items-center gap-1.5 font-label-mono hidden sm:flex">
                 <Eye size={13} />
                 {(view_count || 0).toLocaleString()} views
@@ -79,7 +80,7 @@ const FeaturedBlogCard = ({ slug, title, excerpt, cover_image_url, reading_time_
         {cover_image_url ? (
           <img
             loading="lazy"
-            src={cover_image_url}
+            src={coverImage(cover_image_url, 800)}
             alt={title}
             className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
           />

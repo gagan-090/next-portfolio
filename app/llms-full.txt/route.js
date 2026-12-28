@@ -4,6 +4,7 @@ import { projectsData } from '@/data/projects';
 import { deliveredProjects } from '@/data/deliveredProjects';
 import { locationsData } from '@/data/locations';
 import { guidesData } from '@/data/guides';
+import { blogRevisions } from '@/data/blogRevisions';
 
 export const dynamic = 'force-static';
 
@@ -32,6 +33,8 @@ export function GET() {
     ...locationsData.map((l) => `- ${l.shortMarket}: ${SITE_URL}/hire/${l.slug}`),
     '', '## Buying guides',
     ...guidesData.map((g) => `- ${g.title}: ${SITE_URL}/guides/${g.slug}`),
+    '', '## Technical articles',
+    ...Object.entries(blogRevisions).map(([slug, b]) => `- ${b.title}: ${b.excerpt} (${SITE_URL}/blog/${slug})`),
   ];
   return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600' } });
 }

@@ -50,3 +50,11 @@ Third round, same day:
 4. Send one real test enquiry. Check that the row reaches `contact_messages` and that the email arrives.
 5. Run `npm run seo:indexnow` so Bing picks up the changes.
 6. Get links. Drafts are in `reports/off-site-kit.md`.
+
+## 28 December 2026: blog and crawling
+
+- All 11 blog posts were rewritten. Addresses are unchanged. Text is in `content/blog/<slug>.md`; titles and summaries are in `src/data/blogRevisions.js`.
+- To change one of these posts, edit those two files. If a post is edited in Supabase and its `updated_at` is later than the date in `blogRevisions.js`, the Supabase version is used instead.
+- Crawl stats (27 Sep to 26 Dec): 65,000 requests, 90% of them page-data copies (`?_rsc=`), mostly from the old city directory. HTML pages were 7%. `robots.txt` now blocks `?_rsc=`.
+- Google crawled heavily from about 11 October to early November, then almost stopped. Host status was healthy, so this was low demand, not a server fault.
+- After deploying: run `npm run seo:indexnow`, then request indexing for the React 19 and Flutter security posts.

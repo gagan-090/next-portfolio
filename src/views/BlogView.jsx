@@ -1,7 +1,8 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import Link from 'next/link';
+import { motion } from 'framer-motion';
 import { Search } from 'lucide-react';
 import { blogService } from '../lib/blogService';
 import FeaturedBlogCard from '../components/blog/FeaturedBlogCard';
@@ -68,11 +69,12 @@ const Blog = ({ initialBlogs = [], featuredBlogs = [], categories = [] }) => {
         {/* Header */}
         <motion.div initial="hidden" animate="visible" variants={fadeUp} className="mb-16">
           <h1 className="font-headline-lg text-[40px] md:text-headline-lg font-bold text-on-surface tracking-tighter mb-4">
-            Engineering{' '}
-            <span className="text-primary italic">Journal</span>.
+            App and web development,{' '}
+            <span className="text-primary italic">explained</span>.
           </h1>
           <p className="text-on-surface-variant text-body-lg max-w-2xl leading-relaxed">
-            Thoughts on software architecture, performance optimization, and building products that scale.
+            Practical answers on Flutter, React Native, React, databases and security, for developers and for people paying for software. Planning a project? Start with the{' '}
+            <Link href="/guides" className="text-primary underline underline-offset-4">buying guides</Link>.
           </p>
         </motion.div>
 

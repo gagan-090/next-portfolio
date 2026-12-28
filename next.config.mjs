@@ -19,6 +19,8 @@ const nextConfig = {
       { protocol: 'https', hostname: 'lh3.googleusercontent.com' },
     ],
   },
+  // Article text lives in content/blog and is read when a post is rendered.
+  outputFileTracingIncludes: { '/blog/[slug]': ['./content/blog/*.md'] },
   experimental: {
     optimizePackageImports: ['lucide-react', 'framer-motion', 'date-fns'],
   },
