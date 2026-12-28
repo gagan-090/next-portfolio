@@ -26,8 +26,8 @@ export const resume = {
     {
       ...experienceData[0],
       bullets: [
-        'Shipped TruckMitr, a production React Native logistics app on Google Play, for truck owners, drivers and business clients, with live GPS tracking, role-based auth and real-time FCM push notifications.',
-        'Built TMConnect, a Flutter CRM for telecallers and field agents, from scratch to cross-platform release in under 3 months, with role-based dashboards and smooth, consistent animations.',
+        'Main developer of TruckMitr, a React Native logistics app with 100K+ downloads and a 4.5 rating on Google Play, for truck owners, drivers and business clients, with live GPS tracking, role-based auth and real-time FCM push notifications.',
+        'Built TMConnect, a Flutter CRM and calling app for telecallers and field agents, from scratch to cross-platform release in under 3 months, with role-based dashboards and smooth, consistent animations.',
       ],
       dates: 'Oct 2025 – Present',
     },

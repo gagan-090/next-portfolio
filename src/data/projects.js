@@ -106,51 +106,53 @@ flowchart TD
     metaDescription: 'HashKart is a multi-vendor shopping app built in Flutter: product listings, cart, checkout and orders. Case study by Gagan Shukla.',
     title: 'HashKart',
     type: 'Flutter',
-    tags: ['Flutter', 'Full-Stack', 'Rust', 'PostgreSQL'],
-    description: 'End-to-end e-commerce solution with integrated payment gateways and real-time inventory management.',
-    longDescription: 'HashKart features high-resolution image rendering galleries, seamless razorpay checkout flows, and a blazing fast Rust-based analytics dashboard.',
+    tags: ['Flutter', 'Django REST', 'PostgreSQL', 'E-commerce'],
+    description: 'A multi-vendor shopping app with separate roles for admins, sellers and buyers.',
+    longDescription: 'HashKart is a multi-vendor shopping app. Buyers browse and order in a Flutter app, sellers manage their products, and admins oversee the marketplace through a Django REST backend.',
     image: hashkartHero,
     link: '#',
     github: 'https://github.com/gagan-090/HashKart_Main.git',
     featured: false,
-    problem: 'Traditional Node.js backends struggle with heavy analytical queries required by enterprise e-commerce dashboards.',
-    solution: 'Engineered a dual-stack solution: a fast Node.js transactional API and a blazing fast Rust microservice for heavy analytics.',
-    architecture: 'Microservices architecture with a mobile Flutter frontend, Node/Express API for transactions, Rust for data processing, and PostgreSQL.',
-    techStack: ['Flutter', 'Rust', 'Node.js', 'Express', 'PostgreSQL', 'Razorpay'],
+    problem: 'A marketplace has three kinds of user with different permissions, and all of them depend on the same orders and stock being correct.',
+    solution: 'One Flutter app backed by Django REST APIs, with admin, seller and buyer roles sharing a single PostgreSQL database.',
+    architecture: 'Flutter app, Django REST Framework APIs with JWT sign-in, and PostgreSQL.',
+    techStack: ['Flutter', 'Django REST', 'PostgreSQL', 'JWT'],
     results: 'Catalogue, checkout and order screens working together in one Flutter shopping app.',
-    challenges: 'Ensuring seamless cross-communication between the Rust microservice and the primary Node API.',
-    impact: 'Demonstrated full-stack architectural competence scaling from frontend UI to systems-level backend programming.',
-    ai_summary: 'HashKart is a full-stack e-commerce project by Gagan Shukla utilizing Flutter for the mobile app, Node.js for transactions, and a high-performance Rust backend for analytics.',
-    keyTakeaways: ['Microservices Architecture', 'Rust for high performance', 'End-to-end full stack development'],
+    challenges: 'Keeping permissions strict so that a seller can only ever see and change their own products and orders.',
+    impact: 'A working marketplace flow from product listing to order, built end to end.',
+    ai_summary: 'HashKart is a multi-vendor e-commerce app by Gagan Shukla, with a Flutter app, a Django REST backend, PostgreSQL and JWT sign-in, and separate admin, seller and buyer roles.',
+    keyTakeaways: ['Multi-vendor marketplace', 'Role-based access', 'Flutter with Django REST'],
     faqs: [
-      { q: 'Why use Rust in HashKart?', a: 'Rust was used as a microservice specifically to handle heavy analytical database queries faster than Node.js.' }
+      { q: 'What is HashKart built with?', a: 'The app is built in Flutter. The backend uses Django REST Framework with PostgreSQL and JWT sign-in.' }
     ],
     // System Design
     architectureImage: hashkartArch,
     animatedGraph: hashkartGraph,
-    systemDesignOverview: 'HashKart employs a hybrid microservices architecture to balance fast UI transactions with heavy data processing. The primary user interactions (cart operations, checkout) flow through a Node.js API to guarantee fast, stateless responses. However, heavy inventory calculations and dashboard analytics are offloaded via gRPC to a hyper-performant Rust microservice connected to a PostgreSQL Read Replica, eliminating bottlenecks on the main thread.',
+    systemDesignOverview: 'The Flutter app talks to Django REST APIs over HTTPS. Each request carries a JWT that identifies the user and their role, so admin, seller and buyer permissions are checked on the server. Orders, payments and vendor data are stored in PostgreSQL.',
     mermaidFlow: `
 flowchart TD
-    A[Mobile Client] -->|HTTPS| B[Node.js Transaction API]
-    A -->|Dashboards| C[Rust Analytics Engine]
-    B --> D[(PostgreSQL Master)]
-    C --> E[(PostgreSQL Replica)]
-    D -.->|Stream Replication| E
-    B --> F[Razorpay Gateway]
-    C -->|gRPC Sync| B
+    A[Flutter App] -->|HTTPS + JWT| B[Django REST API]
+    B --> C{Role check}
+    C --> D[Buyer: cart and orders]
+    C --> E[Seller: products and stock]
+    C --> F[Admin: marketplace]
+    D --> G[(PostgreSQL)]
+    E --> G
+    F --> G
     classDef default fill:#0A0A0A,stroke:#2563EB,stroke-width:2px,color:#fff;
-    classDef rust fill:#1A1A1A,stroke:#EF4444,stroke-width:2px,color:#fff;
-    class C rust;
 `
   },
   {
     id: 'truckmitr',
-    metaDescription: 'How the TruckMitr app connects Indian truck drivers with transporters: React Native, offline storage and live tracking. Case study by Gagan Shukla.',
+    metaDescription: 'TruckMitr connects Indian truck drivers with transporters and has 100K+ Google Play downloads. Case study by its main developer, Gagan Shukla.',
+    playStore: 'https://play.google.com/store/apps/details?id=com.truckmitr',
+    operatingSystem: 'Android',
+    publisher: 'TruckMitr Corporate Services Private Limited',
     title: 'TruckMitr',
     type: 'React Native',
     tags: ['React Native', 'Live: Play Store', 'Redux', 'SQLite'],
     description: 'A comprehensive, driver-focused digital platform designed to empower truck drivers and streamline logistics in India.',
-    longDescription: 'TruckMitr acts as a revolutionary bridge in the logistics industry, empowering drivers with digital profiles, training, and direct jobs while offering transporters and fleet owners an efficient, broker-free marketplace to find verified operators.',
+    longDescription: 'TruckMitr gives truck drivers a digital profile, training and direct job offers, and helps transporters and fleet owners find verified drivers without a broker.',
     image: truckmitrHero,
     link: '#',
     featured: false,
@@ -158,13 +160,14 @@ flowchart TD
     solution: 'Built a React Native mobile application that acts as a direct marketplace connecting verified truck drivers with fleet owners and transporters.',
     architecture: 'React Native frontend communicating via REST APIs to a central cloud server, utilizing offline-first SQLite caching for areas with poor connectivity.',
     techStack: ['React Native', 'Redux', 'SQLite', 'Google Maps API', 'REST API'],
-    results: 'Successfully deployed to the Play Store, enabling hundreds of drivers to create digital profiles and find broker-free loads.',
+    results: 'Live on Google Play with more than 100,000 downloads and a 4.5 rating from over 7,600 reviews (December 2026).',
     challenges: 'Building robust offline-first functionality because truck drivers frequently travel through zero-network zones.',
     impact: 'Digitized a previously offline-only sector, increasing driver take-home pay by eliminating middleman commissions.',
-    ai_summary: 'TruckMitr is a live React Native application developed by Gagan Shukla to connect truck drivers with transporters in India, featuring offline-first capabilities.',
+    ai_summary: 'TruckMitr is an Android app that connects truck drivers with transporters in India. It has more than 100,000 downloads and a 4.5 rating on Google Play (December 2026). Gagan Shukla is its main developer at TruckMitr Corporate Services, working in React Native with offline storage for areas without signal.',
     keyTakeaways: ['Offline-first mobile architecture', 'React Native production deployment', 'Location-based services'],
     faqs: [
-      { q: 'Is TruckMitr live?', a: 'Yes, TruckMitr is a production application available on the Google Play Store.' },
+      { q: 'What is TruckMitr?', a: 'TruckMitr is an Android app for Indian truck drivers and transporters, covering driver jobs, hiring, and nearby mechanics, dhabas and puncture shops. It has more than 100,000 downloads on Google Play.' },
+      { q: 'What did Gagan Shukla do on TruckMitr?', a: 'He joined TruckMitr Corporate Services in October 2025 and is the main developer of the existing app, working in React Native.' },
       { q: 'How does it handle poor networks?', a: 'It uses SQLite and local caching to provide offline-first capabilities.' }
     ],
     // System Design
@@ -186,12 +189,14 @@ flowchart TD
   {
     // Facts here match src/data/resume.js and experience.js. Keep all three in step.
     id: 'tmconnect',
-    metaDescription: 'TMConnect is a Flutter CRM for telecallers and field agents, built from scratch in under three months. Case study by Gagan Shukla.',
+    metaDescription: 'TMConnect is a Flutter CRM and calling app for TruckMitr telecallers and field agents, built in under three months. Case study by Gagan Shukla.',
+    playStore: 'https://play.google.com/store/apps/details?id=com.tmconnect',
+    publisher: 'TruckMitr Corporate Services Private Limited',
     title: 'TMConnect',
     type: 'Flutter',
     tags: ['Flutter', 'CRM', 'Telecalling', 'Field Sales'],
-    description: 'A Flutter CRM for telecallers and field agents, with separate dashboards for each role.',
-    longDescription: 'TMConnect gives telecallers and field agents one app for their daily work, and gives managers a view of what each team is doing.',
+    description: 'A Flutter CRM and calling app for telecallers and field agents, with separate dashboards for each role.',
+    longDescription: 'TMConnect gives TruckMitr telecallers and field agents one app for calls and customer records, and gives managers a view of what each team is doing.',
     image: TMConnectHero,
     link: '#',
     featured: false,
@@ -202,10 +207,10 @@ flowchart TD
     results: 'Built from scratch and released across platforms in under three months.',
     challenges: 'Keeping one codebase simple while three kinds of user see different things.',
     impact: 'Telecalling and field work recorded in the same system.',
-    ai_summary: 'TMConnect is a Flutter CRM app for telecallers and field agents, built from scratch by Gagan Shukla at TruckMitr and released across platforms in under three months. It gives each role its own dashboard.',
+    ai_summary: 'TMConnect is the internal CRM and calling app used by the TruckMitr team. Gagan Shukla built it from scratch in Flutter in under three months. It combines audio and video calls with separate dashboards for telecallers, field agents and managers.',
     keyTakeaways: ['Role-based dashboards', 'Telecalling and field sales', 'Built in under three months'],
     faqs: [
-      { q: 'What is TMConnect?', a: 'TMConnect is a CRM app for telecallers and field agents at TruckMitr. Gagan Shukla built it in Flutter.' },
+      { q: 'What is TMConnect?', a: 'TMConnect is an internal app for the TruckMitr team that combines a CRM with audio and video calling. Gagan Shukla built it in Flutter. Only TruckMitr staff can sign in.' },
       { q: 'How long did TMConnect take to build?', a: 'It went from scratch to a cross-platform release in under three months.' },
     ],
   },

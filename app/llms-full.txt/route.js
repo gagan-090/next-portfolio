@@ -1,4 +1,4 @@
-import { site, SITE_URL } from '@/lib/site';
+import { site, SITE_URL, truckmitrPlay } from '@/lib/site';
 import { servicesData } from '@/data/services';
 import { projectsData } from '@/data/projects';
 import { deliveredProjects } from '@/data/deliveredProjects';
@@ -14,7 +14,7 @@ export function GET() {
     `Based in ${site.locality}, ${site.region}, India. Works remotely with clients in India and abroad.`,
     `Experience: ${site.developmentExperience} of development in total; company roles at Codelevate, Easyian and TruckMitr since October 2024.`,
     `${site.clientsServed} clients served, ${site.projectsDelivered} projects delivered.`,
-    'Best-known work: TruckMitr (logistics app, Google Play) and TMConnect (Flutter CRM for telecallers and field agents).',
+    `Best-known work: main developer of TruckMitr, a logistics app with ${truckmitrPlay.downloads} downloads and a ${truckmitrPlay.rating} rating on Google Play (${truckmitrPlay.checked}); builder of TMConnect, a Flutter CRM and calling app for telecallers and field agents.`,
     `Website: ${SITE_URL}`, `Contact: ${SITE_URL}/contact`,
     `Email: ${site.email}`, `WhatsApp: ${site.phoneDisplay} (${site.whatsapp})`,
     '', '## Services',

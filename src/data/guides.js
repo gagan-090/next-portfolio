@@ -544,7 +544,7 @@ export const guidesData = [
         "a": "Choose offline support around the actual tasks and connectivity conditions. Define local data, queued actions, retry rules and conflict handling; some features still require a network connection."
       }
     ],
-    "intro": "Before asking for a quote on a logistics app, write down one complete trip: who creates it, who drives it, what proves the delivery and what happens when something goes wrong. This checklist, based on my work on the TruckMitr app and TMConnect CRM, covers the decisions that change the cost most.",
+    "intro": "Before asking for a quote on a logistics app, write down one complete trip: who creates it, who drives it, what proves the delivery and what happens when something goes wrong. This checklist, based on my work on the TruckMitr and TMConnect apps, covers the decisions that change the cost most.",
     "updated": "2026-12-28"
   },
   {
@@ -905,7 +905,7 @@ export const guidesData = [
           },
           {
             "type": "p",
-            "text": "I built TruckMitr and an HRMS app in React Native, and AURA, GlowCart, HashKart and TMConnect in Flutter. This is how I explain the choice to clients."
+            "text": "I am the main developer of TruckMitr and built an HRMS app, both in React Native, and AURA, GlowCart, HashKart and TMConnect in Flutter. This is how I explain the choice to clients."
           }
         ]
       },

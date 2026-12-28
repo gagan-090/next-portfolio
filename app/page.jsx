@@ -19,7 +19,7 @@ export const metadata = {
 };
 
 const homeFaqs = [
-  { q: 'What does Gagan Shukla build?', a: 'Mobile apps, logistics and driver apps, CRMs, HR and business software, websites and SaaS products. TruckMitr, a logistics app on Google Play, and TMConnect, a CRM for calling and field teams, are good examples of the work.' },
+  { q: 'What does Gagan Shukla build?', a: 'Mobile apps, logistics and driver apps, CRMs, HR and business software, websites and SaaS products. He is the main developer of TruckMitr, a logistics app with over 100,000 Google Play downloads, and built TMConnect, a CRM and calling app for its field and calling teams.' },
   { q: 'How much experience do you have?', a: 'More than four years of development experience in total, including company roles at Codelevate, Easyian and TruckMitr since October 2024. I have served 28+ clients and delivered 20+ projects.' },
   { q: 'How much will my project cost?', a: 'It depends on the user roles, the integrations and how much must work offline. Send a short brief and you get a written price with the build and the running costs listed separately. The cost guide shows what buyers have budgeted for similar apps.' },
   { q: 'Do you work with clients outside India?', a: 'Yes. I work with clients in India and abroad from Noida. Each country page shows the hours we would share, for example the whole morning with the UK and almost the full day with the UAE.' },

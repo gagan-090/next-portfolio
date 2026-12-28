@@ -52,6 +52,15 @@ export const site = {
   ],
 };
 
+// Checked on Google Play on 28 December 2026. Update the numbers and the date together.
+export const truckmitrPlay = {
+  url: 'https://play.google.com/store/apps/details?id=com.truckmitr',
+  downloads: '100K+',
+  rating: '4.5',
+  reviews: '7,600+',
+  checked: 'December 2026',
+};
+
 export const absoluteUrl = (path = '/') => `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`;
 
 /**

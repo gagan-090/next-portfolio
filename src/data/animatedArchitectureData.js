@@ -31,21 +31,15 @@ export const glowcartGraph = {
 
 export const hashkartGraph = {
   nodes: [
-    { id: 'client', label: 'Flutter UI', icon: 'smartphone', x: 15, y: 50 },
-    { id: 'node', label: 'Node API', icon: 'api', x: 45, y: 25 },
-    { id: 'rust', label: 'Rust Engine', icon: 'settings_b_roll', x: 45, y: 75 },
-    { id: 'master', label: 'PG Master', icon: 'database', x: 75, y: 25 },
-    { id: 'replica', label: 'PG Replica', icon: 'dataset', x: 75, y: 75 },
-    { id: 'payment', label: 'Razorpay', icon: 'payments', x: 90, y: 50 }
+    { id: 'client', label: 'Flutter App', icon: 'smartphone', x: 15, y: 50 },
+    { id: 'api', label: 'Django REST', icon: 'api', x: 48, y: 50 },
+    { id: 'auth', label: 'JWT Roles', icon: 'verified_user', x: 82, y: 25 },
+    { id: 'db', label: 'PostgreSQL', icon: 'database', x: 82, y: 75 }
   ],
   edges: [
-    { source: 'client', target: 'node' },
-    { source: 'client', target: 'rust' },
-    { source: 'node', target: 'master' },
-    { source: 'rust', target: 'replica' },
-    { source: 'master', target: 'replica' },
-    { source: 'node', target: 'payment' },
-    { source: 'rust', target: 'node' }
+    { source: 'client', target: 'api' },
+    { source: 'api', target: 'auth' },
+    { source: 'api', target: 'db' }
   ]
 };
 

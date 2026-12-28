@@ -35,7 +35,7 @@ export const servicesData = [
     "icon": "local_shipping",
     "headline": "Driver apps, dispatch dashboards and fleet workflows that keep working when the signal drops.",
     "metaTitle": "Logistics & Driver App Developer | Gagan Shukla",
-    "metaDescription": "Driver apps, dispatch dashboards and fleet software from the developer who built the TruckMitr app. Offline trips, GPS, proof of delivery and CRM links.",
+    "metaDescription": "Driver apps, dispatch dashboards and fleet software from the main developer of the TruckMitr app. Offline trips, GPS and proof of delivery.",
     "keywords": [
       "logistics app developer",
       "freelance logistics software developer",
@@ -44,7 +44,7 @@ export const servicesData = [
       "truck booking app development",
       "logistics CRM development"
     ],
-    "intro": "I build driver apps, dispatch dashboards and transport CRMs for logistics companies. I developed the TruckMitr app for Indian truck drivers and transporters, and the TMConnect CRM its field and calling teams use, so I know what happens to a trip record when the phone loses signal halfway down a highway.",
+    "intro": "I build driver apps, dispatch dashboards and transport CRMs for logistics companies. I am the main developer of TruckMitr, an app for Indian truck drivers and transporters with over 100,000 Google Play downloads, so I know what happens to a trip record when the phone loses signal halfway down a highway.",
     "problems": [
       "Drivers and field staff work in areas where mobile connectivity is unreliable.",
       "Jobs, driver records and follow-ups are split across calls, messages and spreadsheets.",
@@ -107,7 +107,7 @@ export const servicesData = [
     "faqs": [
       {
         "q": "Who can build a logistics app for my transport company?",
-        "a": "I am a freelance developer who has built and shipped TruckMitr, a logistics app on Google Play for truck drivers and transporters. I build driver apps, dispatch dashboards and transport CRMs for companies in India and abroad."
+        "a": "I am a freelance developer and the main developer of TruckMitr, a logistics app for truck drivers and transporters with over 100,000 downloads on Google Play. I build driver apps, dispatch dashboards and transport CRMs for companies in India and abroad."
       },
       {
         "q": "What should the first version of a logistics app include?",
@@ -567,7 +567,7 @@ export const servicesData = [
       "Sales CRM Developer",
       "Telecaller CRM App"
     ],
-    "intro": "I build CRMs for teams that sell by phone and in the field. I built TMConnect, a Flutter CRM for telecallers and field agents, so the starting point is always the person making sixty calls a day. If logging a call takes longer than making one, the data will be wrong by the end of the week.",
+    "intro": "I build CRMs for teams that sell by phone and in the field. I built TMConnect, a Flutter CRM and calling app for telecallers and field agents, so the starting point is always the person making sixty calls a day. If logging a call takes longer than making one, the data will be wrong by the end of the week.",
     "problems": [
       "Leads are scattered across WhatsApp, Excel sheets and notebooks, and follow-ups get missed.",
       "Per-user pricing on Salesforce, Zoho or HubSpot is growing faster than your team.",
@@ -625,7 +625,7 @@ export const servicesData = [
       },
       {
         "q": "Can you build a CRM app for telecallers?",
-        "a": "Yes. TMConnect is a CRM I built for telecallers and field agents, with separate dashboards by role. A calling screen needs a queue, one-tap outcomes and automatic follow-up dates more than it needs extra fields."
+        "a": "Yes. I built TMConnect, a CRM and calling app for TruckMitr’s telecallers and field agents, with separate dashboards by role. A calling screen needs a queue, one-tap outcomes and automatic follow-up dates more than it needs extra fields."
       },
       {
         "q": "Can you move our data from Excel or another CRM?",

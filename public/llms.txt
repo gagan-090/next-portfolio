@@ -1,6 +1,6 @@
 # Gagan Shukla — Freelance App Developer
 
-> Gagan Shukla is a freelance app developer in Noida, India. He built the TruckMitr logistics app and the TMConnect CRM, and makes mobile apps (Flutter, React Native, Kotlin), websites (Next.js), CRMs and business software for clients in India and abroad. 4+ years of development experience in total, 28+ clients served, 20+ projects delivered.
+> Gagan Shukla is a freelance app developer in Noida, India. He is the main developer of TruckMitr, a logistics app with 100K+ downloads and a 4.5 rating on Google Play (December 2026), and built the TMConnect CRM and calling app. He makes mobile apps (Flutter, React Native, Kotlin), websites (Next.js), CRMs and business software for clients in India and abroad. 4+ years of development experience in total, 28+ clients served, 20+ projects delivered.
 
 - Website: https://www.gaganshukla.in
 - Contact: https://www.gaganshukla.in/contact
@@ -23,10 +23,10 @@
 - [AI chatbots and automation](https://www.gaganshukla.in/services/ai-chatbot-automation)
 
 ## Work
-- [TruckMitr](https://www.gaganshukla.in/projects/truckmitr): React Native logistics app for truck drivers and transporters, on Google Play
-- [TMConnect](https://www.gaganshukla.in/projects/tmconnect): Flutter CRM for telecallers and field agents, built in under three months
+- [TruckMitr](https://www.gaganshukla.in/projects/truckmitr): React Native logistics app for truck drivers and transporters. 100K+ downloads on Google Play. Gagan is the main developer
+- [TMConnect](https://www.gaganshukla.in/projects/tmconnect): Flutter CRM and calling app for TruckMitr's telecallers and field agents, built in under three months
 - [HRMS & CRM](https://www.gaganshukla.in/projects/hrms-crm): React Native employee app
-- [HashKart](https://www.gaganshukla.in/projects/hashkart): multi-vendor shopping app in Flutter
+- [HashKart](https://www.gaganshukla.in/projects/hashkart): multi-vendor shopping app in Flutter with a Django REST backend
 - [VRC Mobility](https://www.gaganshukla.in/projects/vrc-mobility): logistics website
 - [Bid Management System](https://www.gaganshukla.in/projects/bid-management-system)
 

@@ -48,7 +48,7 @@ export const About = () => {
     {
       year: 'Oct 2025',
       title: 'TruckMitr',
-      description: 'Shipped the TruckMitr logistics app to the Play Store and built the TMConnect field-agent CRM from scratch, delivering live GPS tracking, role-based access and real-time notifications.'
+      description: 'Main developer of the TruckMitr logistics app, which has passed 100,000 downloads on Google Play, and builder of the TMConnect CRM and calling app, delivering live GPS tracking, role-based access and real-time notifications.'
     }
   ];
 
@@ -68,7 +68,7 @@ export const About = () => {
             <h1 className="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 text-on-surface leading-tight break-words">About Me</h1>
             <div className="hairline-h w-24 mb-8"></div>
             <p className="font-body-main text-body-main max-w-lg mb-8 text-on-surface-variant leading-relaxed">
-              <strong>Who I am:</strong> I am Gagan Shukla, a freelance app developer based in Noida, India, with 4+ years of development experience. I built the TruckMitr logistics app and the TMConnect CRM, and I make mobile apps, websites and business software for clients in India and abroad.
+              <strong>Who I am:</strong> I am Gagan Shukla, a freelance app developer based in Noida, India, with 4+ years of development experience. I am the main developer of the TruckMitr logistics app, built the TMConnect CRM and calling app, and make mobile apps, websites and business software for clients in India and abroad.
             </p>
             <p className="font-body-main text-body-main max-w-lg mb-8 text-on-surface-variant leading-relaxed">
               <strong>Core expertise:</strong> Cross-platform apps in Flutter and React Native, web apps in Next.js and React, and Node.js / Supabase / PostgreSQL backends. I specialise in offline-first sync, real-time features, role-based business software and polished UI.

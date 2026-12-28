@@ -29,6 +29,13 @@ Second round, same day:
 - Text on the site can be selected and copied. Home page sections use real headings.
 - RSS feed at `/feed.xml`, and IndexNow for Bing.
 
+Third round, same day:
+
+- TruckMitr's public Google Play numbers are on the home page and case study, with Gagan's role stated (main developer of an existing app).
+- TMConnect is described as a CRM and calling app, which fits its Google Play listing. HashKart's backend is Django REST everywhere.
+- Search Console: sitemap resubmitted. Indexing requested for `/`, `/projects`, `/contact`, `/about`, `/projects/truckmitr`, `/services/mobile-app-development`, `/services/web-development`, `/hire/usa` and `/hire/delhi-ncr`.
+- Still to request after the next deploy: the four new guides and `/projects/tmconnect`.
+
 ## Rules to keep
 
 - One page per real topic. Never publish a page made by swapping a city or country name.

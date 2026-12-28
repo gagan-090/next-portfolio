@@ -228,7 +228,7 @@ export const locationsData = [
     metaDescription: 'Freelance app and software developer in Noida for businesses across Delhi NCR and India: logistics apps, CRM, HRMS, websites and billing.',
     keywords: ['app developer Noida', 'logistics app developer Noida', 'freelance developer Delhi NCR', 'software developer Gurugram'],
     h1: 'Freelance app developer in Noida and Delhi NCR',
-    intro: 'I am a freelance app and software developer based in Noida, working with businesses in Delhi, Gurugram, Ghaziabad, Faridabad and across India. I have built the TruckMitr logistics app and the TMConnect telecalling CRM, so transport, field sales and office-to-field workflows are familiar ground.',
+    intro: 'I am a freelance app and software developer based in Noida, working with businesses in Delhi, Gurugram, Ghaziabad, Faridabad and across India. I am the main developer of the TruckMitr logistics app and built the TMConnect telecalling CRM, so transport, field sales and office-to-field workflows are familiar ground.',
     sections: [
       {
         heading: 'Transport and logistics in India',

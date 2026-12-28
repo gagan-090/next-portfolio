@@ -24,7 +24,7 @@ export const personSchema = () => ({
   jobTitle: site.jobTitle,
   description: site.description,
   // Several developers share this name, so say which one this is.
-  disambiguatingDescription: 'App developer in Noida, India, who built the TruckMitr logistics app and the TMConnect CRM; B.Tech, Amity University Raipur, 2025.',
+  disambiguatingDescription: 'App developer in Noida, India, main developer of the TruckMitr logistics app and builder of the TMConnect CRM and calling app; B.Tech, Amity University Raipur, 2025.',
   url: SITE_URL,
   image: absoluteUrl(authorPhoto.src),
   email: `mailto:${site.email}`,
@@ -160,9 +160,11 @@ export const projectSchema = (project) => ({
   name: project.title,
   description: project.ai_summary || project.description,
   url: absoluteUrl(`/projects/${project.id}`),
+  ...(project.playStore ? { installUrl: project.playStore, sameAs: project.playStore } : {}),
   applicationCategory: project.category || 'BusinessApplication',
-  operatingSystem: 'Android, iOS',
-  author: personRef,
+  operatingSystem: project.operatingSystem || 'Android, iOS',
+  // On company apps Gagan is a contributor, not the publisher.
+  ...(project.publisher ? { publisher: { '@type': 'Organization', name: project.publisher }, contributor: personRef } : { author: personRef }),
   keywords: (project.techStack || project.tags || []).join(', '),
   ...(project.github ? { codeRepository: project.github } : {}),
 });

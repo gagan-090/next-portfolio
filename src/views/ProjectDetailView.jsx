@@ -7,6 +7,7 @@ import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { projectsData } from '../data/projects';
 import SystemDesign from '../components/projects/SystemDesign';
+import TruckMitrProof from '../components/projects/TruckMitrProof';
 
 // Import AURA local images
 import auraHero from '../assets/Aura/home.jpeg';
@@ -469,7 +470,7 @@ const HashKartDetail = ({ projectInfo }) => (
     <CaseStudyHeader
       num="Case Study 03"
       title={"HashKart:\nE-Commerce Solution"}
-      subtitle="High-performance e-commerce engine with Razorpay and a reactive Rust-based backend analytics core."
+      subtitle="A multi-vendor shopping app in Flutter with a Django REST backend."
       heroSrc={hashkartHero}
       heroAlt="HashKart Showcase Mockup"
       githubUrl="https://github.com/gagan-090/HashKart_Main.git"
@@ -478,12 +479,12 @@ const HashKartDetail = ({ projectInfo }) => (
       { label: 'Role', value: 'Lead Mobile Architect' },
       { label: 'Duration', value: '4 Months' },
       { label: 'Platforms', value: 'iOS & Android' },
-      { label: 'Key Tech', value: 'Flutter, Rust, Razorpay SDK' },
+      { label: 'Key Tech', value: 'Flutter, Django REST, PostgreSQL' },
     ]} />
     <BriefSection
       heading="Full-Stack E-Commerce Engine"
-      lead="HashKart was built to deliver lightning-fast item browsing and instant Razorpay transactions for retail buyers."
-      body="Modern digital shoppers expect seamless rendering and immediate checkout confirmation. HashKart fulfills this expectation through a high-performance rendering stack. It supports real-time multi-resolution image rendering galleries, seamless checkout configurations via Razorpay API integrations, and robust real-time synchronization with a blazing fast Rust-based analytics inventory backend."
+      lead="One marketplace, three kinds of user: admin, seller and buyer."
+      body="Buyers browse, add to cart and order. Sellers manage their own products and see their own orders. Admins oversee the marketplace. All three work from the same data through Django REST APIs, with permissions checked on the server for every request."
     />
 
     <InterfaceShowcase
@@ -491,19 +492,19 @@ const HashKartDetail = ({ projectInfo }) => (
       phones={[
         { src: hashkartHero, alt: 'HashKart Product Listing', label: '1. Main Marketplace Feed' },
         { src: hashkartImg1, alt: 'HashKart Item Carousel', label: '2. Product Showcase' },
-        { src: hashkartImg2, alt: 'HashKart Razorpay Checkout', label: '3. Razorpay Payment Gateway' },
+        { src: hashkartImg2, alt: 'HashKart checkout', label: '3. Checkout' },
         { src: hashkartImg3, alt: 'HashKart Order Confirmation', label: '4. Order Summary Hub' },
       ]}
     />
 
     <FeatureWithPhone
-      heading="Scalable Inventory Sync"
-      lead="Engineered to support heavy traffic spikes without latency bottlenecks."
+      heading="One source for stock and orders"
+      lead="Sellers and buyers see the same stock."
       bullets={[
-        { icon: 'electric_bolt', title: 'Rust Backend Core', desc: 'Blazing fast inventory checks and instant cart state calculations handled by compiled Rust threads.' },
+        { icon: 'verified_user', title: 'Role-based access', desc: 'Admin, seller and buyer permissions are checked by the Django backend using JWT sign-in.' },
       ]}
       phoneSrc={hashkartImg4}
-      phoneAlt="HashKart Tech Stack"
+      phoneAlt="HashKart app screen"
       phoneLabel="5. Stock Inventory Sandbox"
     />
 
@@ -524,11 +525,13 @@ const TruckMitrDetail = ({ projectInfo }) => (
       techType="React Native"
     />
     <StatsRow stats={[
-      { label: 'Role', value: 'Lead App Developer' },
-      { label: 'Duration', value: '5 Months' },
-      { label: 'Platforms', value: 'Android & Web' },
+      { label: 'Role', value: 'Main Developer' },
+      { label: 'Since', value: 'October 2025' },
+      { label: 'Platform', value: 'Android' },
       { label: 'Key Tech', value: 'React Native, Redux, SQLite' },
     ]} />
+
+    <TruckMitrProof caseStudyLink={false} />
 
     {/* Challenge & Solution Bento */}
     <section className="max-w-[1200px] mx-auto px-gutter py-12 md:py-[80px]">
@@ -548,7 +551,7 @@ const TruckMitrDetail = ({ projectInfo }) => (
           </div>
           <h2 className="font-headline-md text-xl md:text-[2.5rem] font-bold mb-3 md:mb-4 text-on-surface leading-tight">Driver-Centric Platform</h2>
           <p className="font-body-main text-sm md:text-base text-on-surface-variant leading-relaxed">
-            We built a comprehensive driver-focused ecosystem. It provides drivers with verified jobs, digital professional identities, training resources, and welfare access, while connecting them directly to transporters and fleet owners.
+            TruckMitr is built around the driver. It provides drivers with verified jobs, digital professional identities, training resources, and welfare access, while connecting them directly to transporters and fleet owners.
           </p>
         </div>
       </motion.div>
@@ -586,8 +589,8 @@ const TMConnectDetail = () => (
   <motion.div initial="hidden" animate="visible" variants={staggerContainer} className="w-full">
     <CaseStudyHeader
       num="Case Study 05"
-      title={"TMConnect:\nCRM for Calling & Field Teams"}
-      subtitle="A Flutter CRM that gives telecallers, field agents and managers each the screen they need."
+      title={"TMConnect:\nCRM & Calling App"}
+      subtitle="A Flutter app that puts calls and customer records in one place for telecallers, field agents and managers."
       techType="Flutter"
     />
     <StatsRow stats={[
@@ -602,7 +605,7 @@ const TMConnectDetail = () => (
       body="A telecaller needs the next number and a quick way to log what was said. A field agent needs today’s visits. A manager needs to see progress without asking anyone for a report. TMConnect was built from scratch around those three jobs, with role-based dashboards that show each person only what is relevant to them."
     >
       <FeatureCards cols={2} cards={[
-        { icon: 'support_agent', title: 'For telecallers', desc: 'A working list and call outcomes, without moving between spreadsheets and chat.' },
+        { icon: 'support_agent', title: 'For telecallers', desc: 'Audio and video calls and call outcomes in the same app.' },
         { icon: 'group', title: 'For field agents and managers', desc: 'Separate dashboards by role, so access and screens match the job.' },
       ]} />
     </BriefSection>

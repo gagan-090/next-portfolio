@@ -18,6 +18,7 @@ import { FeaturedProject } from '../components/ui/FeaturedProject';
 import { fadeUp, fadeIn, staggerContainer, staggerContainerSlow, blurIn } from '../utils/animations';
 import { format } from 'date-fns';
 import DeliveredWork from '@/components/projects/DeliveredWork';
+import TruckMitrProof from '@/components/projects/TruckMitrProof';
 import { site } from '@/lib/site';
 
 // Tech stack items
@@ -93,7 +94,7 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
               >
-                I build the app your drivers, field staff or customers use every day, and the dashboard your office runs on. I made the TruckMitr logistics app and the TMConnect CRM, and I work with clients worldwide from Noida, India.
+                I build the app your drivers, field staff or customers use every day, and the dashboard your office runs on. I am the main developer of TruckMitr, a logistics app with over 100,000 downloads, and I work with clients worldwide from Noida, India.
               </motion.p>
 
               <p className="font-body-main text-sm text-on-surface-variant mb-6">
@@ -154,6 +155,7 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
       {/* SECTION 2 — MARQUEE TICKER                              */}
       {/* ════════════════════════════════════════════════════════ */}
       <MarqueeTicker />
+      <TruckMitrProof />
       <DeliveredWork />
 
       {/* ════════════════════════════════════════════════════════ */}

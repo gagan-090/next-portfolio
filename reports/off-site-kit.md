@@ -5,7 +5,7 @@ Search Console shows 0 external links to gaganshukla.in. That is now the biggest
 ## 1. LinkedIn (15 minutes)
 
 **Headline**
-App developer for logistics and field teams | Flutter, React Native, Next.js | Built TruckMitr and TMConnect
+App developer for logistics and field teams | Flutter, React Native, Next.js | Main developer of TruckMitr (100K+ downloads)
 
 **Website field and Featured section**
 - https://www.gaganshukla.in
@@ -15,7 +15,7 @@ App developer for logistics and field teams | Flutter, React Native, Next.js | B
 **About**
 I build apps for people who do not sit at a desk: truck drivers, field agents, telecallers and site teams.
 
-I developed TruckMitr, a logistics app on Google Play, and TMConnect, a CRM for calling and field teams. I also build websites, HR and business software.
+I am the main developer of TruckMitr, a logistics app with over 100,000 downloads on Google Play, and I built TMConnect, a CRM and calling app for its field teams. I also build websites, HR and business software.
 
 If you run a transport or field business and too much of it lives in WhatsApp and Excel, tell me about the one process that causes the most trouble: https://www.gaganshukla.in/contact
 
@@ -28,8 +28,8 @@ Create a public repo named `gagan-090` and paste this into its README. Also set 
 
 App developer in Noida, India. Flutter, React Native, Kotlin and Next.js.
 
-- Built [TruckMitr](https://www.gaganshukla.in/projects/truckmitr), a logistics app for truck drivers and transporters
-- Built [TMConnect](https://www.gaganshukla.in/projects/tmconnect), a CRM for telecallers and field agents
+- Main developer of [TruckMitr](https://www.gaganshukla.in/projects/truckmitr), a logistics app for truck drivers and transporters with 100K+ downloads
+- Built [TMConnect](https://www.gaganshukla.in/projects/tmconnect), a CRM and calling app for telecallers and field agents
 - Writing about [offline driver apps](https://www.gaganshukla.in/guides/offline-driver-app) and [proof of delivery](https://www.gaganshukla.in/guides/proof-of-delivery-app)
 
 Work with me: [gaganshukla.in](https://www.gaganshukla.in)
@@ -48,7 +48,7 @@ Start with vrcmobility.in, since you control it. Use a plain "Website by Gagan S
 **Post A: offline apps**
 A truck driver marks a delivery as done. No signal. The app shows an error, so he taps again, then gives up and calls the office.
 
-Building TruckMitr taught me to save everything on the phone first and send it later. The driver never waits for the network.
+Working on TruckMitr taught me to save everything on the phone first and send it later. The driver never waits for the network.
 
 Three things that made the difference:
 1. Store two times: when he tapped, and when the server heard about it.
