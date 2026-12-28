@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -69,7 +70,7 @@ export const Navbar = () => {
             className="hidden md:inline-flex items-center gap-2 bg-[#0A0A0A] text-white px-5 py-2 font-label-mono text-[11px] uppercase tracking-widest font-bold hover:bg-[#2563EB] transition-colors duration-200"
           >
             Get a Quote
-            <span className="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_forward</span>
+            <Icon name="arrow_forward" className="text-[14px]" />
           </Link>
 
           {/* Hamburger Menu Icon */}

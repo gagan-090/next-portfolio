@@ -15,12 +15,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { projectId } = await params;
   const delivered = getDeliveredProject(projectId);
-  if (delivered) return pageMetadata({ title: `${delivered.title} — ${delivered.category}`, description: delivered.description, path: `/projects/${projectId}` });
+  if (delivered) return pageMetadata({ title: `${delivered.title}: ${delivered.category} | Gagan Shukla`, description: delivered.description, path: `/projects/${projectId}` });
   const project = projectsData.find((p) => p.id === projectId);
   if (!project) return {};
   return pageMetadata({
-    title: `${project.title} — ${project.type} Case Study`,
-    description: project.ai_summary || project.description,
+    title: `${project.title}: ${project.type} Case Study | Gagan Shukla`,
+    description: project.metaDescription || project.description,
     path: `/projects/${project.id}`,
     keywords: [project.title, ...project.tags, `${project.type} Case Study`],
     images: [{ url: project.image.src, width: project.image.width, height: project.image.height, alt: `${project.title} app screenshot` }],

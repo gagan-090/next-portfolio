@@ -1,9 +1,8 @@
 
-import { auraGraph, glowcartGraph, hashkartGraph, truckmitrGraph, tmconnactGraph, hrmsGraph } from './animatedArchitectureData';
 
 import truckmitrHero from '../assets/truckmitr/truckmitr.jpeg';
 import hrmsHero from '../assets/HRMS/home.jpeg';
-import TMConnactHero from '../assets/tmconnect/tmconnect.jpeg';
+import TMConnectHero from '../assets/tmconnect/tmconnect.jpeg';
 import hashkartHero from '../assets/hashkart/hashkart.jpeg';
 import auraHero from '../assets/Aura/home.jpeg';
 import glowcartHero from '../assets/GlowCart/home.jpeg';
@@ -13,12 +12,13 @@ import auraArch from '../assets/system_designs/aura_arch.png';
 import glowcartArch from '../assets/system_designs/glowcart_arch.png';
 import hashkartArch from '../assets/system_designs/hashkart_arch.png';
 import hrmsArch from '../assets/system_designs/hrms_arch.png';
-import tmconnactArch from '../assets/system_designs/tmconnact_arch.png';
 import truckmitrArch from '../assets/system_designs/truckmitr_arch.png';
+import { auraGraph, glowcartGraph, hashkartGraph, truckmitrGraph, hrmsGraph } from './animatedArchitectureData';
 
 export const projectsData = [
   {
     id: 'aura',
+    metaDescription: 'AURA is a Flutter app for booking tours, events and curated date ideas, with live slot booking. Case study by Gagan Shukla, app developer in Noida.',
     title: 'AURA',
     type: 'Flutter',
     tags: ['Flutter', 'Experience Booking', 'REST API', 'Maps SDK'],
@@ -62,6 +62,7 @@ flowchart TD
   },
   {
     id: 'glowcart',
+    metaDescription: 'GlowCart is a cosmetics shopping app built in Flutter, with smooth product galleries and animations. Case study by Gagan Shukla.',
     title: 'GlowCart',
     type: 'Flutter',
     tags: ['Flutter', 'Cosmetics', 'E-Commerce', 'State Management'],
@@ -102,6 +103,7 @@ flowchart TD
   },
   {
     id: 'hashkart',
+    metaDescription: 'HashKart is a multi-vendor shopping app built in Flutter: product listings, cart, checkout and orders. Case study by Gagan Shukla.',
     title: 'HashKart',
     type: 'Flutter',
     tags: ['Flutter', 'Full-Stack', 'Rust', 'PostgreSQL'],
@@ -115,7 +117,7 @@ flowchart TD
     solution: 'Engineered a dual-stack solution: a fast Node.js transactional API and a blazing fast Rust microservice for heavy analytics.',
     architecture: 'Microservices architecture with a mobile Flutter frontend, Node/Express API for transactions, Rust for data processing, and PostgreSQL.',
     techStack: ['Flutter', 'Rust', 'Node.js', 'Express', 'PostgreSQL', 'Razorpay'],
-    results: 'Reduced analytical query times by 80% compared to pure Node.js solutions.',
+    results: 'Catalogue, checkout and order screens working together in one Flutter shopping app.',
     challenges: 'Ensuring seamless cross-communication between the Rust microservice and the primary Node API.',
     impact: 'Demonstrated full-stack architectural competence scaling from frontend UI to systems-level backend programming.',
     ai_summary: 'HashKart is a full-stack e-commerce project by Gagan Shukla utilizing Flutter for the mobile app, Node.js for transactions, and a high-performance Rust backend for analytics.',
@@ -143,6 +145,7 @@ flowchart TD
   },
   {
     id: 'truckmitr',
+    metaDescription: 'How the TruckMitr app connects Indian truck drivers with transporters: React Native, offline storage and live tracking. Case study by Gagan Shukla.',
     title: 'TruckMitr',
     type: 'React Native',
     tags: ['React Native', 'Live: Play Store', 'Redux', 'SQLite'],
@@ -181,50 +184,39 @@ flowchart TD
 `
   },
   {
-    id: 'TMConnact',
-    title: 'TMConnact',
+    // Facts here match src/data/resume.js and experience.js. Keep all three in step.
+    id: 'tmconnect',
+    metaDescription: 'TMConnect is a Flutter CRM for telecallers and field agents, built from scratch in under three months. Case study by Gagan Shukla.',
+    title: 'TMConnect',
     type: 'Flutter',
-    tags: ['Flutter', 'Cross-Platform', 'Websockets', 'Riverpod'],
-    description: 'A real-time communication bridging tool for logistics networks, focusing on low-latency data sync.',
-    longDescription: 'TMConnact solves real-time sync in low connectivity settings for dispatcher networks. It operates over lightweight sockets with full backup sync over SMS channels.',
-    image: TMConnactHero,
+    tags: ['Flutter', 'CRM', 'Telecalling', 'Field Sales'],
+    description: 'A Flutter CRM for telecallers and field agents, with separate dashboards for each role.',
+    longDescription: 'TMConnect gives telecallers and field agents one app for their daily work, and gives managers a view of what each team is doing.',
+    image: TMConnectHero,
     link: '#',
     featured: false,
-    problem: 'Dispatchers lose tracking of vehicles when standard HTTP polling fails due to intermittent network connectivity on highways.',
-    solution: 'Developed a Flutter app utilizing persistent WebSocket connections for low-overhead real-time telemetry, falling back to SMS when data drops completely.',
-    architecture: 'Event-driven architecture using WebSockets for real-time bi-directional communication between the app and the logistics backend.',
-    techStack: ['Flutter', 'WebSockets', 'Riverpod', 'Background Services'],
-    results: 'Decreased telemetry packet loss by 40% compared to standard REST polling mechanisms.',
-    challenges: 'Maintaining persistent background WebSocket connections without being killed by Android/iOS battery optimization features.',
-    impact: 'Provided fleet managers with highly reliable real-time tracking data even in difficult network environments.',
-    ai_summary: 'TMConnact is a real-time logistics communication tool developed in Flutter by Gagan Shukla, leveraging WebSockets for low-latency sync.',
-    keyTakeaways: ['Real-time WebSocket integration', 'Background service management', 'Resilient network architecture'],
+    problem: 'Calling teams and field agents work differently, but both need the same record of who was contacted and what happened next.',
+    solution: 'One Flutter app with role-based dashboards, so telecallers, field agents and managers each open the screen that fits their job.',
+    architecture: 'Flutter app with role-based access, released across platforms.',
+    techStack: ['Flutter', 'Dart'],
+    results: 'Built from scratch and released across platforms in under three months.',
+    challenges: 'Keeping one codebase simple while three kinds of user see different things.',
+    impact: 'Telecalling and field work recorded in the same system.',
+    ai_summary: 'TMConnect is a Flutter CRM app for telecallers and field agents, built from scratch by Gagan Shukla at TruckMitr and released across platforms in under three months. It gives each role its own dashboard.',
+    keyTakeaways: ['Role-based dashboards', 'Telecalling and field sales', 'Built in under three months'],
     faqs: [
-      { q: 'What protocol does TMConnact use?', a: 'It heavily utilizes WebSockets for real-time, low-latency communication instead of standard HTTP polling.' }
+      { q: 'What is TMConnect?', a: 'TMConnect is a CRM app for telecallers and field agents at TruckMitr. Gagan Shukla built it in Flutter.' },
+      { q: 'How long did TMConnect take to build?', a: 'It went from scratch to a cross-platform release in under three months.' },
     ],
-    // System Design
-    architectureImage: tmconnactArch,
-    animatedGraph: tmconnactGraph,
-    systemDesignOverview: 'TMConnact utilizes a dual-pipeline sync architecture. The primary data layer operates over persistent WebSockets, maintaining an active, low-overhead heartbeat between the Flutter dispatcher app and the Logistics Core server. If the TCP connection is severed due to zero network coverage, the app seamlessly switches to a highly compressed binary SMS payload system. This ensures critical GPS and telemetry data is transmitted via cellular towers without requiring a data plan.',
-    mermaidFlow: `
-flowchart LR
-    A[Flutter Background Task] -->|Primary Pipeline| B((WebSockets))
-    A -.->|Zero-Data Fallback| C((Cellular SMS))
-    B <--> D[Logistics Core]
-    C --> D
-    D --> E[(Telemetry DB)]
-    classDef default fill:#0A0A0A,stroke:#2563EB,stroke-width:2px,color:#fff;
-    classDef sms fill:#1A1A1A,stroke:#EF4444,stroke-width:2px,color:#fff;
-    class C sms;
-`
   },
   {
     id: 'hrms-crm',
+    metaDescription: 'A React Native employee app covering attendance, leave, payroll and customer records for mid-size companies. Case study by Gagan Shukla.',
     title: 'HRMS & CRM',
     type: 'React Native',
     tags: ['React Native', 'App Store', 'Tailwind', 'Node.js'],
-    description: 'Integrated workforce management and sales tracking system used by mid-size enterprises for operational efficiency.',
-    longDescription: 'A bespoke enterprise platform consolidating HR tasks, employee reviews, and customer management into one elegant, modern UI. Scaled to support over 50 corporate clients.',
+    description: 'Integrated workforce management and sales tracking system for mid-size companies.',
+    longDescription: 'A bespoke enterprise platform consolidating HR tasks, employee reviews, and customer management into one elegant, modern UI.',
     image: hrmsHero,
     link: '#',
     github: 'https://github.com/gagan-090/HRMS.git',
@@ -233,9 +225,9 @@ flowchart LR
     solution: 'Built a unified React Native application that consolidates workforce management (HRMS) and sales tracking (CRM) into a single intuitive interface.',
     architecture: 'Component-driven frontend using Tailwind for styling, communicating with a scalable Node.js microservices backend.',
     techStack: ['React Native', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB'],
-    results: 'Successfully scaled to support over 50 corporate clients, centralizing operations for thousands of employees.',
+    results: 'Attendance, leave, payroll and customer records brought together in one employee app.',
     challenges: 'Designing a navigation hierarchy complex enough to handle both deeply nested CRM data and broad HRMS features without confusing the user.',
-    impact: 'Drastically reduced software licensing costs for clients while improving employee engagement through a unified mobile portal.',
+    impact: 'Employees and managers use one app instead of separate HR and CRM tools.',
     ai_summary: 'This HRMS & CRM project is an enterprise-grade React Native application developed by Gagan Shukla to consolidate workforce management and sales tracking for mid-size companies.',
     keyTakeaways: ['Enterprise application development', 'Unified UI/UX design', 'Scalable Node.js architecture'],
     faqs: [
@@ -244,7 +236,7 @@ flowchart LR
     // System Design
     architectureImage: hrmsArch,
     animatedGraph: hrmsGraph,
-    systemDesignOverview: 'The HRMS & CRM platform uses an enterprise-scale unified UI pattern in React Native, routing diverse data streams into a single dashboard. An API Gateway securely routes incoming requests to decoupled microservices (HR, CRM, Payroll), preventing heavy sales data queries from slowing down critical payroll processes. The entire backend consolidates into a massive Supabase data lake, providing powerful Row-Level Security (RLS) to enforce strict corporate data segregation policies.',
+    systemDesignOverview: 'The HRMS & CRM platform uses an enterprise-scale unified UI pattern in React Native, routing diverse data streams into a single dashboard. An API Gateway securely routes incoming requests to decoupled microservices (HR, CRM, Payroll), preventing heavy sales data queries from slowing down critical payroll processes. The entire backend consolidates into a Supabase database, providing powerful Row-Level Security (RLS) to enforce strict corporate data segregation policies.',
     mermaidFlow: `
 flowchart TD
     A[React Native Unified Portal] --> B[API Gateway]

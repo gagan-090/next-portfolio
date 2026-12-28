@@ -1,3 +1,4 @@
+import Icon from '@/components/ui/Icon';
 import Link from 'next/link';
 
 export const metadata = {
@@ -17,7 +18,7 @@ export default function NotFound() {
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Link href="/" className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-on-primary font-label-mono uppercase tracking-widest text-sm hover:bg-black transition-colors">
-            Return Home <span className="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            Return Home <Icon name="arrow_forward" className="text-[18px]" />
           </Link>
           <Link href="/services" className="inline-flex items-center gap-2 px-8 py-4 border border-on-surface font-label-mono uppercase tracking-widest text-sm hover:bg-[#F5F8FF] transition-colors">
             View Services

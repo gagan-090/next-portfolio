@@ -4,8 +4,10 @@ import Footer from '@/components/common/Footer';
 import ScrollProgress from '@/components/common/ScrollProgress';
 import ChatBot from '@/components/ui/ChatBot';
 import LeadEvents from '@/components/seo/LeadEvents';
+import Analytics from '@/components/seo/Analytics';
 import { JsonLd, personSchema, websiteSchema, professionalServiceSchema } from '@/components/seo/JsonLd';
 import { SITE_URL, site } from '@/lib/site';
+import { ICON_NAMES } from '@/lib/iconNames';
 import { servicesData } from '@/data/services';
 import '@/styles/globals.css';
 
@@ -34,7 +36,6 @@ export const metadata = {
   creator: site.name,
   publisher: site.name,
   category: 'technology',
-  alternates: { canonical: SITE_URL },
   openGraph: {
     type: 'website',
     url: SITE_URL,
@@ -58,9 +59,9 @@ export const metadata = {
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
-      { url: '/favicon.png', type: 'image/png', sizes: '192x192' },
+      { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
     ],
-    apple: '/favicon.png',
+    apple: '/icon-192.png',
   },
   formatDetection: { telephone: false, email: false, address: false },
   verification: {
@@ -85,7 +86,7 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+          href={`https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=${ICON_NAMES.join(',')}&display=block`}
         />
         <link rel="alternate" type="text/plain" title="Developer and services summary" href="/llms.txt" />
         <link rel="alternate" type="text/plain" title="Detailed services and project information" href="/llms-full.txt" />
@@ -104,7 +105,8 @@ export default function RootLayout({ children }) {
           <Navbar />
           <ScrollProgress />
           <LeadEvents />
-        <ChatBot />
+          <Analytics />
+          <ChatBot />
           <main id="main" className="pt-20">
             {children}
           </main>

@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React from 'react';
 import { motion } from 'framer-motion';
 
@@ -85,9 +86,7 @@ const AnimatedArchitecture = ({ nodes = [], edges = [] }) => {
               
               {/* Node Card */}
               <div className="relative bg-[#0A0A0A] border border-[#2563EB]/40 p-3 flex flex-col items-center justify-center min-w-[90px] shadow-[0_0_15px_rgba(37,99,235,0.1)] group-hover/node:border-[#60A5FA] transition-colors duration-300 rounded-sm">
-                <span className="material-symbols-outlined text-[#60A5FA] text-2xl mb-1 drop-shadow-[0_0_4px_rgba(96,165,250,0.5)]">
-                  {node.icon}
-                </span>
+                <Icon name={node.icon} className="text-[#60A5FA] text-2xl mb-1 drop-shadow-[0_0_4px_rgba(96,165,250,0.5)]" />
                 <span className="font-label-mono text-[10px] text-white whitespace-nowrap tracking-wider text-center">
                   {node.label}
                 </span>

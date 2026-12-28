@@ -1,3 +1,4 @@
+import Icon from '@/components/ui/Icon';
 import React from 'react';
 
 export const AbstractMockup = () => {
@@ -8,8 +9,8 @@ export const AbstractMockup = () => {
         <div className="flex justify-between items-center font-label-mono text-[10px] tracking-widest text-on-surface px-1">
           <span>12:00</span>
           <div className="flex gap-2">
-            <span className="material-symbols-outlined text-[12px]">signal_cellular_4_bar</span>
-            <span className="material-symbols-outlined text-[12px]">battery_charging_full</span>
+            <Icon name="signal_cellular_4_bar" className="text-[12px]" />
+            <Icon name="battery_charging_full" className="text-[12px]" />
           </div>
         </div>
         
@@ -38,7 +39,7 @@ export const AbstractMockup = () => {
             {/* Text Overlay */}
             <div className="absolute bottom-3.5 left-3.5 right-3.5 z-10">
               <span className="font-label-mono text-[8px] text-white/50 uppercase tracking-widest block mb-0.5">EXOTIC GETAWAYS</span>
-              <h4 className="font-headline-md text-xs font-bold text-white tracking-tight leading-tight uppercase">Paris Sunset Concierge</h4>
+              <span className="block font-headline-md text-xs font-bold text-white tracking-tight leading-tight uppercase">Paris Sunset Concierge</span>
             </div>
             
             <div className="absolute inset-0 border border-white/5 pointer-events-none"></div>
@@ -47,13 +48,13 @@ export const AbstractMockup = () => {
           {/* Experience Grid Selection */}
           <div className="flex gap-2 overflow-hidden w-full">
             <div className="flex-1 border border-[#2563EB] p-2.5 bg-[#F5F8FF] min-w-0 transition-all duration-300">
-              <span className="material-symbols-outlined text-[15px] text-[#2563EB] mb-1">explore</span>
+              <Icon name="explore" className="text-[15px] text-[#2563EB] mb-1" />
               <span className="font-body-main font-bold text-[9px] block truncate text-[#2563EB]">Luxury Stay</span>
               <span className="font-label-mono text-[7px] text-[#2563EB]/70 block mt-0.5">Premium Getaway</span>
             </div>
             
             <div className="flex-1 border border-outline-variant p-2.5 bg-surface-container-lowest min-w-0 hover:border-on-surface transition-all duration-300">
-              <span className="material-symbols-outlined text-[15px] text-primary mb-1">local_activity</span>
+              <Icon name="local_activity" className="text-[15px] text-primary mb-1" />
               <span className="font-body-main font-bold text-[9px] block truncate text-on-surface">Live Tickets</span>
               <span className="font-label-mono text-[7px] text-on-surface-variant block mt-0.5">Social Events</span>
             </div>

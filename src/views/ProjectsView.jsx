@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
@@ -110,7 +111,7 @@ export const ProjectsView = () => {
                   {/* Image container */}
                   <div className="overflow-hidden border border-outline-variant mb-6 relative bg-surface-container">
                     <div className="h-[250px] md:h-[300px] w-full overflow-hidden flex items-center justify-center">
-                      {['truckmitr', 'TMConnact', 'hrms-crm'].includes(project.id) ? (
+                      {['truckmitr', 'tmconnect', 'hrms-crm'].includes(project.id) ? (
                         <TechStackBanner type={project.type} />
                       ) : (
                         <div className="p-4 w-full h-full flex items-center justify-center overflow-hidden">
@@ -163,9 +164,7 @@ export const ProjectsView = () => {
                       style={{ transform: 'translateZ(0)' }}
                     >
                       View Project
-                      <span className="material-symbols-outlined text-[16px] transition-transform duration-300 group-hover/btn:translate-x-1">
-                        arrow_forward
-                      </span>
+                      <Icon name="arrow_forward" className="text-[16px] transition-transform duration-300 group-hover/btn:translate-x-1" />
                     </Link>
 
                     {project.github && (

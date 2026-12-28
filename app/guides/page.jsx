@@ -5,9 +5,9 @@ import { pageMetadata } from '@/lib/site';
 import { HireCta } from '@/components/services/ServiceBlocks';
 
 export const metadata = pageMetadata({
-  title: 'Guides for Hiring Developers & Planning Software Projects',
+  title: 'Guides to Hiring an App Developer | Gagan Shukla',
   description:
-    'Practical guides for business owners: hiring a freelance developer in India, Flutter vs React Native, and custom CRM vs Zoho/HubSpot. Written by freelance full stack developer Gagan Shukla.',
+    'Plain guides for business owners: what an app costs, how to choose a developer, writing a project brief, and logistics app requirements.',
   path: '/guides',
   keywords: ['hire developer guide', 'app development guide for business', 'software project planning'],
 });

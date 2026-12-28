@@ -10,11 +10,10 @@ export const revalidate = 3600;
 
 export default async function sitemap() {
   // Content revision date, not the date a crawler requested the sitemap.
-  const contentUpdated = new Date('2026-10-12T00:00:00Z');
+  const contentUpdated = new Date('2026-12-28T00:00:00Z');
   const staticRoutes = [
     { path: '/', priority: 1.0, changeFrequency: 'weekly' },
     { path: '/services', priority: 0.95, changeFrequency: 'monthly' },
-    { path: '/locations', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/hire', priority: 0.9, changeFrequency: 'monthly' },
     { path: '/guides', priority: 0.7, changeFrequency: 'monthly' },
     { path: '/projects', priority: 0.9, changeFrequency: 'monthly' },
@@ -57,12 +56,11 @@ export default async function sitemap() {
 
   const guides = guidesData.map((g) => ({
     url: `${SITE_URL}/guides/${g.slug}`,
-    lastModified: new Date(g.published),
+    lastModified: new Date(g.updated),
     changeFrequency: 'yearly',
     priority: 0.7,
   }));
 
   const delivered = deliveredProjects.map((p) => ({ url: `${SITE_URL}/projects/${p.id}`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 0.8 }));
-  // The city directory is a visitor utility, not thousands of search landing pages.
   return [...staticRoutes, ...services, ...markets, ...guides, ...projects, ...delivered, ...posts];
 }

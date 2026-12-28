@@ -1,3 +1,4 @@
+import Icon from '@/components/ui/Icon';
 import Link from 'next/link';
 import Image from 'next/image';
 import { projectsData } from '@/data/projects';
@@ -36,7 +37,7 @@ export const EngagementSection = () => (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {engagementModels.map((m) => (
           <div key={m.title} className="bg-white border border-outline-variant p-8">
-            <span className="material-symbols-outlined text-primary text-[32px] mb-6 block" aria-hidden="true">{m.icon}</span>
+            <Icon name={m.icon} className="text-primary text-[32px] mb-6 block" />
             <h3 className="font-headline-md text-xl font-bold text-on-surface mb-3">{m.title}</h3>
             <p className="font-body-main text-on-surface-variant leading-relaxed">{m.desc}</p>
           </div>
@@ -46,7 +47,7 @@ export const EngagementSection = () => (
   </section>
 );
 
-export const RelatedProjects = ({ ids, heading = 'Proof, not promises.' }) => {
+export const RelatedProjects = ({ ids, heading = 'Work like this' }) => {
   const projects = ids.map((id) => projectsData.find((p) => p.id === id)).filter(Boolean);
   if (!projects.length) return null;
   return (
@@ -91,7 +92,7 @@ export const FaqSection = ({ faqs, heading = 'Frequently asked questions' }) => 
           <details key={faq.q} className="group py-6">
             <summary className="flex justify-between items-start gap-6 cursor-pointer list-none font-body-main font-bold text-[17px] text-on-surface">
               {faq.q}
-              <span className="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+              <Icon name="add" className="text-primary transition-transform duration-300 group-open:rotate-45" />
             </summary>
             <p className="font-body-main text-on-surface-variant leading-relaxed mt-4 max-w-2xl">{faq.a}</p>
           </details>
@@ -101,13 +102,13 @@ export const FaqSection = ({ faqs, heading = 'Frequently asked questions' }) => 
   </section>
 );
 
-export const HireCta = ({ title = 'Have a project in mind?', service, primaryLabel = 'Send your project brief' }) => (
+export const HireCta = ({ title = 'Have a project in mind?', service, primaryLabel = 'Get a quote' }) => (
   <section className="max-w-[1200px] mx-auto px-gutter py-section-padding">
     <div className="bg-[#0A0A0A] text-white p-8 md:p-16 flex flex-col md:flex-row justify-between items-start md:items-center gap-10">
       <div className="max-w-xl">
-        <p className="font-label-mono text-label-mono uppercase tracking-[0.3em] text-white/50 mb-4">Email & WhatsApp enquiries</p>
+        <p className="font-label-mono text-label-mono uppercase tracking-[0.3em] text-white/50 mb-4">Start here</p>
         <h2 className="font-headline-md text-[32px] md:text-[44px] font-bold leading-tight mb-4">{title}</h2>
-        <p className="font-body-main text-white/70">Share your workflow, essential features and launch needs. I review the scope in writing; no calls required.</p>
+        <p className="font-body-main text-white/70">Tell me what you want built and who will use it. You get questions back first, then a written scope and price.</p>
       </div>
       <div className="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
         <Link
@@ -117,7 +118,7 @@ export const HireCta = ({ title = 'Have a project in mind?', service, primaryLab
           {primaryLabel}
         </Link>
         <a
-          href={`${site.whatsapp}?text=${encodeURIComponent(`Hi Gagan, I have a freelance ${service || 'software'} project. Users: __. Essential workflow: __. Integrations: __. Timeline: __. Budget: __. Please reply in writing.`)}`}
+          href={`${site.whatsapp}?text=${encodeURIComponent(`Hi Gagan, I have a freelance ${service || 'software'} project. Users: __. Essential workflow: __. Integrations: __. Timeline: __. Budget: __.`)}`}
           target="_blank"
           rel="noopener noreferrer"
           className="text-center border border-white/40 px-8 py-4 font-label-mono text-label-mono uppercase tracking-widest hover:border-white transition-colors"

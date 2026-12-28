@@ -4,11 +4,11 @@ export const SITE_URL = 'https://www.gaganshukla.in';
 export const site = {
   name: 'Gagan Shukla',
   shortName: 'Gagan Shukla',
-  title: 'Freelance Logistics & App Developer | Gagan Shukla',
+  title: 'Gagan Shukla | Freelance App Developer, Logistics & SaaS',
   tagline: 'Freelance Developer for Apps, Websites, SaaS & Business Software',
   description:
-    'Logistics apps, websites and SaaS by Gagan Shukla. 4+ years of experience, 28+ clients served. Send your project brief by email or WhatsApp.',
-  jobTitle: 'Freelance Full Stack Developer',
+    'Freelance app developer in Noida, India. I build logistics and driver apps, Flutter and React Native apps, CRMs and websites for clients worldwide.',
+  jobTitle: 'Freelance App Developer',
   developmentExperience: '4+ years',
   clientsServed: '28+',
   projectsDelivered: '20+',

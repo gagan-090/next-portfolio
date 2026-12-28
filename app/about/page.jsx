@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/site';
 export const metadata = pageMetadata({
   title: 'About Gagan Shukla — Full Stack Developer in Noida, India',
   description:
-    'Gagan Shukla is a full stack software engineer in Noida, India with 4+ years of development experience in apps, websites, SaaS and logistics software. Available for freelance projects worldwide.',
+    'Gagan Shukla is an app developer in Noida, India, who built the TruckMitr logistics app and TMConnect CRM. Background, experience and awards.',
   path: '/about',
   keywords: ['About Gagan Shukla', 'Full Stack Developer Noida', 'Software Engineer India', 'AWS Certified Developer'],
 });

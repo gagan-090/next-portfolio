@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -67,7 +68,7 @@ export const About = () => {
             <h1 className="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 text-on-surface leading-tight break-words">About Me</h1>
             <div className="hairline-h w-24 mb-8"></div>
             <p className="font-body-main text-body-main max-w-lg mb-8 text-on-surface-variant leading-relaxed">
-              <strong>Who I am:</strong> I am Gagan Shukla, a freelance full-stack developer based in Noida, India, with 4+ years of development experience. I build mobile apps, websites, SaaS and business systems (CRM, ERP, HRMS) for Indian and international clients, including logistics businesses.
+              <strong>Who I am:</strong> I am Gagan Shukla, a freelance app developer based in Noida, India, with 4+ years of development experience. I built the TruckMitr logistics app and the TMConnect CRM, and I make mobile apps, websites and business software for clients in India and abroad.
             </p>
             <p className="font-body-main text-body-main max-w-lg mb-8 text-on-surface-variant leading-relaxed">
               <strong>Core expertise:</strong> Cross-platform apps in Flutter and React Native, web apps in Next.js and React, and Node.js / Supabase / PostgreSQL backends. I specialise in offline-first sync, real-time features, role-based business software and polished UI.
@@ -192,7 +193,7 @@ export const About = () => {
               <motion.div key={item.title} variants={fadeUp} className="bg-white border border-outline-variant p-8 hover:border-on-surface transition-colors duration-300 group flex flex-col justify-between min-h-[280px]">
                 <div>
                   <div className="flex justify-between items-start mb-12">
-                    <span className="material-symbols-outlined text-primary text-4xl" style={{fontVariationSettings: "'FILL' 0"}} aria-hidden="true">{item.icon}</span>
+                    <Icon name={item.icon} className="text-primary text-4xl" style={{fontVariationSettings: "'FILL' 0"}} />
                     <span className="font-label-mono text-label-mono text-on-surface-variant">{item.year}</span>
                   </div>
                   <h3 className="font-subhead-italic text-subhead-italic italic mb-4 text-on-surface">{item.title}</h3>

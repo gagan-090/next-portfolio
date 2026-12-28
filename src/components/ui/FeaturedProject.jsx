@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -31,7 +32,7 @@ export const FeaturedProject = ({ project }) => {
             className="inline-flex items-center gap-2 font-label-mono text-label-mono uppercase tracking-widest text-on-surface hover:text-[#2563EB] transition-colors group/btn"
           >
             Explore Work
-            <span className="material-symbols-outlined text-[18px] group-hover/btn:translate-x-1 transition-transform duration-300">arrow_forward</span>
+            <Icon name="arrow_forward" className="text-[18px] group-hover/btn:translate-x-1 transition-transform duration-300" />
           </Link>
           {project.github && (
             <a
@@ -40,7 +41,7 @@ export const FeaturedProject = ({ project }) => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 font-label-mono text-label-mono uppercase tracking-widest text-on-surface hover:text-primary transition-colors"
             >
-              <span className="material-symbols-outlined text-[18px]">code</span>
+              <Icon name="code" className="text-[18px]" />
               GitHub
             </a>
           )}

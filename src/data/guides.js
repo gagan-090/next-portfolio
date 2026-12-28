@@ -1,10 +1,10 @@
-// Buyer-facing copy reviewed 12 October 2026. No unconfirmed package rates.
+// Buying guides. Each FAQ answers a question no other guide answers; do not paste shared FAQs across guides.
 export const guidesData = [
   {
     "slug": "freelance-software-development-cost",
-    "title": "Freelance Software Development Cost: What Goes Into an App, Website or SaaS Quote?",
-    "metaTitle": "Freelance Software Cost Guide | Gagan Shukla",
-    "description": "Freelance Software Cost Guide: compare scope, dependencies and delivery checks. Send Gagan your project brief by email or WhatsApp.",
+    "title": "How Much Does It Cost to Hire a Freelance App Developer?",
+    "metaTitle": "Freelance App Development Cost Guide | Gagan Shukla",
+    "description": "What decides the cost of a freelance app or website, what buyers publicly budget for logistics apps, and the running costs most quotes leave out.",
     "keywords": [
       "freelance app development cost",
       "website development cost India",
@@ -23,20 +23,79 @@ export const guidesData = [
     ],
     "sections": [
       {
-        "heading": "How much does freelance software development cost?",
+        "heading": "What do buyers budget for a freelance app?",
         "body": [
           {
             "type": "p",
-            "text": "There is no reliable single price for every app, website or SaaS product. A quote depends on what users must do, how many roles need access, the integrations involved, existing content or data, and the work needed to test and launch it. Gagan Shukla provides a project-specific written quote after reviewing your requirements; this guide does not publish a starting price or imply that every project fits one package."
+            "text": "Public job posts are one of the few places where real budgets are visible. These are fixed-price budgets that buyers published on Upwork between August and October 2026 for logistics and delivery software. They are what buyers offered, not what the finished work cost, and they are not my prices."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "What the buyer asked for",
+              "Posted budget",
+              "Posted"
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Logistics app with FlutterFlow and Firebase",
+                  "href": "https://www.upwork.com/freelance-jobs/apply/FlutterFlow-and-Firebase-Developer-for-Logistics-App_~022108418534235274313/"
+                },
+                "$3,000 fixed",
+                "9 Oct 2026"
+              ],
+              [
+                {
+                  "text": "Cross-platform logistics app, Flutter or React Native",
+                  "href": "https://www.upwork.com/freelance-jobs/apply/Cross-Platform-Mobile-App-Developer-Flutter-React-Native-Spatial-Logistics_~022104033047053556719/"
+                },
+                "$3,000 fixed",
+                "27 Sep 2026"
+              ],
+              [
+                {
+                  "text": "Mobile app for a logistics and delivery platform",
+                  "href": "https://www.upwork.com/freelance-jobs/apply/Experienced-Mobile-App-Developer-Needed-for-Logistics-and-Delivery-Platform_~022102521643779805637/"
+                },
+                "$2,000 fixed",
+                "22 Sep 2026"
+              ],
+              [
+                {
+                  "text": "Laravel backend for a logistics platform",
+                  "href": "https://www.upwork.com/freelance-jobs/apply/PHP-Laravel-Developer-for-Logistics-Platform_~022101008526065641176/"
+                },
+                "$2,500 fixed",
+                "18 Sep 2026"
+              ],
+              [
+                {
+                  "text": "Website plus iOS and Android app for a logistics business",
+                  "href": "https://www.upwork.com/freelance-jobs/apply/Full-Stack-Developer-for-Website-iOS-Android-App-for-Logistics-Business_~022091187021398480228/"
+                },
+                "$2,500 fixed",
+                "22 Aug 2026"
+              ],
+              [
+                {
+                  "text": "Take over and finish a Next.js logistics platform",
+                  "href": "https://www.upwork.com/freelance-jobs/apply/Full-Stack-Developer-Needed-Take-Over-and-Complete-Existing-Next-Logistics-Platform_~022107594561625249641/"
+                },
+                "$1,000 fixed",
+                "6 Oct 2026"
+              ]
+            ],
+            "caption": "Budgets published by buyers on Upwork, collected October 2026. Posts may since have closed."
           },
           {
             "type": "p",
-            "text": "For a useful comparison, send the same brief to each developer. A cheaper total may exclude design, backend work, deployment, testing or handover that another quote includes. Ask each supplier to list assumptions, exclusions and recurring costs."
+            "text": "Read them with care. A few thousand dollars can pay for a focused first version with one main workflow. It will not usually pay for customer, driver and admin apps with live tracking and payments, even when the post asks for all of them. When the budget and the feature list do not match, the difference shows up later as missing testing, missing handover or a stalled project."
           }
         ]
       },
       {
-        "heading": "Website, mobile app and SaaS scopes differ",
+        "heading": "What makes one project cost more than another",
         "body": [
           {
             "type": "ul",
@@ -90,7 +149,7 @@ export const guidesData = [
         "body": [
           {
             "type": "p",
-            "text": "A fixed-scope quote suits a clearly defined website, app release or MVP. A freelance retainer suits ongoing changes when priorities evolve and you want an agreed block of development time. In both cases, document deliverables, review hours, ownership and a process for approving additional work. These are freelance contracts, not employment offers."
+            "text": "A fixed quote suits work you can describe completely, such as a website or a defined first release. A monthly retainer suits a product that changes as you learn from users. With a fixed quote, agree how changes are priced. With a retainer, agree what happens to unused time."
           }
         ]
       },
@@ -110,79 +169,41 @@ export const guidesData = [
           },
           {
             "type": "p",
-            "text": "Gagan’s relevant portfolio includes VRC Mobility, TruckMitr, HRMS/CRM, bid management and SaaS work. Review the closest project and use the contact page to discuss your requirements. Prior project results are useful context, not guarantees of leads or revenue for a new product."
-          }
-        ]
-      },
-      {
-        "heading": "Compare the decisions before requesting a quote",
-        "body": [
-          {
-            "type": "table",
-            "headers": [
-              "Decision",
-              "What to define",
-              "What to check"
-            ],
-            "rows": [
-              [
-                "Website",
-                "Pages, content and enquiry routing",
-                "Scope-specific quote; hosting separate"
-              ],
-              [
-                "Mobile app",
-                "Devices, backend, permissions and release",
-                "Scope-specific quote; store/provider costs separate"
-              ],
-              [
-                "SaaS",
-                "Tenant access, billing and core workflow",
-                "Scope-specific quote; usage and support separate"
-              ]
-            ],
-            "caption": "Scope and responsibility comparison. Published price ranges require confirmation; request an individual quote."
+            "text": "You can also send me the brief for a written quote. If a similar project in my portfolio helps, mention it: TruckMitr for driver apps, TMConnect for calling and field teams, or HRMS & CRM for staff software."
           }
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Does Gagan publish a fixed starting price for every app or website?",
-        "a": "No. Gagan quotes after reviewing scope, platforms, roles, integrations, content, migration and testing requirements. Request a written breakdown that separates development fees and recurring service costs."
+        "q": "How much does it cost to hire a freelance app developer?",
+        "a": "Fixed budgets that buyers posted on Upwork for logistics apps between August and October 2026 were mostly between $2,000 and $3,000. Larger products with several user apps, payments and live tracking cost more. The feature list decides the price more than the country does."
       },
       {
-        "q": "How can I reduce the cost of an MVP?",
-        "a": "Define one essential customer workflow, reuse suitable existing content or services, and defer nonessential features. Agree the acceptance criteria for the first release before requesting a quote."
+        "q": "Why do quotes for the same app differ so much?",
+        "a": "Because they rarely cover the same work. One may include design, backend, testing and store release while another covers only the app screens. Send every developer the same written brief and ask each one to list what is not included."
       },
       {
-        "q": "Will I own the source code?",
-        "a": "Confirm ownership, repository access and handover deliverables in the written contract. The scope should define deployment instructions, account access and support terms."
+        "q": "What are the running costs after launch?",
+        "a": "Hosting, a domain, app store accounts, SMS or WhatsApp messages, maps and any AI or payment provider fees. Keep these accounts in your company name so you can see the charges directly."
       },
       {
-        "q": "Can clients outside India request a project quote?",
-        "a": "Yes. Gagan accepts remote freelance enquiries worldwide. Scope, communication hours, payment currency, transfer arrangements and milestones are agreed before work begins."
+        "q": "How can I reduce the cost of a first version?",
+        "a": "Cut user roles before you cut quality. One type of user with one complete workflow is far cheaper than three half-finished apps, and it tells you sooner whether people want the product."
       },
       {
-        "q": "Can I discuss this project without a call?",
-        "a": "Yes, send your project brief by email or WhatsApp. I use written questions and milestone reviews to clarify the scope."
-      },
-      {
-        "q": "What should I send to get a useful quote?",
-        "a": "Send the users, essential workflow, required platforms, integrations and any existing code or data. Mention your launch dependencies and budget range if known."
-      },
-      {
-        "q": "Are the prices and timelines fixed packages?",
-        "a": "No, I quote the actual scope and dependencies. The proposal separates development, third-party costs, acceptance checks and ongoing support."
+        "q": "How long does it take to build an app?",
+        "a": "It depends on the workflow, the integrations and how quickly you can review work and supply content. Ask for a milestone plan showing what you can test at each stage, and allow separate time for app store review."
       }
     ],
-    "intro": "Freelance software development cost depends on the workflow, platforms and integrations you need, rather than a universal starting price. I separate development fees from hosting, maps, messaging and other recurring services. Use this checklist to compare the same scope across quotes and send me your requirements by email or WhatsApp."
+    "intro": "The cost of a freelance app depends mostly on user roles, integrations and offline or real-time features, not on the number of screens. This guide shows what buyers have publicly budgeted for similar work, what those budgets usually leave out, and how to get quotes you can compare.",
+    "updated": "2026-12-28"
   },
   {
     "slug": "choose-best-freelance-developer",
-    "title": "How to Choose the Best Freelance Developer for Your App or Website",
-    "metaTitle": "Choose a Freelance Developer | Gagan Shukla",
-    "description": "Choose a Freelance Developer: compare scope, dependencies and delivery checks. Send Gagan your project brief by email or WhatsApp.",
+    "title": "How to Choose a Freelance Developer for Your App or Website",
+    "metaTitle": "How to Choose a Freelance Developer | Gagan Shukla",
+    "description": "Seven checks before you hire a freelance app or web developer: live work, their real role, a written scope, code ownership and what happens after launch.",
     "keywords": [
       "best freelance developer",
       "best app developer",
@@ -208,12 +229,12 @@ export const guidesData = [
           },
           {
             "type": "p",
-            "text": "I am Gagan Shukla, a freelance app, web and SaaS developer in Noida, India, with 4+ years of development experience. This guide explains the evidence I recommend buyers examine, including when considering me. It is a selection checklist, not an independent ranking of developers."
+            "text": "I am a freelance app and web developer in Noida, India, so I have an obvious interest here. Use the same checks on me that you would use on anybody else."
           }
         ]
       },
       {
-        "heading": "Finding the best app developer for a business",
+        "heading": "Checks for an app developer",
         "body": [
           {
             "type": "p",
@@ -236,7 +257,7 @@ export const guidesData = [
         ]
       },
       {
-        "heading": "Finding the best web developer for a website or web app",
+        "heading": "Checks for a web developer",
         "body": [
           {
             "type": "p",
@@ -254,16 +275,16 @@ export const guidesData = [
           },
           {
             "type": "p",
-            "text": "VRC Mobility (vrcmobility.in) is a website I developed. You can visit the public website and discuss your own requirements through its portfolio page. My services also include SaaS products and custom business web applications."
+            "text": "Open the developer’s live websites on your own phone, on mobile data. Try the contact form, look for broken pages and see how long the first screen takes. Five minutes of this tells you more than a portfolio page."
           }
         ]
       },
       {
-        "heading": "What to expect from a top-class developer",
+        "heading": "What good delivery looks like",
         "body": [
           {
             "type": "p",
-            "text": "If you are searching for a top-class developer, look for clear scope, sensible trade-offs and reliable delivery. Ask what the developer would leave out of version one and why. A useful technical partner can explain risks and choices in business terms rather than agreeing to every feature without a plan."
+            "text": "Look for clear scope, sensible trade-offs and steady delivery. Ask what the developer would leave out of version one and why. Someone who agrees to every feature without a question has not understood the project yet."
           },
           {
             "type": "ul",
@@ -282,7 +303,7 @@ export const guidesData = [
         "body": [
           {
             "type": "p",
-            "text": "I accept freelance enquiries from India and other countries. Tell me your country or time zone, who will review the work and which communication hours are practical. Before starting, we agree on scope, milestones, payment terms and ownership. The same delivery questions apply whether your developer is local or remote."
+            "text": "Local and remote developers should answer the same questions. For a remote project, also agree which hours you share, who approves each milestone and how payment is sent. The country pages on this site show how the hours line up with India."
           },
           {
             "type": "p",
@@ -295,7 +316,7 @@ export const guidesData = [
         "body": [
           {
             "type": "p",
-            "text": "Review the project pages for VRC Mobility, the bid management system, SaaS work, TruckMitr and HRMS/CRM. Choose the experience closest to your needs. Send the business problem, essential features, timeline and budget range; if some details are unknown, we can clarify them during discovery."
+            "text": "Shortlist two or three people, send each the same one-page brief and compare the questions they ask before you compare the prices. Good questions are the earliest sign that someone has understood the work."
           },
           {
             "type": "tip",
@@ -304,7 +325,7 @@ export const guidesData = [
         ]
       },
       {
-        "heading": "Compare the decisions before requesting a quote",
+        "heading": "A quick comparison sheet",
         "body": [
           {
             "type": "table",
@@ -330,44 +351,37 @@ export const guidesData = [
                 "Terms need to be written before work starts"
               ]
             ],
-            "caption": "Scope and responsibility comparison. Published price ranges require confirmation; request an individual quote."
+            "caption": ""
           }
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Who is the best freelance developer for my project?",
-        "a": "There is no single best developer for every project. Compare relevant work, delivery process, communication, testing and ownership against your own requirements. Gagan Shukla offers app, website, SaaS and business software development with 4+ years of development experience."
+        "q": "What should I check before hiring a freelance developer?",
+        "a": "Open something they built and use it. Ask what they personally did on it. Get the scope, ownership of the code and the support terms in writing. Then compare prices between people who passed all three."
       },
       {
-        "q": "How much experience does Gagan Shukla have?",
-        "a": "Gagan Shukla has 4+ years of development experience. His professional employment timeline is separately listed on the experience page."
+        "q": "Is a freelancer or an agency better for my app?",
+        "a": "A freelancer suits a focused product where you want to deal directly with the person building it. An agency suits work that needs several specialists at once, or guaranteed cover when someone is away."
       },
       {
-        "q": "Can I hire Gagan as an app or web developer from outside India?",
-        "a": "Yes. Gagan accepts remote freelance enquiries worldwide. Project scope, communication hours and commercial terms are agreed before work starts."
+        "q": "How do I know a portfolio is genuine?",
+        "a": "Ask for a live link, a store listing or a short screen share of the code. Then ask what went wrong during the project. People who did the work remember the problems in detail."
       },
       {
-        "q": "Can I discuss this project without a call?",
-        "a": "Yes, send your project brief by email or WhatsApp. I use written questions and milestone reviews to clarify the scope."
-      },
-      {
-        "q": "What should I send to get a useful quote?",
-        "a": "Send the users, essential workflow, required platforms, integrations and any existing code or data. Mention your launch dependencies and budget range if known."
-      },
-      {
-        "q": "Are the prices and timelines fixed packages?",
-        "a": "No, I quote the actual scope and dependencies. The proposal separates development, third-party costs, acceptance checks and ongoing support."
+        "q": "Should I ask for a free test task?",
+        "a": "A small paid task is better. It shows how the developer communicates and delivers, you keep the result, and good developers are far more likely to say yes."
       }
     ],
-    "intro": "Choose a freelance developer by checking relevant shipped work, their actual implementation role and the scope they put in writing. I recommend comparing acceptance checks, ownership, dependencies and support before price alone. My logistics and business software portfolio gives you examples to review before sending a project brief by email or WhatsApp."
+    "intro": "Choose a freelance developer by checking three things before price: work you can open and use yourself, what they personally did on it, and whether they put the scope in writing. The checks below apply to anyone you are considering, including me.",
+    "updated": "2026-12-28"
   },
   {
     "slug": "logistics-app-development-requirements",
-    "title": "Logistics App Development: A Requirements Checklist for Transport Businesses",
+    "title": "Logistics App Requirements: A Checklist for Transport Companies",
     "metaTitle": "Logistics App Requirements Checklist | Gagan Shukla",
-    "description": "Logistics App Requirements Checklist: compare scope, dependencies and delivery checks. Send Gagan your project brief by email or WhatsApp.",
+    "description": "A practical requirements checklist for a logistics or driver app: roles, trip status, offline use, GPS tracking, proof of delivery and integrations.",
     "keywords": [
       "logistics app development",
       "logistics software requirements",
@@ -393,7 +407,7 @@ export const guidesData = [
           },
           {
             "type": "p",
-            "text": "I have worked on TruckMitr and TMConnect and offer freelance logistics development for Indian and international businesses. This checklist covers decisions to make for a new project; it does not claim that every feature below was included in those earlier applications."
+            "text": "If you are unsure where to start, pick the workflow that produces the most phone calls. In many transport offices that is “where is the truck?”, followed closely by “has it been delivered?”."
           }
         ]
       },
@@ -476,12 +490,12 @@ export const guidesData = [
           },
           {
             "type": "tip",
-            "text": "Send your logistics workflow, user roles, current tools, preferred launch date and budget range through the contact form. I am based in Noida, India, and available for remote freelance work worldwide."
+            "text": "Send me your trip workflow, the roles involved and the tools you use today, and I will reply with questions and a written scope."
           }
         ]
       },
       {
-        "heading": "Compare the decisions before requesting a quote",
+        "heading": "What each part of the system must answer",
         "body": [
           {
             "type": "table",
@@ -507,15 +521,19 @@ export const guidesData = [
                 "Access and documentation before quoting"
               ]
             ],
-            "caption": "Scope and responsibility comparison. Published price ranges require confirmation; request an individual quote."
+            "caption": ""
           }
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Do you build logistics apps for transport businesses?",
-        "a": "Yes. Gagan Shukla offers logistics apps, fleet and transport software development, with relevant experience through TruckMitr and TMConnect."
+        "q": "What features does a truck driver app need?",
+        "a": "Assigned trips, status updates, navigation to the stop, document and photo capture, and a way to reach the office. Large buttons, few steps and the driver’s own language matter more than extra features."
+      },
+      {
+        "q": "What is the difference between a TMS and a driver app?",
+        "a": "A transport management system runs the office side: orders, planning, rates and invoices. A driver app is what the driver uses on the road. Many companies keep their TMS and add a driver app that connects to it."
       },
       {
         "q": "What affects the cost of a logistics app?",
@@ -524,27 +542,16 @@ export const guidesData = [
       {
         "q": "Should a logistics app support offline use?",
         "a": "Choose offline support around the actual tasks and connectivity conditions. Define local data, queued actions, retry rules and conflict handling; some features still require a network connection."
-      },
-      {
-        "q": "Can I discuss this project without a call?",
-        "a": "Yes, send your project brief by email or WhatsApp. I use written questions and milestone reviews to clarify the scope."
-      },
-      {
-        "q": "What should I send to get a useful quote?",
-        "a": "Send the users, essential workflow, required platforms, integrations and any existing code or data. Mention your launch dependencies and budget range if known."
-      },
-      {
-        "q": "Are the prices and timelines fixed packages?",
-        "a": "No, I quote the actual scope and dependencies. The proposal separates development, third-party costs, acceptance checks and ongoing support."
       }
     ],
-    "intro": "A logistics app brief should define one complete driver-to-office workflow, its user roles, offline behaviour and integrations. I use that information to scope dispatch, trip status and proof of delivery before quoting development. This checklist reflects my logistics work on TruckMitr and TMConnect and helps you prepare an email or WhatsApp enquiry."
+    "intro": "Before asking for a quote on a logistics app, write down one complete trip: who creates it, who drives it, what proves the delivery and what happens when something goes wrong. This checklist, based on my work on the TruckMitr app and TMConnect CRM, covers the decisions that change the cost most.",
+    "updated": "2026-12-28"
   },
   {
     "slug": "plan-custom-software-project",
-    "title": "Planning a Website, App, SaaS or CRM Project: What to Send Your Developer",
-    "metaTitle": "Custom Software Project Brief | Gagan Shukla",
-    "description": "Custom Software Project Brief: compare scope, dependencies and delivery checks. Send Gagan your project brief by email or WhatsApp.",
+    "title": "How to Write a Software Project Brief (With a Template to Copy)",
+    "metaTitle": "Software Project Brief Template | Gagan Shukla",
+    "description": "A one-page software project brief you can copy: the problem, users, first release, integrations, budget and deadline, with notes on each part.",
     "keywords": [
       "custom software development quote",
       "SaaS project brief",
@@ -561,6 +568,31 @@ export const guidesData = [
       "bid-management-software"
     ],
     "sections": [
+      {
+        "heading": "The template: copy and fill in",
+        "body": [
+          {
+            "type": "ul",
+            "items": [
+              "Business and country:",
+              "The problem, in two sentences:",
+              "Who will use it, and how many people:",
+              "The one workflow that must work on day one:",
+              "Platforms: website, Android, iPhone, admin panel:",
+              "Systems it must connect to:",
+              "Existing code, designs or data:",
+              "Products you like, and why:",
+              "Date it is needed, and what depends on that date:",
+              "Budget range, or “not decided”:",
+              "Who approves the work:"
+            ]
+          },
+          {
+            "type": "tip",
+            "text": "Send it by email, WhatsApp or the contact form. You will get questions back before you get a price."
+          }
+        ]
+      },
       {
         "heading": "Start with the business problem",
         "body": [
@@ -626,43 +658,7 @@ export const guidesData = [
         ]
       },
       {
-        "heading": "Working together from India or another country",
-        "body": [
-          {
-            "type": "p",
-            "text": "I am based in Noida, India, and accept freelance enquiries from any country. Include your country or time zone and preferred written review deadlines. We can agree on a communication window, written updates and demonstrations that fit the project. Payment terms and currency are confirmed before work starts."
-          },
-          {
-            "type": "p",
-            "text": "My portfolio includes the VRC Mobility website, a bid management system, HRMS and SaaS work, alongside mobile app projects. Use the project and service pages to identify relevant experience, then ask about the requirements that matter for your own product."
-          }
-        ]
-      },
-      {
-        "heading": "A brief you can copy into your enquiry",
-        "body": [
-          {
-            "type": "ul",
-            "items": [
-              "Business and country:",
-              "Problem we want to solve:",
-              "Users and their main tasks:",
-              "Required platforms: website, Android, iOS or admin dashboard:",
-              "Essential first-release features:",
-              "Existing software, APIs or data to migrate:",
-              "Reference products:",
-              "Preferred launch date and budget range:",
-              "Email or WhatsApp and preferred written review deadlines:"
-            ]
-          },
-          {
-            "type": "tip",
-            "text": "Send this brief through the contact form or WhatsApp. If some answers are unknown, leave them open: discovery is where we clarify them."
-          }
-        ]
-      },
-      {
-        "heading": "Compare the decisions before requesting a quote",
+        "heading": "Three things to settle before work starts",
         "body": [
           {
             "type": "table",
@@ -688,44 +684,37 @@ export const guidesData = [
                 "Agree before approving a milestone"
               ]
             ],
-            "caption": "Scope and responsibility comparison. Published price ranges require confirmation; request an individual quote."
+            "caption": ""
           }
         ]
       }
     ],
     "faqs": [
       {
-        "q": "Can I request a quote without a technical specification?",
-        "a": "Yes. Explain the business problem, users and essential tasks. Gagan can discuss scope and the development approach with you."
+        "q": "What should a software project brief include?",
+        "a": "The problem, the users, the first workflow, the platforms, the systems it connects to, your deadline and a budget range. One page is enough. Screens and technical choices can come later."
       },
       {
-        "q": "Do you accept clients outside India?",
-        "a": "Yes. Gagan Shukla is available for remote freelance development projects worldwide. Communication hours and commercial terms are agreed per project."
+        "q": "Do I need a technical specification to get a quote?",
+        "a": "No. A clear description of the problem and the people involved is more useful. The developer should turn that into a specification, and you should approve it before the build begins."
       },
       {
-        "q": "Do you build websites as well as SaaS and business software?",
-        "a": "Yes. Services include websites, mobile apps, SaaS, CRM, ERP, HRMS and custom bid management software."
+        "q": "Should I tell a developer my budget?",
+        "a": "Yes, at least a range. It lets them suggest what fits in the first release. Without it you may get a careful quote for a product three times larger than you can afford."
       },
       {
-        "q": "Can I discuss this project without a call?",
-        "a": "Yes, send your project brief by email or WhatsApp. I use written questions and milestone reviews to clarify the scope."
-      },
-      {
-        "q": "What should I send to get a useful quote?",
-        "a": "Send the users, essential workflow, required platforms, integrations and any existing code or data. Mention your launch dependencies and budget range if known."
-      },
-      {
-        "q": "Are the prices and timelines fixed packages?",
-        "a": "No, I quote the actual scope and dependencies. The proposal separates development, third-party costs, acceptance checks and ongoing support."
+        "q": "Should I sign an NDA before sending a brief?",
+        "a": "You can describe the problem without the sensitive parts and sign an NDA before sharing the rest. Never send passwords or customer data in a first message."
       }
     ],
-    "intro": "A useful custom software brief explains the business problem, users and one essential workflow before listing features. I need to see existing tools, integration dependencies and how you will approve the result. Use the copyable brief below to describe your website, app, SaaS or CRM project and send it by email or WhatsApp."
+    "intro": "A good software brief fits on one page. It explains the problem, who will use the product, the one workflow that must work first, and anything it has to connect to. Copy the template below, fill in what you know and leave the rest blank. Blanks are normal, and guesses cause more trouble.",
+    "updated": "2026-12-28"
   },
   {
     "slug": "hire-freelance-app-developer-india",
-    "title": "How to Hire a Freelance App Developer in India: A Checklist for Clients Worldwide",
-    "metaTitle": "Choose an App Developer in India | Gagan Shukla",
-    "description": "Choose an App Developer in India: compare scope, dependencies and delivery checks. Send Gagan your project brief by email or WhatsApp.",
+    "title": "How to Hire a Freelance App Developer in India: A Practical Checklist",
+    "metaTitle": "How to Hire an App Developer in India | Gagan Shukla",
+    "description": "How to hire a freelance app developer in India: checking real work, code ownership, time zones, milestone payments and the red flags to avoid.",
     "keywords": [
       "hire freelance app developer india",
       "hire offshore developer india",
@@ -745,7 +734,7 @@ export const guidesData = [
         "body": [
           {
             "type": "p",
-            "text": "Compare developers using relevant shipped work and a written scope, rather than assuming a country guarantees lower cost or better delivery. I am based in Noida, India, and accept freelance project contracts. Ask each provider to explain their role in the portfolio projects closest to your requirements."
+            "text": "The usual reasons are a large pool of mobile developers, fluent working English and lower rates than in the US, UK or Australia. None of that makes any one developer good. The range of quality is wide, which is why the checks below matter more than the country."
           }
         ]
       },
@@ -795,11 +784,11 @@ export const guidesData = [
         ]
       },
       {
-        "heading": "Agree on written communication and review deadlines",
+        "heading": "4. Fix the shared hours and the review day",
         "body": [
           {
             "type": "p",
-            "text": "I handle enquiries and project updates through email and WhatsApp, with no phone or video calls required. Agree who reviews the staging release, how decisions are recorded and a named time zone for approval deadlines. Written acceptance checks make milestone approval explicit."
+            "text": "India is five and a half hours ahead of GMT. That gives UK clients a shared morning, UAE clients almost the whole day, US East Coast clients the start of their day and Australian clients the afternoon. Agree one fixed time each week to review a working build, and keep decisions in writing so nothing depends on memory."
           }
         ]
       },
@@ -808,7 +797,7 @@ export const guidesData = [
         "body": [
           {
             "type": "p",
-            "text": "Agree currency, payment method and milestones in the proposal. Each milestone should have an observable deliverable and acceptance checks. Third-party services and ongoing support need separate ownership and cost responsibilities."
+            "text": "Tie every payment to something you can open and test, not to a date or a percentage. A small first payment, two or three build milestones and a final payment after handover is a common pattern. Agree who covers transfer fees and exchange differences before the first invoice."
           }
         ]
       },
@@ -832,12 +821,12 @@ export const guidesData = [
         "body": [
           {
             "type": "p",
-            "text": "Hiring a freelance developer in India can give you senior-level output at a sustainable cost, as long as you vet for shipped work, protect your IP, plan the time-zone overlap and pay against milestones. If you would like to run this checklist on me, start with a free written scope review."
+            "text": "Check real work, start small, own your accounts and pay for results you can see. If you would like to run this checklist on me, start with a short brief."
           }
         ]
       },
       {
-        "heading": "Compare the decisions before requesting a quote",
+        "heading": "Freelancer, agency or maintenance contract?",
         "body": [
           {
             "type": "table",
@@ -863,7 +852,7 @@ export const guidesData = [
                 "Provide access and reproduction details"
               ]
             ],
-            "caption": "Scope and responsibility comparison. Published price ranges require confirmation; request an individual quote."
+            "caption": ""
           }
         ]
       }
@@ -871,36 +860,29 @@ export const guidesData = [
     "faqs": [
       {
         "q": "Is it safe to hire a freelance developer from India?",
-        "a": "Assess the individual provider, relevant work and written delivery terms rather than assuming a country determines reliability. Agree repository access, acceptance checks, ownership and payment responsibilities before work starts."
+        "a": "Yes, if you control the risk. Keep the code repository, hosting and store accounts in your company name, sign a contract that assigns the code to you, and pay by milestone. If the work stops, you still own everything built so far."
       },
       {
-        "q": "How do I pay a freelancer in India from abroad?",
-        "a": "Agree the currency, payment method and milestone terms in the proposal. Confirm provider availability, transfer charges and who pays recurring service costs before approving the contract."
+        "q": "Where can I find freelance app developers in India?",
+        "a": "Upwork, LinkedIn, Clutch and referrals are the common routes, along with developers’ own websites. Whichever you use, ask for a live app and speak to the person who will write the code."
       },
       {
-        "q": "How do I manage the time difference?",
-        "a": "Use a named time zone for written review deadlines and agree who approves each milestone. I communicate through email and WhatsApp; phone or video calls are not required."
+        "q": "How do I pay a freelancer in India?",
+        "a": "Wise, PayPal, SWIFT transfer and marketplace escrow are all widely used. Compare the fee and exchange rate, because the difference on a large invoice can be significant."
       },
       {
-        "q": "Can I discuss this project without a call?",
-        "a": "Yes, send your project brief by email or WhatsApp. I use written questions and milestone reviews to clarify the scope."
-      },
-      {
-        "q": "What should I send to get a useful quote?",
-        "a": "Send the users, essential workflow, required platforms, integrations and any existing code or data. Mention your launch dependencies and budget range if known."
-      },
-      {
-        "q": "Are the prices and timelines fixed packages?",
-        "a": "No, I quote the actual scope and dependencies. The proposal separates development, third-party costs, acceptance checks and ongoing support."
+        "q": "What contract do I need?",
+        "a": "A short services agreement covering scope, milestones, confidentiality, assignment of the code to you on payment, and support after launch. Have your lawyer check it for larger projects."
       }
     ],
-    "intro": "To choose a freelance app developer in India, check shipped products, the developer’s role and a written first-release scope. I recommend agreeing ownership, acceptance tests, payment milestones and support before work starts. This checklist helps international buyers compare providers; my own project enquiries and reviews use email and WhatsApp without calls."
+    "intro": "To hire a freelance app developer in India safely, check live work, start with a small paid phase, keep every account in your own name and pay by milestone. This checklist explains each step from the side of someone who does this work from Noida.",
+    "updated": "2026-12-28"
   },
   {
     "slug": "flutter-vs-react-native-for-business",
     "title": "Flutter vs React Native: Which Should Your Business Choose?",
     "metaTitle": "Flutter vs React Native for Business | Gagan Shukla",
-    "description": "Flutter vs React Native for Business: compare scope, dependencies and delivery checks. Send Gagan your project brief by email or WhatsApp.",
+    "description": "Flutter or React Native for a business app? A plain comparison from a developer who has built with both, covering cost, hiring, design, updates and MVPs.",
     "keywords": [
       "flutter vs react native",
       "flutter or react native for startup",
@@ -923,7 +905,7 @@ export const guidesData = [
           },
           {
             "type": "p",
-            "text": "I have shipped production apps in both: TruckMitr and an HRMS & CRM app in React Native; AURA, GlowCart, HashKart and TMConnect in Flutter. Here is how I advise clients."
+            "text": "I built TruckMitr and an HRMS app in React Native, and AURA, GlowCart, HashKart and TMConnect in Flutter. This is how I explain the choice to clients."
           }
         ]
       },
@@ -978,33 +960,43 @@ export const guidesData = [
         ]
       },
       {
-        "heading": "Compare the decisions before requesting a quote",
+        "heading": "Side by side",
         "body": [
           {
             "type": "table",
             "headers": [
-              "Decision",
-              "What to define",
-              "What to check"
+              "Question",
+              "Flutter",
+              "React Native"
             ],
             "rows": [
               [
-                "Flutter",
-                "Dart; assess required packages and device APIs",
-                "Check team skills and native integration needs"
+                "Language",
+                "Dart",
+                "JavaScript or TypeScript"
               ],
               [
-                "React Native",
-                "React; assess required libraries and device APIs",
-                "Check team skills and native integration needs"
+                "How screens are drawn",
+                "Its own rendering, identical on every phone",
+                "The phone’s native controls"
               ],
               [
-                "Either framework",
-                "Architecture, permissions and device testing",
-                "Prototype the riskiest requirement before committing"
+                "Best existing team",
+                "New team, or mobile specialists",
+                "React or web developers"
+              ],
+              [
+                "Sharing code with a website",
+                "Possible, rarely ideal for public websites",
+                "Logic and types shared with a React web app"
+              ],
+              [
+                "Updates without a store release",
+                "Needs an extra service",
+                "Well-established options for JavaScript changes"
               ]
             ],
-            "caption": "Scope and responsibility comparison. Published price ranges require confirmation; request an individual quote."
+            "caption": ""
           }
         ]
       }
@@ -1012,36 +1004,29 @@ export const guidesData = [
     "faqs": [
       {
         "q": "Is Flutter or React Native cheaper?",
-        "a": "Neither framework guarantees a cheaper project. I compare the required features, existing team skills, native integrations and device testing before estimating the scope."
+        "a": "Neither is cheaper by default. Building the same app takes similar effort in both. The saving comes from using people who already know the framework and from avoiding features that need custom native code."
       },
       {
-        "q": "Can I switch frameworks later?",
-        "a": "Switching frameworks usually means reworking the mobile interface and its integrations. Backend reuse depends on the architecture and APIs, so I assess those before quoting a migration."
+        "q": "Which is better for a startup MVP?",
+        "a": "The one your developer knows well. If you have no team yet and design matters, Flutter is a good default. If you already have a React web product, React Native lets you reuse more."
       },
       {
-        "q": "Which is better for an MVP?",
-        "a": "Either can support a business MVP when it fits the product requirements. I review the existing team, required device APIs and the riskiest user journey before recommending a framework."
+        "q": "Can I switch from one to the other later?",
+        "a": "You would rewrite the app itself, while the backend and database can stay. That is another reason to keep business rules on the server and not inside the app."
       },
       {
-        "q": "Can I discuss this project without a call?",
-        "a": "Yes, send your project brief by email or WhatsApp. I use written questions and milestone reviews to clarify the scope."
-      },
-      {
-        "q": "What should I send to get a useful quote?",
-        "a": "Send the users, essential workflow, required platforms, integrations and any existing code or data. Mention your launch dependencies and budget range if known."
-      },
-      {
-        "q": "Are the prices and timelines fixed packages?",
-        "a": "No, I quote the actual scope and dependencies. The proposal separates development, third-party costs, acceptance checks and ongoing support."
+        "q": "Is it easier to hire Flutter or React Native developers?",
+        "a": "React Native draws on the larger JavaScript community. Flutter developers are also easy to find in India. Judge candidates by published apps, whichever framework they use."
       }
     ],
-    "intro": "Choose Flutter or React Native around your product’s device requirements and the team maintaining it. I have used both frameworks in portfolio projects, including Flutter for TMConnect and React Native for TruckMitr. Compare existing skills, native integrations, offline behaviour and release ownership before treating either framework as the automatic cheaper option."
+    "intro": "Choose Flutter for a design-led app that should look the same on every phone. Choose React Native if your team already writes React or wants to share code with a web app. For most business apps either one works, and the team maintaining it matters more. I have built apps with both.",
+    "updated": "2026-12-28"
   },
   {
     "slug": "custom-crm-vs-zoho-hubspot-salesforce",
-    "title": "Custom CRM vs Zoho, HubSpot or Salesforce: When Should You Build Your Own?",
-    "metaTitle": "Custom CRM vs Ready-Made CRM | Gagan Shukla",
-    "description": "Custom CRM vs Ready-Made CRM: compare scope, dependencies and delivery checks. Send Gagan your project brief by email or WhatsApp.",
+    "title": "Custom CRM vs Zoho, HubSpot or Salesforce: When to Build Your Own",
+    "metaTitle": "Custom CRM vs Zoho & HubSpot | Gagan Shukla",
+    "description": "When Zoho, HubSpot or Salesforce is enough, when a custom CRM pays off, and a four-question test to decide, from a developer who builds telecalling CRMs.",
     "keywords": [
       "custom crm vs hubspot",
       "custom crm development",
@@ -1097,7 +1082,7 @@ export const guidesData = [
           },
           {
             "type": "p",
-            "text": "I built exactly this kind of system with TMConnect, a Flutter CRM for telecallers and field agents, and an HRMS & CRM app published on both app stores."
+            "text": "TMConnect, which I built in Flutter for telecallers and field agents, follows this pattern: separate dashboards by role, and a mobile screen designed around the next call and not around the database."
           }
         ]
       },
@@ -1120,7 +1105,7 @@ export const guidesData = [
         ]
       },
       {
-        "heading": "Compare the decisions before requesting a quote",
+        "heading": "Three options, not two",
         "body": [
           {
             "type": "table",
@@ -1146,38 +1131,31 @@ export const guidesData = [
                 "Budget for hosting, migration and maintenance"
               ]
             ],
-            "caption": "Scope and responsibility comparison. Published price ranges require confirmation; request an individual quote."
+            "caption": ""
           }
         ]
       }
     ],
     "faqs": [
       {
-        "q": "How long does a custom CRM take to build?",
-        "a": "I assess this after reviewing your workflow and dependencies. Scope, milestones, ownership and any external costs are agreed in the written proposal."
+        "q": "Is a custom CRM cheaper than Zoho or HubSpot?",
+        "a": "Usually not in the first year. It can be over several years if you have many users, because there is no per-seat fee. Compare three years of licences against the build plus hosting and maintenance."
       },
       {
-        "q": "Can I migrate data from Zoho or HubSpot?",
-        "a": "I can assess migration after reviewing the available exports or API access. The scope defines contacts, deals, history, field mapping and reconciliation checks; not every record is automatically exportable."
+        "q": "Can I keep my CRM and add a custom mobile app?",
+        "a": "Yes, and it is often the best first step. The app reads and writes through the CRM’s API, so field staff get simple screens while managers keep the reports they know."
       },
       {
-        "q": "Do custom CRMs have mobile apps?",
-        "a": "They can. Companion Android/iOS apps for field teams are one of the main reasons businesses go custom."
+        "q": "Can data be moved out of Zoho or HubSpot?",
+        "a": "Both allow exports of contacts, companies and deals. Notes, attachments and email history take more care. Always run a trial import and check a sample by hand."
       },
       {
-        "q": "Can I discuss this project without a call?",
-        "a": "Yes, send your project brief by email or WhatsApp. I use written questions and milestone reviews to clarify the scope."
-      },
-      {
-        "q": "What should I send to get a useful quote?",
-        "a": "Send the users, essential workflow, required platforms, integrations and any existing code or data. Mention your launch dependencies and budget range if known."
-      },
-      {
-        "q": "Are the prices and timelines fixed packages?",
-        "a": "No, I quote the actual scope and dependencies. The proposal separates development, third-party costs, acceptance checks and ongoing support."
+        "q": "Who maintains a custom CRM?",
+        "a": "You need someone responsible for it: a monthly arrangement with the developer, or your own team with the code and documentation. Budget for it from the beginning."
       }
     ],
-    "intro": "Choose a configurable CRM when standard sales workflows fit your business; consider custom development when specific field or office processes cannot be supported adequately. I compare workflow fit, integration access, data migration and ongoing maintenance before recommending a build. TMConnect and HRMS/CRM are relevant examples to review alongside your existing CRM requirements."
+    "intro": "Start with Zoho, HubSpot or Salesforce unless your sales process cannot fit inside them. A custom CRM pays off when per-user fees keep growing, when field staff need a simple phone app, or when your team already works around the CRM in spreadsheets.",
+    "updated": "2026-12-28"
   }
 ];
 

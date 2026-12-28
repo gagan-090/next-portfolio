@@ -24,7 +24,7 @@ export async function generateMetadata({ params }) {
     keywords: guide.keywords,
     type: 'article',
   });
-  meta.openGraph = { ...meta.openGraph, publishedTime: guide.published, authors: [site.name] };
+  meta.openGraph = { ...meta.openGraph, publishedTime: guide.published, modifiedTime: guide.updated, authors: [site.name] };
   return meta;
 }
 
@@ -66,7 +66,7 @@ export default async function GuidePage({ params }) {
         headline: guide.title,
         description: guide.description,
         datePublished: guide.published,
-        dateModified: guide.published,
+        dateModified: guide.updated,
         author: { '@id': `${SITE_URL}/#person`, '@type': 'Person', name: site.name, url: SITE_URL },
         publisher: { '@id': `${SITE_URL}/#person` },
         image: absoluteUrl('/opengraph-image'),
@@ -80,7 +80,7 @@ export default async function GuidePage({ params }) {
           <h1 className="font-headline-lg text-4xl md:text-5xl font-bold text-on-surface leading-[1.1] tracking-tight mb-6">{guide.title}</h1>
           <p className="font-body-main text-[19px] text-on-surface-variant leading-relaxed mb-6">{guide.intro}</p>
           <p className="font-label-mono text-[12px] text-on-surface-variant">
-            By <Link href="/about" className="text-on-surface underline underline-offset-2">{site.name}</Link> · <time dateTime={guide.published}>{new Date(guide.published).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</time> · {guide.readingTime} min read
+            By <Link href="/about" className="text-on-surface underline underline-offset-2">{site.name}</Link> · Updated <time dateTime={guide.updated}>{new Date(guide.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</time> · {guide.readingTime} min read
           </p>
         </header>
 
@@ -103,7 +103,7 @@ export default async function GuidePage({ params }) {
               </ul>
               <div className="border border-outline-variant p-6">
                 <p className="font-body-main font-bold text-on-surface mb-2">Need a developer?</p>
-                <p className="text-[14px] text-on-surface-variant mb-4">Send your requirements by email or WhatsApp for a written scope review. No calls required.</p>
+                <p className="text-[14px] text-on-surface-variant mb-4">Send a short brief by email or WhatsApp. I reply with questions, then a written scope and price.</p>
                 <Link href="/contact" className="block text-center bg-[#0A0A0A] text-white py-3 font-label-mono text-[11px] uppercase tracking-widest hover:bg-primary">Get a Quote</Link>
               </div>
             </nav>

@@ -18,7 +18,6 @@ export const Contact = () => {
     country: '',
     projectType: '',
     budget: '',
-    subject: '',
     message: ''
   });
   const [submitted, setSubmitted] = useState(false);
@@ -39,7 +38,7 @@ export const Contact = () => {
     if (formData.name && formData.email) {
       setIsSubmitting(true);
       
-      const subject = [formData.projectType, formData.subject].filter(Boolean).join(' — ') || 'Website enquiry';
+      const subject = formData.projectType || 'Website enquiry';
       const message = [
         formData.message,
         '',
@@ -69,7 +68,7 @@ export const Contact = () => {
 
         trackLeadEvent('generate_lead', { lead_source: 'project_form' });
         setSubmitted(true);
-        setFormData({ name: '', email: '', phone: '', country: '', projectType: '', budget: '', subject: '', message: '' });
+        setFormData({ name: '', email: '', phone: '', country: '', projectType: '', budget: '', message: '' });
       } catch {
         setError(`Your enquiry could not be saved. Please try again or email ${site.email}. You can also reach me on WhatsApp.`);
       } finally {
@@ -102,7 +101,7 @@ export const Contact = () => {
               Let's build<br />something great.
             </h1>
             <p className="font-body-main text-[17px] text-on-surface-variant mt-8 max-w-2xl leading-relaxed">
-              I am available for freelance projects only. Tell me about your app, website, SaaS, CRM, HRMS or bid management project, wherever you are. Send your users, essential workflow, integrations and launch needs. I review the scope in writing by email or WhatsApp; no phone or video calls.
+              Tell me what you want built and who will use it. A few lines are enough. I read every message myself and reply with questions, then a written scope and price.
             </p>
           </div>
         </motion.div>
@@ -143,7 +142,7 @@ export const Contact = () => {
               <div>
                 <span className="inline-flex items-center gap-2 bg-[#F5F8FF] text-primary px-4 py-2.5 font-label-mono text-[11px] border border-[#2563EB]/20">
                   <span className="w-2 h-2 bg-[#2563EB] rounded-full animate-pulse"></span>
-                  Email & WhatsApp only — no calls
+                  Taking new projects
                 </span>
               </div>
               <div>
@@ -161,7 +160,7 @@ export const Contact = () => {
           {/* Right Column: Form */}
           <div className="md:col-span-7">
             <div className="bg-white border border-outline-variant p-8 md:p-12">
-              <p className="font-body-main text-sm text-on-surface-variant mb-6">Clients from any country are welcome. Share your requirements and timeline; budget and WhatsApp number are optional.</p>
+              <p className="font-body-main text-sm text-on-surface-variant mb-6">Only your name, email and message are required.</p>
               <a href="/guides/plan-custom-software-project" className="inline-block text-sm text-primary underline underline-offset-4 mb-6">Need help writing your project brief?</a>
               <form id="project-brief" onSubmit={handleSubmit} className="flex flex-col gap-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -236,25 +235,13 @@ export const Contact = () => {
                     className="bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary transition-colors font-body-main rounded-none"
                   />
                   <datalist id="country-list">
-                    {['India', 'United States', 'United Kingdom', 'United Arab Emirates', 'Canada', 'Australia', 'Singapore', 'Germany', 'Netherlands', 'Saudi Arabia'].map((c) => <option key={c} value={c} />)}
+                    {['India', 'United States', 'United Kingdom', 'United Arab Emirates', 'Canada', 'Australia', 'Singapore', 'South Africa', 'Germany', 'Saudi Arabia'].map((c) => <option key={c} value={c} />)}
                   </datalist>
                 </div>
                 <div className="flex flex-col gap-2">
-                  <label htmlFor="budget" className="font-label-mono text-label-mono uppercase text-on-surface-variant">Your budget and currency (optional)</label>
+                  <label htmlFor="budget" className="font-label-mono text-label-mono uppercase text-on-surface-variant">Budget <span className="normal-case">(optional)</span></label>
                   <input id="budget" type="text" name="budget" value={formData.budget} onChange={handleInputChange} placeholder="Your range and currency, or not sure yet" className="bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary font-body-main rounded-none" />
-                  <p className="font-body-main text-sm text-on-surface-variant">This is your planning budget, not a published service price. A quote follows the scope review.</p>
-                </div>
-                <div className="flex flex-col gap-2">
-                  <label htmlFor="subject" className="font-label-mono text-label-mono uppercase text-on-surface-variant">Subject</label>
-                  <input
-                    id="subject"
-                    type="text"
-                    name="subject"
-                    value={formData.subject}
-                    onChange={handleInputChange}
-                    placeholder="Project Inquiry"
-                    className="bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary transition-colors font-body-main rounded-none"
-                  />
+                  <p className="font-body-main text-sm text-on-surface-variant">A rough range helps me suggest what fits in the first release.</p>
                 </div>
                 <div className="flex flex-col gap-2">
                   <label htmlFor="message" className="font-label-mono text-label-mono uppercase text-on-surface-variant">Message</label>
@@ -278,7 +265,7 @@ export const Contact = () => {
                 
                 {submitted && (
                   <div role="status" className="bg-green-50 border border-green-200 text-green-800 p-4 font-body-main text-sm">
-                    Thank you! Your enquiry has been saved. I will review your brief and reply by email.
+                    Thank you! Your message has been received. I will reply by email. If it is urgent, message me on WhatsApp too.
                   </div>
                 )}
 
@@ -302,8 +289,8 @@ export const Contact = () => {
         <h2 className="font-headline-md text-[32px] md:text-headline-md text-on-surface mb-12">What happens next</h2>
         <ol className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            ['01', 'Review your brief', 'I review your workflow and respond with written questions or next steps.'],
-            ['02', 'Written scope review', 'We clarify users, essential features and dependencies through email or WhatsApp. No calls.'],
+            ['01', 'Review your brief', 'I read your message and reply with questions, or tell you if I am not the right fit.'],
+            ['02', 'Agree the scope', 'We settle who uses it, what the first release must do and what it connects to.'],
             ['03', 'Fixed quote & plan', 'A written scope, milestone plan and fixed price, so you know exactly what you get.'],
           ].map(([n, title, desc]) => (
             <li key={n} className="border-t-2 border-on-surface pt-6">

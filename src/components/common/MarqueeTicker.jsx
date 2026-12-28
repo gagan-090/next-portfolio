@@ -5,10 +5,11 @@ export const MarqueeTicker = ({ text = "FLUTTER DEVELOPER • REACT NATIVE EXPER
   const repeatedText = `${text} • ${text} • ${text} • ${text} • `;
 
   return (
-    <div className="marquee-container bg-[#0A0A0A] text-white py-5 uppercase font-label-mono text-[12px] tracking-[0.2em] border-y border-outline-variant select-none">
+    <div aria-hidden="true" className="marquee-container bg-[#0A0A0A] text-white py-5 uppercase font-label-mono text-[12px] tracking-[0.2em] border-y border-outline-variant select-none">
       <div className="marquee-content flex gap-4 whitespace-nowrap">
-        <span>{repeatedText}</span>
-        <span>{repeatedText}</span>
+        {/* Decorative: drawn by CSS so the repeated words are not read as page content */}
+        <span className="marquee-text" data-text={repeatedText} />
+        <span className="marquee-text" data-text={repeatedText} />
       </div>
     </div>
   );

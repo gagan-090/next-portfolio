@@ -12,7 +12,7 @@ export default function manifest() {
     lang: 'en',
     categories: ['portfolio', 'technology', 'business'],
     icons: [
-      { src: '/favicon.png', sizes: '192x192', type: 'image/png' },
+      { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
       { src: '/favicon.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
     ],
   };

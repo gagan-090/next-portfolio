@@ -19,34 +19,11 @@ export const metadata = {
 };
 
 const homeFaqs = [
-  {
-    "q": "What logistics software do you build?",
-    "a": "I scope driver apps, dispatch workflows and business dashboards for logistics teams. TruckMitr and TMConnect are relevant work you can review in my portfolio."
-  },
-  {
-    "q": "How much development experience do you have?",
-    "a": "I have 4+ years of development experience, with 28+ clients served and 20+ projects delivered across my work. These are owner-reported portfolio totals, not promises of results for a new project."
-  },
-  {
-    "q": "Can you also build websites and SaaS products?",
-    "a": "Yes, I offer freelance website, app, SaaS, CRM, HRMS and bid management development. My work includes VRC Mobility and the business software examples in my portfolio."
-  },
-  {
-    "q": "Can we work without calls?",
-    "a": "Yes, I handle project enquiries and written reviews through email and WhatsApp. Send your brief through the contact form or directly by email; no call booking is required."
-  },
-  {
-    "q": "How much will my project cost?",
-    "a": "I quote the scope after reviewing users, essential features, integrations and existing assets. The proposal separates development, recurring services and ongoing support."
-  },
-  {
-    "q": "Can international businesses work with you?",
-    "a": "Yes, I accept remote freelance project enquiries from India and worldwide. Scope, review deadlines, currency, payments and ownership are agreed in writing."
-  },
-  {
-    "q": "Where are you based?",
-    "a": "I am based in Noida, Uttar Pradesh, India. The country pages describe markets I can serve remotely and do not claim offices or client references in every location."
-  }
+  { q: 'What does Gagan Shukla build?', a: 'Mobile apps, logistics and driver apps, CRMs, HR and business software, websites and SaaS products. TruckMitr, a logistics app on Google Play, and TMConnect, a CRM for calling and field teams, are good examples of the work.' },
+  { q: 'How much experience do you have?', a: 'More than four years of development experience in total, including company roles at Codelevate, Easyian and TruckMitr since October 2024. I have served 28+ clients and delivered 20+ projects.' },
+  { q: 'How much will my project cost?', a: 'It depends on the user roles, the integrations and how much must work offline. Send a short brief and you get a written price with the build and the running costs listed separately. The cost guide shows what buyers have budgeted for similar apps.' },
+  { q: 'Do you work with clients outside India?', a: 'Yes. I work with clients in India and abroad from Noida. Each country page shows the hours we would share, for example the whole morning with the UK and almost the full day with the UAE.' },
+  { q: 'What happens after I send a message?', a: 'I read it myself and reply with questions. Once the scope is clear you get a written plan with milestones and a price. Work starts after you approve it.' },
 ];
 
 export default async function HomePage() {
@@ -57,12 +34,12 @@ export default async function HomePage() {
       <JsonLd data={faqSchema(homeFaqs)} />
       <HomeView latestBlogs={latestBlogs || []} faqs={homeFaqs} />
       <section className="max-w-[1200px] mx-auto px-gutter pb-16">
-        <h2 className="font-headline-md text-2xl font-bold mb-4">Choose the scope for your first release</h2>
-        <ScopeTable headers={['Project', 'First-release focus', 'What changes the quote']} rows={[
-          ['Logistics app', 'One driver-to-office workflow', 'Offline actions, tracking and integrations'],
-          ['Website', 'Clear services and working enquiry routes', 'Content, CMS and existing code'],
-          ['SaaS or business software', 'One customer or staff workflow', 'Roles, tenant access, billing and migration'],
-        ]} caption="Quotes follow a written scope review. Development, operating services and support are separate decisions." />
+        <h2 className="font-headline-md text-2xl font-bold mb-4">Where most projects start</h2>
+        <ScopeTable headers={['Project', 'A good first release', 'What adds to the price']} rows={[
+          ['Logistics app', 'One trip, from booking to proof of delivery', 'Offline use, live tracking, links to other systems'],
+          ['Website', 'Clear services and an enquiry form that works', 'Number of page designs, content editing'],
+          ['SaaS or business software', 'One customer or staff workflow, done properly', 'User roles, billing, moving old data'],
+        ]} />
       </section>
     </>
   );

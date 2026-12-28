@@ -19,7 +19,7 @@ export default function DeliveredProjectPage({ project }) {
           {project.url && <a href={project.url} target="_blank" rel="noopener noreferrer" className="inline-block mt-6 text-primary underline underline-offset-4">Visit the website: vrcmobility.in ↗</a>}
         </header>
         {project.results && <section className="max-w-3xl mt-12" aria-labelledby="project-results">
-          <h2 id="project-results" className="font-headline-md text-3xl font-bold mb-6">Reported project results</h2>
+          <h2 id="project-results" className="font-headline-md text-3xl font-bold mb-6">Results</h2>
           <dl className="grid sm:grid-cols-2 gap-6">
             {project.results.map((result) => <div key={result.label} className="border border-outline-variant p-6">
               <dt className="font-body-main text-on-surface-variant mb-3">{result.label}</dt>
@@ -27,11 +27,10 @@ export default function DeliveredProjectPage({ project }) {
             </div>)}
           </dl>
           <p className="font-body-main text-sm text-on-surface-variant mt-5 leading-relaxed">{project.resultNote}</p>
-          <p className="font-body-main text-on-surface-variant mt-5 leading-relaxed">For a new lead-generation website, we define the audience, useful service content, enquiry routes and measurement before deciding the page structure. Page volume alone does not establish the value of a new project.</p>
         </section>}
         <section className="max-w-3xl mt-14 border-t border-outline-variant pt-10">
           <h2 className="font-headline-md text-3xl font-bold mb-5">Planning a similar project?</h2>
-          <p className="font-body-main text-on-surface-variant leading-relaxed mb-5">I am available for freelance {project.category.toLowerCase()} projects for Indian and international clients. We start with your users, business workflow and essential features, then agree on the scope, milestones and delivery plan.</p>
+          <p className="font-body-main text-on-surface-variant leading-relaxed mb-5">I take on {project.category.toLowerCase()} projects for clients in India and abroad. We start with your users, business workflow and essential features, then agree on the scope, milestones and delivery plan.</p>
           <p className="font-body-main text-on-surface-variant leading-relaxed mb-6">Send your requirements, any reference products, your preferred timeline and budget range. For an existing product, tell me what needs to change. I can discuss the development approach and a project-specific quote with you.</p>
           <div className="flex flex-wrap gap-5">
             <Link href={`/services/${project.service}`} className="text-primary underline underline-offset-4">{service?.name}</Link>
@@ -40,7 +39,7 @@ export default function DeliveredProjectPage({ project }) {
           </div>
         </section>
       </article>
-      <HireCta title={`Build your next ${project.id === 'vrc-mobility' ? 'business website' : project.id === 'saas-software' ? 'SaaS product' : 'bid management system'}.`} service={project.service} />
+      <HireCta title={`Build your next ${project.id === 'vrc-mobility' ? 'business website' : 'bid management system'}.`} service={project.service} />
     </div>
   );
 }

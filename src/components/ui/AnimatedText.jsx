@@ -82,30 +82,28 @@ const AnimatedText = ({
   return (
     <MotionTag
       className={`inline-block ${className}`}
-      // Screen readers get the whole phrase once instead of letter-by-letter spans
-      aria-label={ariaHidden ? undefined : text}
       aria-hidden={ariaHidden || undefined}
-      style={{ perspective: splitBy === "char" ? "1000px" : undefined }}
+      style={splitBy === "char" ? { perspective: "1000px", whiteSpace: "nowrap" } : undefined}
       variants={containerVariants}
       custom={{ stagger: stagger || defaultStagger, delay }}
       initial="hidden"
       whileInView="visible"
       viewport={{ once, amount: 0.3 }}
     >
+      {/* The real phrase for screen readers, crawlers and AI tools. The animated pieces are drawn by CSS. */}
+      <span className="sr-only">{text}</span>
       {items.map((item, i) => (
         <motion.span
           key={i}
+          data-text={splitBy === "word" && i < items.length - 1 ? `${item}\u00A0` : item}
           variants={variants}
-          className="inline-block"
+          className="inline-block anim-piece"
           aria-hidden="true"
           style={{ 
             transformOrigin: "bottom",
             whiteSpace: splitBy === "char" ? "pre" : undefined 
           }}
-        >
-          {item}
-          {splitBy === "word" && i < items.length - 1 ? "\u00A0" : ""}
-        </motion.span>
+        />
       ))}
     </MotionTag>
   );

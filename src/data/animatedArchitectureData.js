@@ -64,21 +64,6 @@ export const truckmitrGraph = {
   ]
 };
 
-export const tmconnactGraph = {
-  nodes: [
-    { id: 'task', label: 'Flutter BG Task', icon: 'background_replace', x: 15, y: 50 },
-    { id: 'ws', label: 'WebSockets', icon: 'wifi_tethering', x: 50, y: 25 },
-    { id: 'sms', label: 'Cellular SMS', icon: 'cell_tower', x: 50, y: 75 },
-    { id: 'core', label: 'Logistics Core', icon: 'dns', x: 85, y: 50 }
-  ],
-  edges: [
-    { source: 'task', target: 'ws' },
-    { source: 'task', target: 'sms' },
-    { source: 'ws', target: 'core' },
-    { source: 'sms', target: 'core' }
-  ]
-};
-
 export const hrmsGraph = {
   nodes: [
     { id: 'client', label: 'React Native', icon: 'smartphone', x: 15, y: 50 },

@@ -6,9 +6,9 @@ import { pageMetadata } from '@/lib/site';
 export const revalidate = 3600;
 
 export const metadata = pageMetadata({
-  title: 'Engineering Journal — Flutter, React Native & Full Stack Articles',
+  title: 'Flutter, React Native & Web Development Blog | Gagan Shukla',
   description:
-    'Technical articles by Gagan Shukla on Flutter, React Native, Next.js, Supabase, app architecture, performance optimisation and building CRM/ERP software that scales.',
+    'Technical articles on Flutter, React Native, React, databases, API security and app performance by Gagan Shukla, app developer in Noida, India.',
   path: '/blog',
   keywords: ['Flutter Blog', 'React Native Tutorials', 'Next.js Articles', 'Software Architecture Blog'],
 });

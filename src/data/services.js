@@ -14,13 +14,13 @@ export const engagementModels = [
   },
   {
     icon: 'badge',
-    title: 'Freelance Development Retainer',
-    desc: 'A freelance project contract for a reserved block of development work, with agreed scope, review hours and deliverables.',
+    title: 'Dedicated Developer',
+    desc: 'A reserved share of my working week for teams that need a developer over several months, with a shared task list and regular releases.',
   },
 ];
 
 export const processSteps = [
-  { step: '01', title: 'Written project brief', desc: 'Send your workflow by email or WhatsApp. I clarify scope, dependencies and acceptance checks in writing; no call required.' },
+  { step: '01', title: 'Written project brief', desc: 'Tell me what you want built and who will use it. I reply with questions, then a written scope and price.' },
   { step: '02', title: 'Plan & Design', desc: 'User flows, database schema and clickable UI screens, approved by you before any code is written.' },
   { step: '03', title: 'Build in Sprints', desc: 'Reviewable releases on a staging link. Written updates and review deadlines are agreed in the proposal.' },
   { step: '04', title: 'Launch', desc: 'Play Store / App Store submission, domain, hosting, SSL and analytics, handled end to end.' },
@@ -30,12 +30,12 @@ export const processSteps = [
 export const servicesData = [
   {
     "slug": "logistics-app-development",
-    "name": "Freelance Logistics App Developer",
+    "name": "Logistics App Development",
     "shortName": "Logistics & Fleet Software",
     "icon": "local_shipping",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Freelance Logistics App Developer | Gagan Shukla",
-    "metaDescription": "I build logistics & fleet software for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "Driver apps, dispatch dashboards and fleet workflows that keep working when the signal drops.",
+    "metaTitle": "Logistics & Driver App Developer | Gagan Shukla",
+    "metaDescription": "Driver apps, dispatch dashboards and fleet software from the developer who built the TruckMitr app. Offline trips, GPS, proof of delivery and CRM links.",
     "keywords": [
       "logistics app developer",
       "freelance logistics software developer",
@@ -44,7 +44,7 @@ export const servicesData = [
       "truck booking app development",
       "logistics CRM development"
     ],
-    "intro": "I provide freelance logistics app development for businesses that need driver assignments, trip status, proof of delivery and dispatch dashboards. My relevant work includes TruckMitr and TMConnect. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build driver apps, dispatch dashboards and transport CRMs for logistics companies. I developed the TruckMitr app for Indian truck drivers and transporters, and the TMConnect CRM its field and calling teams use, so I know what happens to a trip record when the phone loses signal halfway down a highway.",
     "problems": [
       "Drivers and field staff work in areas where mobile connectivity is unreliable.",
       "Jobs, driver records and follow-ups are split across calls, messages and spreadsheets.",
@@ -94,7 +94,7 @@ export const servicesData = [
     ],
     "relatedProjects": [
       "truckmitr",
-      "TMConnact",
+      "tmconnect",
       "hrms-crm"
     ],
     "relatedGuides": [
@@ -105,42 +105,34 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your logistics & fleet software service include?",
-        "a": "I scope driver assignments, trip status, proof of delivery and dispatch dashboards around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "Who can build a logistics app for my transport company?",
+        "a": "I am a freelance developer who has built and shipped TruckMitr, a logistics app on Google Play for truck drivers and transporters. I build driver apps, dispatch dashboards and transport CRMs for companies in India and abroad."
       },
       {
-        "q": "How much does logistics & fleet software cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "What should the first version of a logistics app include?",
+        "a": "One complete trip: create it, assign a driver, update its status, capture proof of delivery and show all of that to the office. Rates, invoices and customer portals are easier to add once drivers are using the basics every day."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "How does a driver app work without internet?",
+        "a": "The day’s trips are stored on the phone. Status changes, photos and signatures are saved locally and sent when the connection returns, and the office can see which updates are still waiting."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
+        "q": "Can you add live GPS tracking?",
+        "a": "Yes. Continuous tracking uses more battery and mobile data, so I first ask which decisions depend on it. Many fleets only need location at pickup, at delivery and when a trip is running late."
       },
       {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes TruckMitr and TMConnect. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "Can the app connect to our existing TMS or CRM?",
+        "a": "If it has an API or a scheduled export, usually yes. Share the product name and its documentation before I quote, because access rules and fees differ a lot between vendors."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your logistics & fleet software project",
-        "text": "I begin with one complete trip: assignment, pickup, delivery and office confirmation. I ask you to show the exception cases, including reassignment, poor connectivity and missing delivery evidence. We agree which actions work offline and how the office distinguishes a stale position from a current one."
+        "heading": "Start with one trip, end to end",
+        "text": "I ask you to walk me through one real trip: who creates it, who the driver hears from, what is signed at delivery and who gets paid. Then we go through the bad days, such as a truck swapped at the last minute, a dead phone or a customer who refuses the load. Those cases decide the design far more than the feature list does."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of a logistics app",
+        "text": "Three things matter most: how much must work offline, whether location is tracked continuously or only at key stops, and how many outside systems it has to talk to. A driver app with a simple office dashboard is a very different project from one that also syncs with a transport management system and an accounting package."
       }
     ],
     "comparison": {
@@ -166,25 +158,25 @@ export const servicesData = [
           "Existing TMS APIs, data migration and tracking requirements"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your logistics brief"
   },
   {
     "slug": "bid-management-software",
-    "name": "Custom Bid Management Developer",
+    "name": "Bid Management Software Development",
     "shortName": "Bid & Tender Management",
     "icon": "description",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Custom Bid Management Developer | Gagan Shukla",
-    "metaDescription": "I build bid & tender management for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "One place for every tender: deadlines, documents, approvals and the reason you won or lost.",
+    "metaTitle": "Bid & Tender Management Software | Gagan Shukla",
+    "metaDescription": "Custom bid and tender management software: deadline tracking, document checklists, approvals and win-loss reports, built around how your team already bids.",
     "keywords": [
       "bid management software development",
       "tender management system developer",
       "procurement software developer",
       "custom bidding software"
     ],
-    "intro": "I provide custom bid management software development for businesses that need tender records, document checklists, submission deadlines and approval workflows. My relevant work includes the bid management system. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build bid management systems for companies that tender regularly and are tired of tracking deadlines in spreadsheets. The system keeps each opportunity, its documents, its approvals and its submission date together, so nobody finds out on the last afternoon that a certificate has expired or a signature is missing.",
     "problems": [
       "Bid documents and deadlines are spread across spreadsheets and inboxes.",
       "Your approval process needs clear owners and visibility.",
@@ -233,42 +225,30 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your bid & tender management service include?",
-        "a": "I scope tender records, document checklists, submission deadlines and approval workflows around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "What is bid management software?",
+        "a": "It is a system that tracks each tender from discovery to result: the deadline, required documents, responsible people, approvals, submitted price and outcome. It replaces the mix of spreadsheets, email threads and shared folders most teams start with."
       },
       {
-        "q": "How much does bid & tender management cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "When is custom bid software better than a ready-made tool?",
+        "a": "When your approval chain, document rules or pricing sheet do not fit the standard tool, or when per-user fees grow faster than the value. If your process is simple, a ready-made product is cheaper and I will say so."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Can it remind us about expiring documents?",
+        "a": "Yes. Certificates, registrations and bank guarantees can each carry an expiry date, with reminders to a named person and a warning when an open bid depends on a document that will lapse."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes the bid management system. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "Can tenders be imported automatically?",
+        "a": "Sometimes. It depends on whether the portal offers a feed or an export and what its terms allow. I check the portals you use before promising automation, and design manual entry to be fast either way."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your bid & tender management project",
-        "text": "I map a tender from discovery to submission before designing the dashboard. I need the actual document checklist, approval owners and rules for deadline changes. The first release should make incomplete submissions visible, rather than adding an automatic tender feed before its access and reliability are understood."
+        "heading": "Map one bid you nearly missed",
+        "text": "The best starting point is a tender that went wrong. We trace who found it, who decided to bid, which documents were late and who approved the price. That gives us the roles, the checklist and the reminders for the first version, and it shows which reports your management will actually open."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of a bid system",
+        "text": "The main factors are the number of approval levels, how your document library is organised and whether tenders are typed in or pulled from a portal. Importing from government or private portals depends on what each one allows, so I treat it as a separate step instead of hiding it in the base price."
       }
     ],
     "comparison": {
@@ -294,7 +274,7 @@ export const servicesData = [
           "Retention rules and the systems providing tender data"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your tender workflow",
     "relatedGuides": [
@@ -304,12 +284,12 @@ export const servicesData = [
   },
   {
     "slug": "mobile-app-development",
-    "name": "Freelance Flutter App Developer",
+    "name": "Flutter & React Native App Development",
     "shortName": "Mobile Apps",
     "icon": "smartphone",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Freelance Flutter App Developer | Gagan Shukla",
-    "metaDescription": "I build mobile apps for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "One codebase for Android and iOS, tested on the phones your users actually own.",
+    "metaTitle": "Freelance Flutter & React Native Developer | Gagan Shukla",
+    "metaDescription": "Freelance Flutter and React Native developer in India. Android and iOS apps with offline sync, payments, maps and push, through to store release.",
     "relatedGuides": [
       "choose-best-freelance-developer",
       "logistics-app-development-requirements",
@@ -324,7 +304,7 @@ export const servicesData = [
       "iOS App Developer",
       "Cross Platform App Development"
     ],
-    "intro": "I provide freelance Flutter app development for businesses that need Android and iOS workflows, account access, notifications and backend integration. My relevant work includes TruckMitr, TMConnect and HRMS/CRM. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build Android and iOS apps in Flutter and React Native, and native Android apps in Kotlin when a project needs it. I take an app from the first screens to the Play Store and App Store, including the parts that are easy to forget: permissions, offline behaviour, crash reports and store review.",
     "problems": [
       "Your app idea needs to launch on Android and iOS without paying for two separate teams.",
       "Your current app is slow, crashes, or breaks when users lose network connection.",
@@ -376,46 +356,38 @@ export const servicesData = [
     "relatedProjects": [
       "truckmitr",
       "aura",
-      "TMConnact"
+      "tmconnect"
     ],
     "faqs": [
       {
-        "q": "What does your mobile apps service include?",
-        "a": "I scope Android and iOS workflows, account access, notifications and backend integration around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "Should I hire a Flutter or a React Native developer?",
+        "a": "Choose Flutter for a design-led app that must look identical on every phone. Choose React Native if your team already works in React or needs to share code with a web app. I build with both, so the recommendation follows your project."
       },
       {
-        "q": "How much does mobile apps cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "Can you publish the app to the Play Store and App Store?",
+        "a": "Yes. I prepare the builds, store listings, privacy answers and test tracks. The developer accounts should be in your company name, and review times are decided by Google and Apple."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Can you fix or finish an existing app?",
+        "a": "Yes. I begin with a short review of the code, the crash reports and the release setup. You get a plain list of what is broken, what is risky and what is fine before deciding how much to spend."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
+        "q": "Do you build native Android apps in Kotlin?",
+        "a": "Yes, when the app depends heavily on device features or only needs Android. For a product that must run on iPhone as well, one Flutter or React Native codebase is normally the better value."
       },
       {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes TruckMitr, TMConnect and HRMS/CRM. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "What happens after the app is launched?",
+        "a": "Phones, operating systems and store rules keep changing, so plan for maintenance. I can handle crash fixes, yearly SDK updates and new features on a monthly arrangement or as separate small projects."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your mobile apps project",
-        "text": "I choose Flutter, React Native or native code after reviewing the required device features and the team that will maintain the app. I test the core journey on actual target devices, including denied permissions and poor connectivity. Store review and external API availability are dependencies, so I separate them from development milestones."
+        "heading": "Pick the framework after the features",
+        "text": "Flutter suits apps with a strong visual design and one look on every phone. React Native suits teams that already have React developers. I choose after seeing which device features you need, such as background location, Bluetooth or a particular payment SDK, because a missing plugin costs more than any difference between the frameworks."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of a mobile app",
+        "text": "User roles, payments, maps, chat and offline support each add real work, and so does the backend behind them. An app that reads from an API you already have is much smaller than one that needs a server, an admin panel and a login system built alongside it. I list those parts separately, so you can see what each one costs."
       }
     ],
     "comparison": {
@@ -441,18 +413,18 @@ export const servicesData = [
           "Repository access, dependencies and reproduction steps"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your app brief"
   },
   {
     "slug": "web-development",
-    "name": "Freelance Next.js Web Developer",
+    "name": "Next.js Website & Web App Development",
     "shortName": "Websites & Web Apps",
     "icon": "language",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
+    "headline": "Fast websites that bring enquiries, and web apps your team can work in all day.",
     "metaTitle": "Freelance Next.js Web Developer | Gagan Shukla",
-    "metaDescription": "I build websites & web apps for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "metaDescription": "Freelance Next.js developer for business websites, dashboards and customer portals. Fast pages, clean technical SEO and enquiry forms that are tested.",
     "relatedGuides": [
       "choose-best-freelance-developer",
       "plan-custom-software-project",
@@ -466,7 +438,7 @@ export const servicesData = [
       "Business Website Development",
       "Freelance Web Developer India"
     ],
-    "intro": "I provide freelance Next.js web development for businesses that need service websites, enquiry journeys, account dashboards and web applications. My relevant work includes VRC Mobility. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build business websites, customer portals and internal dashboards with Next.js and React. For a website, the job is simple to describe: load fast on an ordinary phone, answer the visitor’s question and make it easy to get in touch. For a web app, it is making daily work quicker for the people using it.",
     "problems": [
       "Your website does not show up on Google, or loads too slowly on mobile.",
       "You need a customer portal, booking system or dashboard, not just a brochure site.",
@@ -521,42 +493,30 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your websites & web apps service include?",
-        "a": "I scope service websites, enquiry journeys, account dashboards and web applications around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "Why use Next.js for a business website?",
+        "a": "Pages are generated ahead of time, so they open quickly and search engines can read them without running scripts. The same project can grow into a customer portal later without starting again."
       },
       {
-        "q": "How much does websites & web apps cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "Will my new website rank on Google?",
+        "a": "I set up the technical side properly: clean page titles, structured data, a sitemap, redirects from your old URLs and fast loading. Ranking also depends on useful content and other sites linking to you, which take time and nobody can guarantee."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Can I edit the website myself?",
+        "a": "Yes, if we include a content editor. Tell me which parts change often, such as prices, projects or blog posts, and those become editable without touching any code."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes VRC Mobility. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "Can you rebuild my old website without losing its search traffic?",
+        "a": "Yes. I list every existing URL first, keep the ones that bring visitors and redirect the rest to the closest new page. Skipping that step is the most common reason traffic drops after a redesign."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your websites & web apps project",
-        "text": "I start with the enquiry or business action the website needs to support. For a service website, I connect useful pages to relevant evidence and a working contact route. For a web application, I define permissions and error states before adding screens. I check rendered metadata and canonical URLs rather than relying on keyword counts."
+        "heading": "Decide what a visitor should do next",
+        "text": "A page that tries to do everything gets nothing done. For each important page we agree one action, such as asking for a quote, booking a visit or signing in, and remove whatever competes with it. The content is written around the questions customers already ask you on the phone."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of a website or web app",
+        "text": "For a website: the number of distinct page designs, who writes the content and whether your team needs to edit it. For a web app: logins, permissions, reports and data brought over from the old system. A ten-page website and a customer portal can look alike in a browser and be completely different amounts of work."
       }
     ],
     "comparison": {
@@ -582,18 +542,18 @@ export const servicesData = [
           "Current code, crawl evidence and acceptance checks"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your website brief"
   },
   {
     "slug": "crm-development",
-    "name": "Custom CRM Developer for Field Sales",
+    "name": "Custom CRM Development",
     "shortName": "CRM Systems",
     "icon": "support_agent",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
+    "headline": "A CRM shaped around your calling and field team, not the other way round.",
     "metaTitle": "Custom CRM Developer for Field Sales | Gagan Shukla",
-    "metaDescription": "I build crm systems for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "metaDescription": "Custom CRM development for telecalling and field sales teams: lead stages, follow-up reminders, visit records, mobile apps and reports managers will use.",
     "keywords": [
       "Custom CRM Development",
       "CRM Software Development India",
@@ -602,7 +562,7 @@ export const servicesData = [
       "Sales CRM Developer",
       "Telecaller CRM App"
     ],
-    "intro": "I provide custom CRM development for field sales teams that need lead stages, follow-ups, field visits, staff permissions and reporting. My relevant work includes TMConnect and HRMS/CRM. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build CRMs for teams that sell by phone and in the field. I built TMConnect, a Flutter CRM for telecallers and field agents, so the starting point is always the person making sixty calls a day. If logging a call takes longer than making one, the data will be wrong by the end of the week.",
     "problems": [
       "Leads are scattered across WhatsApp, Excel sheets and notebooks, and follow-ups get missed.",
       "Per-user pricing on Salesforce, Zoho or HubSpot is growing faster than your team.",
@@ -651,46 +611,34 @@ export const servicesData = [
     ],
     "relatedProjects": [
       "hrms-crm",
-      "TMConnact"
+      "tmconnect"
     ],
     "faqs": [
       {
-        "q": "What does your crm systems service include?",
-        "a": "I scope lead stages, follow-ups, field visits, staff permissions and reporting around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "When does a custom CRM make sense?",
+        "a": "When your team already avoids the CRM you pay for, when per-seat fees keep rising, or when field staff need a simple phone app. If a standard sales pipeline is enough, Zoho or HubSpot will be cheaper and I will tell you that."
       },
       {
-        "q": "How much does crm systems cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "Can you build a CRM app for telecallers?",
+        "a": "Yes. TMConnect is a CRM I built for telecallers and field agents, with separate dashboards by role. A calling screen needs a queue, one-tap outcomes and automatic follow-up dates more than it needs extra fields."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Can you move our data from Excel or another CRM?",
+        "a": "Yes. Send a sample export first. I check for duplicate numbers, missing owners and mixed-up stages, then run a trial import that you approve before the final one."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes TMConnect and HRMS/CRM. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "Can the CRM send WhatsApp messages?",
+        "a": "Yes, through an official WhatsApp Business provider. You need an approved business account and message templates, and the provider charges for messages separately."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your crm systems project",
-        "text": "I recommend configuring an existing CRM when its standard workflow meets your needs. A custom system becomes worth discussing when field visits, permissions or disconnected records block daily work. I ask for sample exports and a written definition of each sales stage. Hosting, support and any third-party licences remain separate cost items."
+        "heading": "Sit with the person who enters the data",
+        "text": "Managers describe the report they want. Callers describe the work that produces it. I start with the callers: what they open first, what they write on paper and what they skip when they are busy. The lead stages come from that, along with short written definitions so two people mark the same lead the same way."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of a custom CRM",
+        "text": "The number of roles, the lead sources to connect and whether you need a mobile app as well as a web dashboard. Call recording, WhatsApp messaging and telephony come from outside providers with their own charges, so I keep them separate from the build cost."
       }
     ],
     "comparison": {
@@ -716,7 +664,7 @@ export const servicesData = [
           "Device permissions, conflicts and source CRM APIs"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your sales workflow",
     "relatedGuides": [
@@ -726,12 +674,12 @@ export const servicesData = [
   },
   {
     "slug": "erp-development",
-    "name": "Custom ERP Developer for Business",
+    "name": "Custom ERP Development",
     "shortName": "ERP Systems",
     "icon": "account_tree",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Custom ERP Developer for Business | Gagan Shukla",
-    "metaDescription": "I build erp systems for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "Stock, purchasing, billing and people in one system, rolled out one module at a time.",
+    "metaTitle": "Custom ERP Developer for Small Business | Gagan Shukla",
+    "metaDescription": "Custom ERP software for growing businesses: inventory, purchase, billing, approvals and live reports, delivered one module at a time without stopping work.",
     "keywords": [
       "Custom ERP Development",
       "ERP Software for SME",
@@ -740,7 +688,7 @@ export const servicesData = [
       "Billing Software Development",
       "Business Management Software"
     ],
-    "intro": "I provide custom ERP development for businesses that need inventory, purchasing, approval rules and operational reports. My relevant work includes HRMS/CRM and related business software. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build custom ERP modules for growing businesses that have outgrown spreadsheets but do not need a giant system. We replace the most painful part first, often stock or purchasing, run it beside the old method until the numbers agree, and only then move on to billing, approvals and reports.",
     "problems": [
       "Stock, orders and billing live in different tools, so nobody trusts the numbers.",
       "Generic ERPs are expensive, bloated and take months to configure.",
@@ -795,42 +743,30 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your erp systems service include?",
-        "a": "I scope inventory, purchasing, approval rules and operational reports around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "Should a small business build a custom ERP?",
+        "a": "Only when ready-made software does not fit how you buy, make or sell. For standard accounting and billing, a packaged product is usually the right choice. Custom work pays off in the steps that make your business different."
       },
       {
-        "q": "How much does erp systems cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "Which ERP module should we build first?",
+        "a": "The one that causes the most daily arguments, usually inventory or purchasing. It shows results quickly, and it gives billing and reporting modules reliable numbers to build on."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Can a custom ERP work alongside Tally?",
+        "a": "Often, yes. Operations can run in the custom system while vouchers are exported or synced for accounting. The method depends on your version and setup, so I check that before quoting."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes HRMS/CRM and related business software. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "How do we switch without stopping work?",
+        "a": "Run both for a short period. Staff enter the same transactions in the old and new systems until the reports match, then the old one becomes read-only. It is extra effort for a few weeks and prevents most disasters."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your erp systems project",
-        "text": "I scope one operational module before proposing a full ERP replacement. I need the source of truth for stock, purchasing and finance, including who can correct a record. I agree migration checks and reconciliation reports with the business owner. Accounting and statutory requirements must be supplied and approved by your advisers."
+        "heading": "Find where the numbers disagree",
+        "text": "Almost every ERP project starts because two people have two different answers for the same thing. I look for that point: the stock sheet against the shelf, or the purchase order against the invoice. Fixing it needs one agreed source, a clear owner and a record of every correction, before any screen is designed."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of an ERP",
+        "text": "The number of modules, the approval levels inside each one and the condition of your existing data. Tax and accounting rules should be confirmed by your accountant and are often better handled by connecting to the software they already use than by rebuilding it."
       }
     ],
     "comparison": {
@@ -856,7 +792,7 @@ export const servicesData = [
           "Export format, duplicate handling and opening balances"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your operations brief",
     "relatedGuides": [
@@ -866,12 +802,12 @@ export const servicesData = [
   },
   {
     "slug": "hrms-software-development",
-    "name": "Custom HRMS App Developer",
+    "name": "HRMS & Attendance App Development",
     "shortName": "HRMS & Payroll",
     "icon": "badge",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Custom HRMS App Developer | Gagan Shukla",
-    "metaDescription": "I build hrms & payroll for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "Attendance, leave and payroll inputs from every site, without the month-end chase.",
+    "metaTitle": "HRMS & Attendance App Developer | Gagan Shukla",
+    "metaDescription": "HRMS and attendance app development for multi-site and field teams: check-in, leave approvals, employee records and clean payroll inputs every month.",
     "keywords": [
       "HRMS Software Development",
       "Payroll Software Development",
@@ -880,7 +816,7 @@ export const servicesData = [
       "Employee Management App",
       "Custom HR Software India"
     ],
-    "intro": "I provide custom HRMS app development for businesses that need attendance, employee records, leave approvals and manager dashboards. My relevant work includes HRMS/CRM. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build HR apps for companies whose staff are not sitting at a desk: site teams, drivers, shop staff and field agents. Employees mark attendance and ask for leave on their phone, managers approve it on theirs, and whoever runs payroll gets one clean sheet at the end of the month.",
     "problems": [
       "Attendance and leave are tracked on paper or spreadsheets and payroll takes days.",
       "Mismatches between attendance and salary create disputes every month.",
@@ -931,42 +867,30 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your hrms & payroll service include?",
-        "a": "I scope attendance, employee records, leave approvals and manager dashboards around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "Can employees mark attendance from their own phones?",
+        "a": "Yes. The app can record time and location at check-in, limit it to approved sites and ask for a selfie if you need stronger proof. Tell staff clearly what is recorded and when tracking stops."
       },
       {
-        "q": "How much does hrms & payroll cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "Does it calculate salaries?",
+        "a": "It can. Many companies start with attendance and leave, then export a verified sheet to the payroll tool they already use. Full salary calculation is worth adding once those inputs have been correct for a few months."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Can it connect to a biometric machine?",
+        "a": "Often, if the device can export records or offers an API. Send me the brand and model. Older machines sometimes only produce files, which still works with a daily import."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes HRMS/CRM. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "What if an employee has no internet at the site?",
+        "a": "The check-in is saved on the phone with its original time and uploaded later. Managers see that it arrived late, which discourages misuse without punishing people for poor coverage."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your hrms & payroll project",
-        "text": "I define attendance rules before implementing a check-in screen. The scope needs to cover missed check-ins, manager corrections, offline submissions and employee access to their records. I keep payroll calculations separate unless their rules and validation are explicitly included. Staff privacy and retention requirements come from your approved business policy."
+        "heading": "Write the attendance rules before the app",
+        "text": "What counts as late? Who can correct a missed check-in, and until when? What happens on a weekly off that falls in the middle of leave? Most HR software fails on these questions, not on design. I collect the answers first and turn each one into a test, so payroll can trust the result."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of an HRMS",
+        "text": "The number of shifts, sites and leave policies matters more than the number of employees. Location or selfie check-in, biometric devices and salary calculation each add work. Statutory deductions must be confirmed by your payroll adviser, so I agree the formulas in writing before coding them."
       }
     ],
     "comparison": {
@@ -992,7 +916,7 @@ export const servicesData = [
           "Documented API, data boundaries and audit requirements"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your HRMS brief",
     "relatedGuides": [
@@ -1002,12 +926,12 @@ export const servicesData = [
   },
   {
     "slug": "ecommerce-development",
-    "name": "Freelance Ecommerce App Developer",
+    "name": "E-commerce App & Website Development",
     "shortName": "E-commerce",
     "icon": "shopping_cart",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Freelance Ecommerce App Developer | Gagan Shukla",
-    "metaDescription": "I build e-commerce for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "Shopping apps and stores where checkout, stock and refunds all agree with each other.",
+    "metaTitle": "E-commerce App Developer | Gagan Shukla",
+    "metaDescription": "E-commerce apps, online stores and multi-vendor marketplaces: catalogue, checkout, stock, seller payouts and refunds planned as one system from day one.",
     "keywords": [
       "E-commerce App Development",
       "E-commerce Website Development",
@@ -1016,7 +940,7 @@ export const servicesData = [
       "Razorpay Integration",
       "Flutter E-commerce App"
     ],
-    "intro": "I provide freelance ecommerce app development for businesses that need product catalogues, checkout, order status and merchant administration. My relevant work includes HashKart and GlowCart. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build shopping apps, online stores and multi-vendor marketplaces. HashKart and GlowCart in my portfolio are both Flutter shopping apps. The screens customers see are the easy part. The work that decides whether a store survives is behind them: stock that is right, payments that reconcile and refunds that do not need a phone call.",
     "problems": [
       "Marketplace commissions and Shopify app fees are eating into your margins.",
       "Your current store is slow on mobile and loses customers at checkout.",
@@ -1071,42 +995,30 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your e-commerce service include?",
-        "a": "I scope product catalogues, checkout, order status and merchant administration around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "Should I use Shopify or build a custom store?",
+        "a": "Use Shopify if you sell your own products with normal pricing and delivery. Build custom when you need seller accounts, unusual pricing, a mobile app with its own features or a tight link to your own systems."
       },
       {
-        "q": "How much does e-commerce cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "Can you build a multi-vendor marketplace?",
+        "a": "Yes. HashKart, a project in my portfolio, is a multi-vendor shopping app. Settle seller approval, commission, payout timing and return costs before design begins, because they shape the whole database."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Which payment gateways can you integrate?",
+        "a": "Razorpay and Stripe are common choices, and others work if they provide a mobile SDK or web API. The account must be in your business name, and the gateway decides approval and fees."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes HashKart and GlowCart. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "How do you stop two customers buying the last item?",
+        "a": "The stock is reserved for a few minutes when checkout starts and confirmed only when the payment succeeds. If the payment fails or times out, the item is released automatically."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your e-commerce project",
-        "text": "I trace an order through payment, fulfilment, cancellation and refund before deciding the first release. I need your catalogue source, inventory rules and payment-provider requirements. A multi-seller marketplace needs separate agreement on seller permissions and settlement responsibilities. I avoid quoting it as a simple storefront with extra screens."
+        "heading": "Follow one order until the money settles",
+        "text": "Take a single order through payment, packing, delivery, a return and the refund. At each step I ask who acts, what the customer is told and what happens to the stock. A marketplace adds one more question: when does the seller get paid, and who carries the cost if the buyer sends the item back?"
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of a store",
+        "text": "A single-brand store is far smaller than a marketplace with seller accounts, commissions and payouts. Product variants, delivery partners and discount rules add up quickly. If your needs are standard, Shopify may be the sensible choice, and I would sooner say that than build you a copy of it."
       }
     ],
     "comparison": {
@@ -1132,7 +1044,7 @@ export const servicesData = [
           "Settlement rules, commission and seller permissions"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your commerce brief",
     "relatedGuides": [
@@ -1142,12 +1054,12 @@ export const servicesData = [
   },
   {
     "slug": "saas-mvp-development",
-    "name": "Freelance SaaS MVP Developer",
+    "name": "SaaS & MVP Development",
     "shortName": "SaaS & MVPs",
     "icon": "rocket_launch",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Freelance SaaS MVP Developer | Gagan Shukla",
-    "metaDescription": "I build saas & mvps for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "The smallest version worth paying for, built so it does not have to be thrown away.",
+    "metaTitle": "Freelance SaaS & MVP Developer | Gagan Shukla",
+    "metaDescription": "Freelance SaaS and MVP developer for founders: accounts, roles, subscriptions and an admin panel, with a first release scoped to what users will pay for.",
     "keywords": [
       "MVP Development",
       "SaaS Development",
@@ -1156,7 +1068,7 @@ export const servicesData = [
       "MVP Developer India",
       "Technical Co-founder for Hire"
     ],
-    "intro": "I provide freelance SaaS MVP development for businesses that need tenant accounts, user roles, subscriptions and the core customer workflow. My relevant work includes SaaS work in my portfolio. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I help founders turn an idea into a first version that real customers can use. That means accounts, roles, billing and one workflow done properly, on foundations that will carry the next version too. I will also push back on features that can wait, because a shorter first release teaches you more.",
     "problems": [
       "You have an idea and early interest, but no technical co-founder.",
       "Agencies quote six months and a six-figure budget for version one.",
@@ -1212,42 +1124,30 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your saas & mvps service include?",
-        "a": "I scope tenant accounts, user roles, subscriptions and the core customer workflow around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "How small should an MVP be?",
+        "a": "Small enough that you feel slightly uncomfortable, and complete enough that someone can finish a real task and pay for it. One type of user, one main workflow and a way to collect money is a good test."
       },
       {
-        "q": "How much does saas & mvps cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "Can you add subscriptions and trials?",
+        "a": "Yes. Plans, trials, upgrades and failed payments can run through a provider such as Stripe or Razorpay. Decide early what a customer loses access to when a payment fails, because it affects permissions everywhere."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Will the MVP have to be rebuilt later?",
+        "a": "It should not. I keep each customer’s data separate, use a standard database and avoid shortcuts in login and billing. Screens will change as you learn, and the foundation should stay."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes SaaS work in my portfolio. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "Can you work with a founder who is not technical?",
+        "a": "Yes. You describe the customer and the problem, and I explain choices in plain language with their cost. You see a working build at each milestone, not a status report."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your saas & mvps project",
-        "text": "I start a SaaS MVP with the customer action that proves the product is useful. I define tenant boundaries, roles and subscription entitlements before adding billing. I separate the first release from later automation and reporting. The quote explains what is included in hosting setup, support and source-code handover."
+        "heading": "Choose the one job your product must do",
+        "text": "Before any design, finish this sentence: a customer pays because they can now do what? Everything that supports the answer goes into the first release and the rest goes on a dated list. We also agree what you will measure after launch, so the second version is based on use and not on opinion."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of an MVP",
+        "text": "Separate customer accounts, team roles and subscription billing are the fixed base of most SaaS products. After that, the cost follows your core workflow. A web app alone is quicker than web and mobile together, so I usually suggest proving the idea in a browser unless your users are never at a desk."
       }
     ],
     "comparison": {
@@ -1273,7 +1173,7 @@ export const servicesData = [
           "Architecture, tenant boundaries and release process"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your SaaS brief",
     "relatedGuides": [
@@ -1283,12 +1183,12 @@ export const servicesData = [
   },
   {
     "slug": "ai-chatbot-automation",
-    "name": "Freelance AI Chatbot Developer",
+    "name": "AI Chatbot & Automation Development",
     "shortName": "AI & Automation",
     "icon": "smart_toy",
-    "headline": "Freelance project delivery, with scope and milestones agreed in writing.",
-    "metaTitle": "Freelance AI Chatbot Developer | Gagan Shukla",
-    "metaDescription": "I build ai & automation for business workflows. 4+ years of experience. Send your scope by email or WhatsApp for a written quote.",
+    "headline": "Chatbots that answer from your own documents and hand over when they should.",
+    "metaTitle": "AI Chatbot Developer in India | Gagan Shukla",
+    "metaDescription": "AI chatbot developer in India: website and in-app assistants that answer from your documents, capture enquiries and hand over to a person when unsure.",
     "keywords": [
       "AI Chatbot Development",
       "Website Chatbot",
@@ -1297,7 +1197,7 @@ export const servicesData = [
       "AI Integration Developer",
       "Workflow Automation"
     ],
-    "intro": "I provide AI chatbot development for businesses that need document-backed answers, enquiry capture and human handover. My relevant work includes the assistant on this website. I work from Noida, India, with 4+ years of development experience. Send your requirements by email or WhatsApp so I can assess the scope, dependencies and delivery milestones.",
+    "intro": "I build chatbots and small automations that answer questions from your own material, collect enquiries and pass people to your team at the right moment. The assistant on this website is one I built. A good business bot is mostly careful limits: what it may say, what it must not guess and when to call a human.",
     "problems": [
       "Your team answers the same customer questions dozens of times a day.",
       "Website visitors leave without contacting you outside business hours.",
@@ -1349,42 +1249,30 @@ export const servicesData = [
     ],
     "faqs": [
       {
-        "q": "What does your ai & automation service include?",
-        "a": "I scope document-backed answers, enquiry capture and human handover around your business workflow. The proposal lists the included features, integrations, testing and handover deliverables."
+        "q": "How much does it cost to run an AI chatbot?",
+        "a": "There are two costs: building it, and a monthly charge from the AI provider based on how much it is used. A quiet website bot usually costs little to run. I estimate it from your expected conversations and set a spending limit."
       },
       {
-        "q": "How much does ai & automation cost?",
-        "a": "The price depends on the agreed scope; I have not published a universal starting price. Send the users, required features, integrations and existing assets for a written estimate that separates development and recurring costs."
+        "q": "How do you stop a chatbot from giving wrong answers?",
+        "a": "It is told to answer only from material you approve and to say so when it does not know. I test it with questions it should refuse, log the conversations and hand uncertain cases to your team."
       },
       {
-        "q": "How long will the first release take?",
-        "a": "I estimate delivery after reviewing the workflow and dependencies. The milestone plan identifies required approvals, integration access and what you can test at each stage."
+        "q": "Can the chatbot work on WhatsApp?",
+        "a": "Yes, through an official WhatsApp Business provider. The same knowledge can serve your website and WhatsApp, though WhatsApp has its own approval steps and message charges."
       },
       {
-        "q": "Can we work entirely by email and WhatsApp?",
-        "a": "Yes, I handle freelance project enquiries and written project updates through email and WhatsApp. Send a project brief; no call booking is required."
-      },
-      {
-        "q": "What relevant work can I review?",
-        "a": "My relevant portfolio includes the assistant on this website. Review the case studies and ask about my role and the scope closest to your project; portfolio totals are not results guaranteed for your business."
-      },
-      {
-        "q": "What will I own when the project is delivered?",
-        "a": "Source-code ownership, repository access, deployment instructions and support terms are agreed in the written contract. External services, existing licences and third-party intellectual property need their own terms."
-      },
-      {
-        "q": "Can you improve an existing product?",
-        "a": "Yes, I can assess a defined improvement to an existing product. Share the current stack, repository access arrangements and the problem to reproduce before I quote the work."
+        "q": "What else can be automated besides chat?",
+        "a": "Repetitive steps with clear rules: sorting enquiries, filling a CRM from a form, sending reminders or preparing a daily summary. If a rule cannot be written in two sentences, it probably needs a person."
       }
     ],
     "buyerSections": [
       {
-        "heading": "How I scope your ai & automation project",
-        "text": "I agree what the assistant can answer and when it must hand over before connecting a model. I test with questions your customers actually ask, including questions the source material cannot answer. Actions that change business records need permission checks and an approval path. Model and hosting usage are operating costs, separate from development."
+        "heading": "Begin with fifty real questions",
+        "text": "Pull the last fifty questions from your inbox or WhatsApp. I sort them into three groups: the bot can answer, the bot should collect details, and a person must reply. That list becomes the test we run before launch and again after every change, so you can see whether the answers are getting better or worse."
       },
       {
-        "heading": "What determines price and delivery",
-        "text": "I quote the agreed scope after reviewing the users, essential features, integrations and existing code or data. The written proposal separates development from recurring services and lists milestones, acceptance checks and handover terms. I do not publish an unconfirmed starting price or promise a launch date before that review."
+        "heading": "What moves the price of a chatbot",
+        "text": "A bot that answers from a set of documents is a small project. Letting it look up orders, book appointments or update your CRM takes more work, because every action needs permission checks. The AI model is billed by usage on your own account, and I estimate that monthly cost before you commit."
       }
     ],
     "comparison": {
@@ -1410,7 +1298,7 @@ export const servicesData = [
           "API access, human approval and error recovery"
         ]
       ],
-      "caption": "Scope comparison, not published package prices. Request a written estimate for your requirements."
+      "caption": ""
     },
     "cta": "Send your automation brief",
     "relatedGuides": [

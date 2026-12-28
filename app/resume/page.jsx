@@ -1,12 +1,13 @@
+import Icon from '@/components/ui/Icon';
 import ResumeSheet from '@/components/resume/ResumeSheet';
 import PrintButton from '@/components/resume/PrintButton';
 import { JsonLd, breadcrumbSchema } from '@/components/seo/JsonLd';
 import { pageMetadata, site } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Resume — Gagan Shukla, Full-Stack Software Engineer',
+  title: 'Resume of Gagan Shukla, App Developer in Noida',
   description:
-    'Resume of Gagan Shukla: full-stack software engineer with 4+ years of development experience in Flutter, React Native and Next.js products, CRM and HRMS systems. AWS certified, 2× national hackathon winner.',
+    'Resume of Gagan Shukla: Flutter, React Native and Next.js developer at TruckMitr, B.Tech Computer Science, AWS Certified Cloud Practitioner. PDF available.',
   path: '/resume',
   keywords: ['Gagan Shukla Resume', 'Flutter Developer Resume', 'React Native Developer CV', 'Full Stack Developer Resume India'],
 });
@@ -25,7 +26,7 @@ export default function ResumePage() {
             className="bg-[#0A0A0A] text-white px-5 py-2 font-label-mono text-[11px] uppercase tracking-widest font-bold hover:bg-[#2563EB] transition-colors inline-flex items-center gap-2"
           >
             Download PDF
-            <span className="material-symbols-outlined text-[14px]" aria-hidden="true">download</span>
+            <Icon name="download" className="text-[14px]" />
           </a>
         </div>
       </div>

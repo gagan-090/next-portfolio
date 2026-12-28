@@ -1,1113 +1,259 @@
-// Buyer-facing copy reviewed 12 October 2026. No unconfirmed package rates.
+// One page per market Gagan actually targets. Each page must say something the others do not:
+// working-hour overlap, paperwork and product questions specific to that market.
+// Do not add a market by copying another entry and swapping the name.
 export const locationsData = [
   {
-    "slug": "varanasi",
-    "market": "Varanasi",
-    "region": "domestic",
-    "countryCode": "IN",
-    "city": "Varanasi",
-    "flag": "🇮🇳",
-    "metaTitle": "Logistics App Developer for Varanasi | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for Varanasi from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "freelance developer Varanasi",
-      "website developer for Varanasi",
-      "app developer Varanasi",
-      "custom CRM Varanasi"
-    ],
-    "h1": "Freelance logistics app developer for Varanasi",
-    "intro": "I offer remote freelance logistics app development for businesses in Varanasi, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
+    slug: 'usa',
+    market: 'the United States and Canada',
+    shortMarket: 'USA & Canada',
+    region: 'international',
+    flag: '🇺🇸',
+    areaServed: [{ '@type': 'Country', name: 'United States' }, { '@type': 'Country', name: 'Canada' }],
+    metaTitle: 'Offshore App Developer for US & Canada | Gagan Shukla',
+    metaDescription: 'Hire an app developer in India for a US or Canadian project: shared working hours, contracts, payment and trucking app questions to settle first.',
+    keywords: ['offshore app developer USA', 'hire Flutter developer India', 'offshore React Native developer', 'trucking app developer'],
+    h1: 'Offshore app developer for US and Canadian teams',
+    intro: 'I build Flutter and React Native apps, dispatch dashboards and SaaS products from Noida, India, for companies in the United States and Canada. Your morning is my evening, so you review the day’s build over coffee and I pick up your notes for the next one.',
+    overlap: {
+      summary: 'Your morning is my evening',
+      headers: ['Your time', 'Noida, winter', 'Noida, daylight saving'],
+      rows: [
+        ['9:00 am New York or Toronto', '7:30 pm', '6:30 pm'],
+        ['9:00 am Chicago', '8:30 pm', '7:30 pm'],
+        ['9:00 am Los Angeles or Vancouver', '10:30 pm', '9:30 pm'],
+      ],
+      note: 'East Coast teams get a live window at the start of their day. With the West Coast we work mostly from written notes and recorded walkthroughs.',
     },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
+    sections: [
+      {
+        heading: 'Building for US or Canadian trucking',
+        text: 'If your drivers log hours of service, that part has to come from an ELD on the FMCSA registered list, or a certified device in Canada. I would connect your app to the ELD or telematics provider you already use, and build the pieces those systems do badly: load offers, document capture, detention notes and driver messaging.',
+        items: ['Which ELD or TMS you use, and whether it has an API', 'Which states or provinces you run in', 'Whether owner-operators and company drivers need different screens'],
+      },
+      {
+        heading: 'Contract, tax form and payment',
+        text: 'We sign a project contract that assigns the code to your company on payment, plus an NDA if you want one before sharing details. US companies usually ask a foreign contractor for a W-8BEN, which your accountant can confirm. I invoice in USD, paid by Wise, PayPal or SWIFT transfer against milestones.',
+      },
     ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Service website enquiry journey",
-        "desc": "Your services, approved business address, useful questions and the team receiving enquiries."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Transport office workflow",
-        "desc": "Driver assignments, trip records and the office view needed for one completed journey."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
+    popularServices: ['logistics-app-development', 'mobile-app-development', 'saas-mvp-development', 'crm-development'],
+    relatedProjects: ['truckmitr', 'tmconnect', 'hrms-crm'],
+    relatedGuides: ['hire-freelance-app-developer-india', 'freelance-software-development-cost'],
+    faqs: [
+      { q: 'How does a US company work with a developer in India day to day?', a: 'I work through the Indian day and send you a build with notes before your morning. You reply when you start work, and there is usually a live window of an hour or two on Eastern Time for questions.' },
+      { q: 'Who owns the code when I hire an offshore developer?', a: 'Your company does. The contract assigns the code to you on payment, and I recommend creating the repository, cloud account and app store accounts in your company name from the first day.' },
+      { q: 'Can you build an ELD app?', a: 'Not a certified ELD. Hours-of-service logging has to come from a registered device. I build the driver app, dispatch dashboard or portal around it and connect to your provider where an API is available.' },
+      { q: 'Do you work with Canadian companies?', a: 'Yes. Toronto keeps the same hours as New York, so the working rhythm is identical. Tell me early if you need French screens for Quebec, because translated text affects layout and testing.' },
     ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving Varanasi",
-        "text": "I scope remote projects for Varanasi businesses from Noida; I do not claim a Varanasi office. For a service website, send your actual customer questions and the information needed to qualify an enquiry. For transport operations, send one trip workflow and the records currently split across spreadsheets or messages.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in Varanasi?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in Varanasi from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in Varanasi?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ]
   },
   {
-    "slug": "south-africa",
-    "market": "South Africa",
-    "region": "international",
-    "countryCode": "ZA",
-    "flag": "🇿🇦",
-    "metaTitle": "Logistics App Developer for South Africa | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for South Africa from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "freelance developer South Africa",
-      "remote app developer South Africa",
-      "website development South Africa",
-      "logistics software South Africa"
-    ],
-    "h1": "Freelance logistics app developer for South Africa",
-    "intro": "I offer remote freelance logistics app development for businesses in South Africa, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
+    slug: 'uk',
+    market: 'the United Kingdom',
+    shortMarket: 'UK',
+    region: 'international',
+    flag: '🇬🇧',
+    areaServed: [{ '@type': 'Country', name: 'United Kingdom' }],
+    metaTitle: 'Remote App Developer for UK Businesses | Gagan Shukla',
+    metaDescription: 'A remote app and software developer in India for UK companies, with a shared working morning. Delivery apps, field-team tools, CRMs and web applications.',
+    keywords: ['remote app developer UK', 'delivery app developer', 'Flutter developer for hire UK', 'proof of delivery app'],
+    h1: 'Remote app developer for UK businesses',
+    intro: 'I work with UK companies from Noida, India, on delivery apps, field-team tools, CRMs and web applications. Your whole morning overlaps with my afternoon, so questions get answered the same day instead of waiting overnight, and you deal directly with the person writing the code.',
+    overlap: {
+      summary: 'Your whole morning overlaps',
+      headers: ['London time', 'Noida, winter (GMT)', 'Noida, summer (BST)'],
+      rows: [
+        ['9:00 am', '2:30 pm', '1:30 pm'],
+        ['11:00 am', '4:30 pm', '3:30 pm'],
+        ['1:00 pm', '6:30 pm', '5:30 pm'],
+      ],
+      note: 'A morning check-in works all year. Anything you send after lunch is usually in the next day’s build.',
     },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
+    sections: [
+      {
+        heading: 'Proof of delivery that settles disputes',
+        text: 'Most delivery disputes come down to one argument: did it arrive, when, and in what condition? The app should capture a photo, a signature or name, the time and the location together, keep them if the signal drops, and show the office which records are still waiting to upload.',
+        items: ['What counts as proof for your customers', 'What a driver does when nobody is in', 'Who in the office can correct a record afterwards'],
+      },
+      {
+        heading: 'Driver location and personal data',
+        text: 'If the app records where drivers are, that is personal data under UK GDPR. Decide who can see it, whether tracking stops at the end of a shift and how long you keep it. Your data protection adviser sets the rules and I build the access controls, retention and export features to match.',
+      },
     ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Driver network constraints",
-        "desc": "Offline forms, retry rules and how the dashboard labels delayed information."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Fleet integration boundary",
-        "desc": "Your tracking vendor documentation, operating regions and authorised access."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
+    popularServices: ['mobile-app-development', 'logistics-app-development', 'web-development', 'crm-development'],
+    relatedProjects: ['truckmitr', 'hrms-crm', 'hashkart'],
+    relatedGuides: ['logistics-app-development-requirements', 'custom-crm-vs-zoho-hubspot-salesforce'],
+    faqs: [
+      { q: 'How much of the UK working day do you overlap with?', a: 'The morning. 9:00 am in London is 2:30 pm in Noida in winter and 1:30 pm in summer, which leaves around four hours when we are both at our desks.' },
+      { q: 'Can you take over an app another developer started?', a: 'Yes. I start with a short paid review of the code, how it is deployed and the open bugs, then tell you what is worth keeping before quoting the rest.' },
+      { q: 'How do UK clients pay you?', a: 'I invoice in GBP against agreed milestones, paid by Wise or bank transfer. You approve each milestone on a working test build before the invoice is due.' },
+      { q: 'Can the app work where there is no signal?', a: 'Yes, for the actions we plan for. Jobs, photos and signatures can be saved on the phone and sent when the connection returns, and the office sees which ones are still pending.' },
     ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving South Africa",
-        "text": "For a South Africa-facing logistics app, I ask you to identify the actual operating area, network constraints and the location source your fleet uses. State which records must be available offline and what the office should see after a delayed update. Delivery is remote from Noida, with written reviews scheduled around your team.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in South Africa?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in South Africa from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in South Africa?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ]
   },
   {
-    "slug": "india",
-    "market": "India",
-    "region": "domestic",
-    "countryCode": "IN",
-    "flag": "🇮🇳",
-    "metaTitle": "Logistics App Developer for India | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for India from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "Hire App Developer India",
-      "Freelance Flutter Developer India",
-      "CRM Software Company India",
-      "ERP Developer India",
-      "Website Developer India"
-    ],
-    "h1": "Freelance logistics app developer for India",
-    "intro": "I offer remote freelance logistics app development for businesses in India, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
+    slug: 'uae',
+    market: 'the United Arab Emirates',
+    shortMarket: 'UAE',
+    region: 'international',
+    flag: '🇦🇪',
+    areaServed: [{ '@type': 'Country', name: 'United Arab Emirates' }],
+    metaTitle: 'App Developer for Dubai & UAE Companies | Gagan Shukla',
+    metaDescription: 'Flutter and React Native apps for Dubai and UAE companies from a developer 90 minutes ahead of you. Arabic and English screens, delivery and booking apps.',
+    keywords: ['app developer Dubai', 'Flutter developer UAE', 'Arabic app development', 'delivery app developer Dubai'],
+    h1: 'App developer for Dubai and UAE companies',
+    intro: 'I build Flutter and React Native apps, booking platforms and business software for companies in Dubai, Abu Dhabi and across the UAE. Noida is only ninety minutes ahead of you all year, so we share almost a full working day without anyone staying late.',
+    overlap: {
+      summary: 'Almost the full working day',
+      headers: ['Dubai time', 'Noida, all year'],
+      rows: [
+        ['9:00 am', '10:30 am'],
+        ['1:00 pm', '2:30 pm'],
+        ['5:00 pm', '6:30 pm'],
+      ],
+      note: 'Neither country changes its clocks, so the overlap never moves.',
     },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
+    sections: [
+      {
+        heading: 'Arabic screens are a layout job, not only a translation',
+        text: 'Arabic reads right to left, so menus, icons, forms and swipe gestures all mirror. Flutter and React Native both support this, but it costs far less when it is planned before the first screen is designed. Tell me whether Arabic is needed at launch or later, and who will approve the wording.',
+        items: ['Arabic, English or both on day one', 'Whether customers and staff use different languages', 'How prices, dates and phone numbers should appear'],
+      },
+      {
+        heading: 'Deliveries without reliable street addresses',
+        text: 'Drivers in the UAE often work from a dropped pin, a building name and a phone call. A useful delivery app lets the customer place the pin, add a landmark and reuse it next time, and lets the driver open that point directly in their own maps app.',
+      },
     ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Field-team connectivity",
-        "desc": "Required offline actions, sync conflicts and target Android or iOS devices."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Local business integrations",
-        "desc": "Your payment, invoicing or accounting tools and documented access requirements."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
+    popularServices: ['mobile-app-development', 'ecommerce-development', 'logistics-app-development', 'ai-chatbot-automation'],
+    relatedProjects: ['aura', 'hashkart', 'truckmitr'],
+    relatedGuides: ['flutter-vs-react-native-for-business', 'freelance-software-development-cost'],
+    faqs: [
+      { q: 'What is the time difference between Dubai and your team?', a: 'Noida is one hour and thirty minutes ahead of Dubai throughout the year. When you start at 9:00 am it is 10:30 am here, so messages are answered during your normal day.' },
+      { q: 'Can you build an app in both Arabic and English?', a: 'Yes. I plan right-to-left layouts from the start and keep all text in language files, so your team can correct wording without a code change. You supply or approve the Arabic copy.' },
+      { q: 'Which payment gateway should a UAE app use?', a: 'Use the one your bank and trade licence allow. Send me the provider you have an account with, and I check its Flutter or React Native support before including it in the quote.' },
+      { q: 'How do UAE clients pay for a project?', a: 'I invoice in AED or USD against milestones, paid by bank transfer or Wise. Hosting, maps and message charges are billed to your own accounts, so you can see exactly what they cost.' },
     ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in India?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in India from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in India?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving India",
-        "text": "For Indian logistics and field teams, I ask which languages, devices and low-connectivity situations the first release must support. Send the payment or accounting provider documentation if an integration is required. Tax, invoice and employment rules should come from your approved requirements, rather than assumptions made from the country alone.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
   },
   {
-    "slug": "delhi-ncr",
-    "market": "Delhi NCR (Noida, Gurugram, Delhi)",
-    "shortMarket": "Delhi NCR",
-    "region": "domestic",
-    "countryCode": "IN",
-    "city": "Noida",
-    "flag": "📍",
-    "metaTitle": "Logistics App Developer for Delhi NCR | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for Delhi NCR from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "best freelance developer Delhi evaluation",
-      "freelance projects Noida",
-      "logistics developer Delhi NCR",
-      "App Developer Noida",
-      "Website Developer Noida",
-      "Freelance Developer Delhi NCR",
-      "App Development Company Gurugram",
-      "Software Developer Delhi"
-    ],
-    "h1": "Freelance logistics app developer for Delhi NCR",
-    "intro": "I offer remote freelance logistics app development for businesses in Delhi NCR, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
+    slug: 'australia',
+    market: 'Australia',
+    shortMarket: 'Australia',
+    region: 'international',
+    flag: '🇦🇺',
+    areaServed: [{ '@type': 'Country', name: 'Australia' }],
+    metaTitle: 'Remote App Developer for Australia | Gagan Shukla',
+    metaDescription: 'Remote app developer for Australian companies. Your afternoon overlaps the Indian morning. Offline field apps, driver apps and web software.',
+    keywords: ['remote app developer Australia', 'offline field app developer', 'Flutter developer Australia', 'driver app developer'],
+    h1: 'Remote app developer for Australian companies',
+    intro: 'I build field-service apps, driver apps and web software for Australian companies from Noida, India. Your afternoon is my morning. Send feedback before you finish for the day, and I have a full working day on it before you are back at your desk.',
+    overlap: {
+      summary: 'Your afternoon is my morning',
+      headers: ['Your time', 'Noida, standard time', 'Noida, daylight saving'],
+      rows: [
+        ['1:00 pm Sydney or Melbourne', '8:30 am', '7:30 am'],
+        ['5:00 pm Sydney or Melbourne', '12:30 pm', '11:30 am'],
+        ['1:00 pm Perth', '10:30 am', 'No change'],
+      ],
+      note: 'Queensland does not use daylight saving, so Brisbane keeps the first column all year.',
     },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
+    sections: [
+      {
+        heading: 'Apps for places with no coverage',
+        text: 'Once a crew leaves the highway, the phone may be offline for hours. That changes the design: the day’s jobs must already be on the phone, photos have to queue without filling the storage, and two people editing the same job need a clear rule about whose change wins.',
+        items: ['The longest time a user could be offline', 'How many photos a job produces', 'What must never be lost, even if the phone is replaced'],
+      },
+      {
+        heading: 'Several time zones in one report',
+        text: 'A run from Perth to Sydney crosses zones, and in summer the states disagree about daylight saving. I store every event in one standard time and show it in the local time of the place it happened. That keeps timesheets and arrival reports from being an hour out twice a year.',
+      },
     ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Existing business software",
-        "desc": "Current repository, permissions and the task that staff cannot complete reliably."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Office-to-field handover",
-        "desc": "Assignment, follow-up and status rules shared by office staff and field users."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
+    popularServices: ['mobile-app-development', 'logistics-app-development', 'crm-development', 'hrms-software-development'],
+    relatedProjects: ['truckmitr', 'hrms-crm', 'tmconnect'],
+    relatedGuides: ['logistics-app-development-requirements', 'plan-custom-software-project'],
+    faqs: [
+      { q: 'What hours do we share if I am in Sydney?', a: 'Your afternoon. 1:00 pm in Sydney is 8:30 am in Noida during standard time and 7:30 am during daylight saving, so we can talk before you finish for the day.' },
+      { q: 'Can a field app work offline for a whole shift?', a: 'Yes, if that is planned from the start. Jobs download at the beginning of the shift, work is saved on the phone, and everything uploads when there is signal, with a clear list of what is still waiting.' },
+      { q: 'Can you connect the app to our job or accounting system?', a: 'Usually, if it has an API. Send me the product name and the plan you are on. I check what it allows and how it limits requests before the integration goes in the quote.' },
+      { q: 'How is payment handled from Australia?', a: 'By milestone, invoiced in AUD or USD and paid through Wise or bank transfer. Each milestone is a build you can install and test, not a progress report.' },
     ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in Delhi NCR?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in Delhi NCR from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in Delhi NCR?",
-        "a": "I am based in Noida, within Delhi NCR. Enquiries and reviews take place through email and WhatsApp."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving Delhi NCR",
-        "text": "I am based in Noida and accept freelance software projects from Delhi NCR businesses. The enquiry and review process is written: email or WhatsApp, a scoped proposal and reviewable milestones. Send the office workflow and any existing product first; an office visit or phone call is not required to begin.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
   },
   {
-    "slug": "usa",
-    "market": "the United States",
-    "shortMarket": "USA",
-    "region": "international",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "metaTitle": "Logistics App Developer for USA | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for USA from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "Hire Offshore Flutter Developer",
-      "Offshore App Developer USA",
-      "Hire Remote React Native Developer",
-      "Outsource App Development India",
-      "Offshore Full Stack Developer"
-    ],
-    "h1": "Freelance logistics app developer for USA",
-    "intro": "I offer remote freelance logistics app development for businesses in USA, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
+    slug: 'south-africa',
+    market: 'South Africa',
+    shortMarket: 'South Africa',
+    region: 'international',
+    flag: '🇿🇦',
+    areaServed: [{ '@type': 'Country', name: 'South Africa' }],
+    metaTitle: 'App Developer for South African Business | Gagan Shukla',
+    metaDescription: 'Transport apps, field-team tools and business software for South African companies. Low data use, power cuts and theft-aware design planned from the start.',
+    keywords: ['app developer South Africa', 'logistics app developer South Africa', 'fleet app Johannesburg', 'software developer Cape Town remote'],
+    h1: 'App and software developer for South African businesses',
+    intro: 'I build transport apps, field-team tools and business software for companies in Johannesburg, Cape Town, Durban and elsewhere in South Africa. I work from Noida, India, three and a half hours ahead of you, so we share your morning and the first part of your afternoon.',
+    overlap: {
+      summary: 'Your morning and early afternoon',
+      headers: ['South African time', 'Noida, all year'],
+      rows: [
+        ['9:00 am', '12:30 pm'],
+        ['11:00 am', '2:30 pm'],
+        ['2:00 pm', '5:30 pm'],
+      ],
+      note: 'Neither country changes its clocks, so a standing weekly review stays at the same hour.',
     },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
+    sections: [
+      {
+        heading: 'Design for power cuts and expensive data',
+        text: 'When the power or a cell tower goes down, a depot should still be able to load a truck. I keep the critical steps working on the phone, compress photos before they upload and let the user choose Wi-Fi only for the heavy files. It matters most when drivers pay for their own data.',
+        items: ['Which steps must work with no connection', 'Whether the company or the driver pays for data', 'The cheapest phone the app has to run well on'],
+      },
+      {
+        heading: 'Vehicle safety and tracking',
+        text: 'Most fleets already have a tracking or recovery provider, and an app should not try to replace it. What helps is one screen that puts the trip, the driver and the tracker position together, flags a vehicle that stops where it should not and tells a named person.',
+      },
     ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Multi-time-zone operations",
-        "desc": "Your operating time zones, event timestamps and written review deadlines."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Existing dispatch integration",
-        "desc": "System documentation, test accounts and the owner of each trip record."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
+    popularServices: ['logistics-app-development', 'mobile-app-development', 'web-development', 'erp-development'],
+    relatedProjects: ['truckmitr', 'tmconnect', 'hrms-crm'],
+    relatedGuides: ['logistics-app-development-requirements', 'freelance-software-development-cost'],
+    faqs: [
+      { q: 'What is the time difference between South Africa and India?', a: 'India is three hours and thirty minutes ahead of South Africa all year. 9:00 am in Johannesburg is 12:30 pm in Noida, which gives us about five shared working hours.' },
+      { q: 'Can you connect to our vehicle tracking provider?', a: 'If the provider offers an API or data feed, yes. Send me the provider name and your contract contact, because access often has to be switched on by them before any development starts.' },
+      { q: 'Will the app run on low-cost Android phones?', a: 'That is a design target I set at the start. Tell me the cheapest device your team uses, and I test on a similar specification and keep the download size and data use low.' },
+      { q: 'Can I pay in rand?', a: 'I can quote so that you know the rand amount, but international invoices are normally settled in USD through Wise or a bank transfer. The currency and who pays the transfer fee go in the proposal.' },
     ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in USA?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in USA from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in USA?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving USA",
-        "text": "For a US logistics project, I ask which states and time zones your team operates in and which dispatch or tracking system already holds the trip records. The first scope names a single workflow and checks access to the required APIs. I do not imply a US office, US client references or automatic regulatory approval.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
   },
   {
-    "slug": "uk",
-    "market": "the United Kingdom",
-    "shortMarket": "UK",
-    "region": "international",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "metaTitle": "Logistics App Developer for UK | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for UK from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "Hire Remote Developer UK",
-      "Offshore App Development UK",
-      "Flutter Developer for Hire UK",
-      "Outsource Web Development UK",
-      "Remote Full Stack Developer UK"
+    slug: 'delhi-ncr',
+    market: 'Delhi NCR',
+    shortMarket: 'Delhi NCR & India',
+    region: 'domestic',
+    flag: '🇮🇳',
+    areaServed: [{ '@type': 'City', name: 'Noida' }, { '@type': 'City', name: 'Delhi' }, { '@type': 'City', name: 'Gurugram' }, { '@type': 'Country', name: 'India' }],
+    metaTitle: 'App Developer in Noida & Delhi NCR | Gagan Shukla',
+    metaDescription: 'Freelance app and software developer in Noida for businesses across Delhi NCR and India: logistics apps, CRM, HRMS, websites and billing.',
+    keywords: ['app developer Noida', 'logistics app developer Noida', 'freelance developer Delhi NCR', 'software developer Gurugram'],
+    h1: 'Freelance app developer in Noida and Delhi NCR',
+    intro: 'I am a freelance app and software developer based in Noida, working with businesses in Delhi, Gurugram, Ghaziabad, Faridabad and across India. I have built the TruckMitr logistics app and the TMConnect telecalling CRM, so transport, field sales and office-to-field workflows are familiar ground.',
+    sections: [
+      {
+        heading: 'Transport and logistics in India',
+        text: 'Indian transport runs on phone calls, WhatsApp and paper. An app only gets used if it is faster than that. I plan for drivers who switch between Hindi and English, phones with little free storage and highways without signal, and I ask early how lorry receipts, e-way bill details and proof of delivery move through your office today.',
+        items: ['Which languages your drivers and staff read comfortably', 'Who enters e-way bill and invoice details now', 'Which updates your customers keep calling to ask about'],
+      },
+      {
+        heading: 'When Excel and WhatsApp stop working',
+        text: 'The usual sign is one person who knows where everything is, and a business that slows down on their day off. I begin with the single sheet or chat group that causes the most trouble, turn that into a small working system, and add billing, attendance or reports once your team is using it.',
+      },
+      {
+        heading: 'Payments and paperwork',
+        text: 'I quote in INR and split the project into milestones you approve on a test build. Payment is by UPI or bank transfer. Hosting, SMS, WhatsApp and app store accounts are opened in your business name, so nothing depends on me if you change developers later.',
+      },
     ],
-    "h1": "Freelance logistics app developer for UK",
-    "intro": "I offer remote freelance logistics app development for businesses in UK, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
-    },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
+    popularServices: ['logistics-app-development', 'crm-development', 'hrms-software-development', 'erp-development'],
+    relatedProjects: ['truckmitr', 'tmconnect', 'hrms-crm'],
+    relatedGuides: ['custom-crm-vs-zoho-hubspot-salesforce', 'hire-freelance-app-developer-india'],
+    faqs: [
+      { q: 'Are you a freelancer or an app development company in Noida?', a: 'A freelancer. You talk to the person who writes the code, and there is no sales team in between. For work that needs several developers at the same time, an agency may suit you better, and I will say so.' },
+      { q: 'Do you build apps in Hindi?', a: 'Yes. Hindi and other Indian languages can be offered alongside English, with a language switch in the app. Give me the wording your drivers or staff actually use, not a formal translation.' },
+      { q: 'Can you build software for a small transport business?', a: 'Yes. A small fleet rarely needs a complete transport management system. Trips, drivers, payments due and proof of delivery in one simple app is often enough for a first version.' },
+      { q: 'Do you work with businesses outside Delhi NCR?', a: 'Yes, across India and abroad. Projects run remotely with a test build you can open on your own phone, so the city you are in makes no practical difference.' },
     ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Proof-of-delivery rules",
-        "desc": "Required photos, signatures, timestamps and the staff who approve exceptions."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Support responsibilities",
-        "desc": "Who handles hosting, releases, incidents and integration changes after handover."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
-    ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in UK?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in UK from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in UK?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving UK",
-        "text": "For a UK transport or fleet project, I start with the dispatcher-to-driver workflow and the source of vehicle and trip data. List the evidence your team needs at delivery and how exceptions are resolved. I define source-code handover and ongoing support in the proposal so you can compare delivery responsibilities before starting.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
   },
-  {
-    "slug": "uae",
-    "market": "the UAE (Dubai, Abu Dhabi)",
-    "shortMarket": "UAE",
-    "region": "international",
-    "countryCode": "AE",
-    "flag": "🇦🇪",
-    "metaTitle": "Logistics App Developer for UAE | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for UAE from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "App Developer Dubai",
-      "Hire Flutter Developer UAE",
-      "Mobile App Development Dubai",
-      "Arabic App Development",
-      "Freelance Developer Dubai"
-    ],
-    "h1": "Freelance logistics app developer for UAE",
-    "intro": "I offer remote freelance logistics app development for businesses in UAE, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
-    },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
-    ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Language and layout scope",
-        "desc": "Approved English or Arabic content, right-to-left screens and acceptance checks."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Local provider access",
-        "desc": "Your selected payment, map or messaging providers and their API documentation."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
-    ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in UAE?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in UAE from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in UAE?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving UAE",
-        "text": "For a UAE-facing app, send the required interface languages, the approved address formats and the delivery workflow your users follow. If Arabic or right-to-left layouts are required, they belong in the design and test scope. Gateway, map and messaging integrations are quoted after reviewing provider documentation and account access.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "canada",
-    "market": "Canada",
-    "shortMarket": "Canada",
-    "region": "international",
-    "countryCode": "CA",
-    "flag": "🇨🇦",
-    "metaTitle": "Logistics App Developer for Canada | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for Canada from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "Hire Offshore Developer Canada",
-      "Remote App Developer Canada",
-      "Outsource App Development Canada",
-      "Flutter Developer Toronto Remote"
-    ],
-    "h1": "Freelance logistics app developer for Canada",
-    "intro": "I offer remote freelance logistics app development for businesses in Canada, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
-    },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
-    ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Operating provinces and languages",
-        "desc": "Where the product operates, approved text and supported user workflows."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Data ownership and access",
-        "desc": "Hosting requirements, export needs and authorised roles for customer records."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
-    ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in Canada?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in Canada from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in Canada?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving Canada",
-        "text": "For a Canadian fleet or SaaS project, tell me the provinces served, required languages and the systems holding customer and trip information. I need approved data-access and hosting requirements before choosing services. The project runs through written updates from Noida; the proposal specifies your review time zone and dependencies without promising live-call overlap.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "australia",
-    "market": "Australia",
-    "shortMarket": "Australia",
-    "region": "international",
-    "countryCode": "AU",
-    "flag": "🇦🇺",
-    "metaTitle": "Logistics App Developer for Australia | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for Australia from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "Hire Offshore Developer Australia",
-      "App Developer Sydney Remote",
-      "Outsource App Development Australia",
-      "Flutter Developer Australia"
-    ],
-    "h1": "Freelance logistics app developer for Australia",
-    "intro": "I offer remote freelance logistics app development for businesses in Australia, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
-    },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
-    ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Regional timestamps",
-        "desc": "Operating regions, time-zone display rules and deadlines for written approvals."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Offline recovery",
-        "desc": "Actions to queue, conflict handling and which events require a server response."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
-    ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in Australia?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in Australia from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in Australia?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving Australia",
-        "text": "For an Australian logistics project, identify the states served, the target devices and what drivers must do without a reliable connection. Write review deadlines with a named time zone rather than a bare hour. I separate local event timestamps from stored records and include offline recovery cases in the agreed acceptance checks.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "singapore",
-    "market": "Singapore",
-    "shortMarket": "Singapore",
-    "region": "international",
-    "countryCode": "SG",
-    "flag": "🇸🇬",
-    "metaTitle": "Logistics App Developer for Singapore | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for Singapore from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "Hire Developer Singapore Remote",
-      "App Development Singapore Offshore",
-      "Flutter Developer Singapore",
-      "Outsource Software Development Singapore"
-    ],
-    "h1": "Freelance logistics app developer for Singapore",
-    "intro": "I offer remote freelance logistics app development for businesses in Singapore, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
-    },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
-    ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Customer account boundaries",
-        "desc": "Roles, tenant isolation requirements and who can access operational records."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Integration responsibilities",
-        "desc": "Source systems, documented API access and the owner of changes after launch."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
-    ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in Singapore?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in Singapore from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in Singapore?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving Singapore",
-        "text": "For a Singapore business app or SaaS product, I scope the first customer or staff workflow and its access boundaries before adding integrations. Send the systems your team already uses and your approved hosting requirements. Written milestone reviews make decisions traceable; integration ownership and support responsibilities are included in the proposal.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "europe",
-    "market": "Europe (Germany, Netherlands, EU)",
-    "shortMarket": "Europe",
-    "region": "international",
-    "countryCode": "EU",
-    "flag": "🇪🇺",
-    "metaTitle": "Logistics App Developer for Europe | Gagan Shukla",
-    "metaDescription": "Remote logistics app development for Europe from Noida, India. Review TruckMitr work and send your project brief by email or WhatsApp.",
-    "keywords": [
-      "Hire Remote Developer Europe",
-      "Offshore Developer Germany",
-      "Outsource App Development Europe",
-      "GDPR App Developer",
-      "Flutter Developer Netherlands Remote"
-    ],
-    "h1": "Freelance logistics app developer for Europe",
-    "intro": "I offer remote freelance logistics app development for businesses in Europe, working from Noida, India. My relevant work includes TruckMitr and TMConnect. With 4+ years of development experience, I scope driver apps, dispatch workflows and business dashboards. Send your requirements by email or WhatsApp for a written project proposal.",
-    "timezone": {
-      "label": "Noida: Asia/Kolkata",
-      "overlap": "Written updates and review deadlines agreed for your team’s time zone.",
-      "meeting": "Email and WhatsApp; no calls required."
-    },
-    "payments": [
-      "Development fees, currency and payment method agreed in the proposal.",
-      "Milestone payments and recurring service costs listed separately."
-    ],
-    "compliance": {
-      "name": "Approved requirements",
-      "text": "I implement the access, retention and hosting requirements included in your approved scope. Legal and regulatory requirements must be supplied by your advisers; a country page is not a compliance certification."
-    },
-    "localNeeds": [
-      {
-        "icon": "route",
-        "title": "Country-specific product scope",
-        "desc": "Target countries, approved translations, date formats and user workflows."
-      },
-      {
-        "icon": "integration_instructions",
-        "title": "Approved data-processing requirements",
-        "desc": "Your adviser-approved access, retention, export and hosting specifications."
-      },
-      {
-        "icon": "description",
-        "title": "Written acceptance checks",
-        "desc": "One complete workflow, expected error behaviour and evidence for approving each milestone."
-      }
-    ],
-    "popularServices": [
-      "logistics-app-development",
-      "mobile-app-development",
-      "saas-mvp-development",
-      "crm-development"
-    ],
-    "faqs": [
-      {
-        "q": "Can you develop a logistics app for a business in Europe?",
-        "a": "Yes, I offer remote freelance logistics development for businesses in Europe from Noida, India. Share the driver and office workflow so I can assess the scope."
-      },
-      {
-        "q": "Do you have an office in Europe?",
-        "a": "I am based in Noida, India; this page describes a market I can serve remotely. It does not claim a local office or completed projects in every place listed."
-      },
-      {
-        "q": "Can the project run without phone or video calls?",
-        "a": "Yes, project enquiries and written reviews use email and WhatsApp. We agree how to record decisions, review a staging release and approve milestones."
-      },
-      {
-        "q": "What will the project cost?",
-        "a": "The quote depends on the actual workflow, platforms, integrations and test requirements. Currency, payment method, milestones and recurring services are agreed in writing."
-      },
-      {
-        "q": "What logistics work can I review?",
-        "a": "TruckMitr and TMConnect are relevant examples in my portfolio. Ask about my implementation role and the parts that match your workflow; global client totals do not imply local client references."
-      },
-      {
-        "q": "Will the product meet our legal and privacy requirements?",
-        "a": "I can implement requirements included in the approved technical scope. Your legal advisers must define and validate the applicable requirements; I do not publish a blanket compliance guarantee."
-      }
-    ],
-    "planningSections": [
-      {
-        "heading": "What I need for a project serving Europe",
-        "text": "For a European project, specify the countries actually served, required languages and your approved data-processing requirements. Europe is not one uniform market or time zone. I quote localisation, hosting and external integrations only when their scope is defined, and I do not claim legal compliance simply because a page targets European buyers.",
-        "items": [
-          "A sample workflow with user roles and exception cases.",
-          "Existing tools, API documentation and available data exports.",
-          "Required platforms, launch dependencies and preferred written review deadlines."
-        ]
-      },
-      {
-        "heading": "Compare delivery scope before comparing quotes",
-        "text": "I separate the driver app, operations dashboard and external integrations in the proposal. You can start with one usable workflow and quote the later phases separately. Hosting, maps, messaging and support should not disappear inside a headline development price.",
-        "items": [
-          "First release: one complete operational workflow.",
-          "Expansion: additional roles, regions or integrations.",
-          "Existing product: a defined improvement with reproduction and acceptance checks."
-        ]
-      }
-    ]
-  }
 ];
 
 export const getLocation = (slug) => locationsData.find((l) => l.slug === slug);

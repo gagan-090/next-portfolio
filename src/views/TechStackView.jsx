@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React, { useRef, useState, useEffect } from 'react';
 import Link from 'next/link';
 import { motion, useScroll, useTransform, useInView, useMotionValue, useSpring } from 'framer-motion';
@@ -181,9 +182,7 @@ export const Skills = () => {
               
               <div className="relative z-10">
                 <div className="w-14 h-14 border border-outline-variant flex items-center justify-center rounded-none mb-8 group-hover:bg-primary group-hover:border-primary transition-colors duration-500">
-                  <span aria-hidden="true" className="material-symbols-outlined text-[28px] text-on-surface group-hover:text-white transition-colors duration-500">
-                    {pillar.icon}
-                  </span>
+                  <Icon name={pillar.icon} className="text-[28px] text-on-surface group-hover:text-white transition-colors duration-500" />
                 </div>
                 <h3 className="font-headline-md text-xl font-bold text-on-surface mb-4">
                   {pillar.title}
@@ -197,9 +196,7 @@ export const Skills = () => {
                 <span className="font-label-mono text-[10px] text-primary uppercase tracking-widest">
                   Pillar 0{idx + 1}
                 </span>
-                <span aria-hidden="true" className="material-symbols-outlined text-[16px] text-primary -rotate-45 group-hover:rotate-0 transition-transform duration-500">
-                  arrow_forward
-                </span>
+                <Icon name="arrow_forward" className="text-[16px] text-primary -rotate-45 group-hover:rotate-0 transition-transform duration-500" />
               </div>
             </motion.div>
           ))}
@@ -275,9 +272,7 @@ export const Skills = () => {
                 key={idx} 
                 className="flex items-center gap-3 md:gap-4 mx-3 md:mx-6 px-4 md:px-6 py-2 md:py-3 border border-outline-variant bg-white hover:border-primary transition-colors duration-300 min-w-[200px] md:min-w-fit"
               >
-                <span aria-hidden="true" className="material-symbols-outlined text-[20px] md:text-[24px] text-primary">
-                  {tool.icon}
-                </span>
+                <Icon name={tool.icon} className="text-[20px] md:text-[24px] text-primary" />
                 <div className="flex flex-col">
                   <span className="font-label-mono text-[10px] md:text-[11px] font-bold text-on-surface uppercase tracking-wider">
                     {tool.name}

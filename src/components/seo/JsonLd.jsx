@@ -1,4 +1,5 @@
 import { SITE_URL, site, absoluteUrl } from '@/lib/site';
+import authorPhoto from '@/assets/author.png';
 
 /**
  * JSON-LD structured data, rendered on the server so crawlers see it in the initial HTML.
@@ -22,8 +23,10 @@ export const personSchema = () => ({
   familyName: 'Shukla',
   jobTitle: site.jobTitle,
   description: site.description,
+  // Several developers share this name, so say which one this is.
+  disambiguatingDescription: 'App developer in Noida, India, who built the TruckMitr logistics app and the TMConnect CRM; B.Tech, Amity University Raipur, 2025.',
   url: SITE_URL,
-  image: absoluteUrl('/opengraph-image'),
+  image: absoluteUrl(authorPhoto.src),
   email: `mailto:${site.email}`,
   knowsLanguage: ['English', 'Hindi'],
 
@@ -69,7 +72,7 @@ export const professionalServiceSchema = (services = []) => ({
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
   '@id': `${SITE_URL}/#business`,
-  name: `${site.name} — App, Web, SaaS & Business Software Development`,
+  name: `${site.name} — App & Software Development`,
   url: SITE_URL,
   image: absoluteUrl('/opengraph-image'),
   logo: absoluteUrl('/favicon.png'),
@@ -84,7 +87,7 @@ export const professionalServiceSchema = (services = []) => ({
   },
   areaServed: [
     'India', 'United States', 'United Kingdom', 'United Arab Emirates', 'Canada',
-    'Australia', 'Singapore', 'Germany', 'Netherlands', 'South Africa',
+    'Australia', 'South Africa',
   ].map((name) => ({ '@type': 'Country', name })),
   knowsLanguage: ['English', 'Hindi'],
   contactPoint: {

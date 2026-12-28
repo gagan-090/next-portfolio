@@ -3,9 +3,9 @@ import { JsonLd, breadcrumbSchema } from '@/components/seo/JsonLd';
 import { pageMetadata, site, absoluteUrl } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Freelance Development Project — Get a Free Quote',
+  title: 'Contact Gagan Shukla | Get an App or Website Quote',
   description:
-    'Contact Gagan Shukla for a freelance development project for mobile app, website, SaaS, CRM, HRMS or bid management development. Email and WhatsApp enquiries; no calls required.',
+    'Send a short project brief by form, email or WhatsApp and get questions back, then a written scope and price for your app, website, CRM or SaaS product.',
   path: '/contact',
   keywords: ['Hire App Developer', 'Hire Full Stack Developer India', 'App Development Quote', 'Freelance Developer Contact'],
 });

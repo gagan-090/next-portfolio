@@ -1,3 +1,4 @@
+import Icon from '@/components/ui/Icon';
 import Link from 'next/link';
 import { servicesData } from '@/data/services';
 import { locationsData } from '@/data/locations';
@@ -6,18 +7,18 @@ import { pageMetadata } from '@/lib/site';
 import { SectionLabel, ProcessSection, EngagementSection, RelatedProjects, FaqSection, HireCta } from '@/components/services/ServiceBlocks';
 
 export const metadata = pageMetadata({
-  title: 'Services — App, Website, CRM, ERP & SaaS Development',
+  title: 'App, Website, CRM & SaaS Development | Gagan Shukla',
   description:
-    'Hire Gagan Shukla for mobile app development, website development, custom CRM and ERP software, HRMS, e-commerce, SaaS MVPs and AI chatbots. Fixed quotes, weekly demos, full code ownership.',
+    'App and software development services: logistics apps, Flutter and React Native, Next.js websites, CRM, ERP, HRMS, e-commerce, SaaS and AI chatbots.',
   path: '/services',
   keywords: ['Software Development Services', 'App Development Services India', 'CRM ERP Development', 'Hire Freelance Developer'],
 });
 
 const faqs = [
-  { q: 'Do you work with clients outside India?', a: 'Yes, I accept freelance enquiries worldwide and communicate through email and WhatsApp. Written review deadlines are agreed in your time zone.' },
-  { q: 'How do payments work?', a: 'Payment method, currency and milestones are agreed in the project proposal. Compare included deliverables and recurring costs before approving a quote.' },
-  { q: 'What if I need changes after launch?', a: 'Warranty, support and new features are scoped in the contract. Further work can be quoted as a separate phase or a freelance retainer.' },
-  { q: 'Do I own the code and data?', a: 'Repository access, source ownership, deployment instructions and account handover are agreed in writing. Third-party tools and licences retain their own terms.' },
+  { q: 'Which countries share working hours with you?', a: 'Most of the working day overlaps with the UAE, the morning with the UK and South Africa, the afternoon with Australia and the early morning with the US East Coast.' },
+  { q: 'How do payments work?', a: 'By milestone. Each one is a build you can open and test before you pay for it. International clients usually pay by Wise, PayPal or bank transfer, and clients in India by UPI or bank transfer.' },
+  { q: 'What if I need changes after launch?', a: 'Bugs in the agreed scope are covered for the support period written in the contract. New features are quoted separately or handled on a monthly arrangement.' },
+  { q: 'Do I own the code and data?', a: 'Yes. The contract assigns the code to you on payment, and hosting, store and domain accounts should be in your company name from the start.' },
 ];
 
 export default function ServicesPage() {
@@ -29,10 +30,10 @@ export default function ServicesPage() {
       <section className="max-w-[1200px] mx-auto px-gutter pt-12 md:pt-20 pb-stack-lg border-b border-outline-variant">
         <span className="font-label-mono text-label-mono text-primary uppercase tracking-widest block mb-4">Services</span>
         <h1 className="font-display-lg-mobile md:font-display-lg text-[40px] sm:text-display-lg-mobile md:text-display-lg text-on-surface leading-none tracking-tighter mb-8 max-w-4xl">
-          Freelance app, website & SaaS development.
+          App, website and software development.
         </h1>
         <p className="font-subhead-italic text-subhead-italic italic text-on-surface-variant max-w-2xl">
-          Hire Gagan Shukla for mobile apps, websites, SaaS, CRM, ERP, HRMS and bid management software. Based in India and available for freelance projects worldwide.
+          Ten things I build, most often for logistics companies, field teams and founders launching a first product.
         </p>
       </section>
 
@@ -42,10 +43,10 @@ export default function ServicesPage() {
           {servicesData.map((s) => (
             <li key={s.slug} className="bg-white">
               <Link href={`/services/${s.slug}`} className="group flex gap-6 h-full p-8 md:p-10 hover:bg-[#F5F8FF] transition-colors">
-                <span className="material-symbols-outlined text-primary text-[36px] flex-shrink-0" aria-hidden="true">{s.icon}</span>
+                <Icon name={s.icon} className="text-primary text-[36px] flex-shrink-0" />
                 <div className="flex flex-col">
                   <h2 className="font-headline-md text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">{s.name}</h2>
-                  <p className="font-body-main text-on-surface-variant leading-relaxed mb-4">{s.intro}</p>
+                  <p className="font-body-main text-on-surface-variant leading-relaxed mb-4">{s.headline}</p>
                   <p className="font-label-mono text-[11px] text-on-surface-variant uppercase tracking-wider mb-6">{s.techStack.slice(0, 5).join(' · ')}</p>
                   <span className="mt-auto font-label-mono text-[11px] uppercase tracking-widest text-on-surface">Explore {s.shortName} →</span>
                 </div>
@@ -56,13 +57,13 @@ export default function ServicesPage() {
       </section>
 
       <section className="max-w-[1200px] mx-auto px-gutter py-section-padding border-b border-outline-variant">
-        <SectionLabel>CLIENTS IN INDIA & ABROAD</SectionLabel>
-        <h2 className="font-headline-md text-[32px] md:text-headline-md text-on-surface mb-10">Wherever you are, we overlap.</h2>
+        <SectionLabel>WHERE YOU ARE</SectionLabel>
+        <h2 className="font-headline-md text-[32px] md:text-headline-md text-on-surface mb-10">Shared hours with each country.</h2>
         <ul className="flex flex-wrap gap-3">
           {locationsData.map((l) => (
             <li key={l.slug}>
               <Link href={`/hire/${l.slug}`} className="inline-flex items-center gap-2 border border-outline-variant px-4 py-3 font-body-main text-[15px] hover:border-on-surface hover:text-primary transition-colors">
-                <span aria-hidden="true">{l.flag}</span> Hire from {l.shortMarket || l.market}
+                <span aria-hidden="true">{l.flag}</span> {l.shortMarket || l.market}
               </Link>
             </li>
           ))}

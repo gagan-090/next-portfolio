@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
@@ -22,6 +23,7 @@ export const Experience = () => {
           <div>
             <span className="font-label-mono text-label-mono text-primary uppercase tracking-widest block mb-2">04</span>
             <h1 className="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface">Experience</h1>
+            <p className="font-body-main text-on-surface-variant mt-6 max-w-xl leading-relaxed">More than four years of development experience in total. The company roles below run from October 2024 to today.</p>
           </div>
           <div className="flex flex-wrap gap-8 md:gap-16 mb-2">
             <StatCard label="Reach" value="3 Companies" />
@@ -64,7 +66,7 @@ export const Experience = () => {
                 {job.contributions.map((bullet, bIdx) => (
                   <li key={bIdx} className="flex gap-4">
                     <span className="text-primary mt-1.5 flex-shrink-0">
-                      <span className="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                      <Icon name="arrow_forward" className="text-[18px]" />
                     </span>
                     <span>{bullet}</span>
                   </li>

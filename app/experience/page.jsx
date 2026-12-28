@@ -3,9 +3,9 @@ import { JsonLd, breadcrumbSchema } from '@/components/seo/JsonLd';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Work Experience — Flutter, React Native & Full Stack Developer',
+  title: 'Work Experience | Gagan Shukla, App Developer',
   description:
-    "Gagan Shukla's professional experience at TruckMitr, Easyian and Codelevate: shipping production logistics apps, cross-platform Flutter/React Native products and MERN-stack web platforms.",
+    'Company roles held by Gagan Shukla at TruckMitr, Easyian and Codelevate since October 2024, building logistics, Flutter, React Native and web products.',
   path: '/experience',
   keywords: ['Gagan Shukla Experience', 'Flutter Developer Experience', 'React Native Developer Career'],
 });

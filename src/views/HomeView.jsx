@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React, { useRef } from 'react';
 import Link from 'next/link';
 import { motion, useScroll, useTransform } from 'framer-motion';
@@ -61,24 +62,24 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
                 {/* Role Label */}
                 <motion.span 
                   className="font-label-mono text-label-mono text-primary uppercase tracking-[0.2em] block mb-6"
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+                  initial={{ x: -20 }}
+                  animate={{ x: 0 }}
+                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
                 >
-                  Freelance Logistics & Mobile App Developer
+                  Freelance app developer for logistics, field teams and startups
                 </motion.span>
                 {/* Name — Giant Character Reveal */}
                 <AnimatedText 
                   text="Gagan" 
                   splitBy="char" 
-                  className="font-display-lg text-[56px] md:text-[90px] lg:text-[120px] text-on-surface tracking-tighter leading-[0.9] font-extrabold block"
+                  className="font-display-lg text-[56px] md:text-[68px] lg:text-[88px] xl:text-[112px] text-on-surface tracking-tighter leading-[0.9] font-extrabold block"
                   stagger={0.04}
                   once={true}
                 />{' '}
                 <AnimatedText 
                   text="Shukla" 
                   splitBy="char" 
-                  className="font-display-lg text-[56px] md:text-[90px] lg:text-[120px] tracking-tighter leading-[0.9] font-extrabold gradient-text block"
+                  className="font-display-lg text-[56px] md:text-[68px] lg:text-[88px] xl:text-[112px] tracking-tighter leading-[0.9] font-extrabold gradient-text block"
                   stagger={0.04}
                   delay={0.3}
                   once={true}
@@ -92,25 +93,24 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.8, ease: [0.16, 1, 0.3, 1] }}
               >
-                I build logistics apps, websites and SaaS products as a freelance developer based in Noida, India. My relevant work includes TruckMitr, TMConnect and VRC Mobility. With 4+ years of development experience, I turn business workflows into scoped releases. Send your project brief by email or WhatsApp; no calls required.
+                I build the app your drivers, field staff or customers use every day, and the dashboard your office runs on. I made the TruckMitr logistics app and the TMConnect CRM, and I work with clients worldwide from Noida, India.
               </motion.p>
 
               <p className="font-body-main text-sm text-on-surface-variant mb-6">
-                4+ years of development experience. Built VRC Mobility, a bid management system, HRMS and SaaS software, with logistics app experience through TruckMitr and TMConnect.
-                Based in Noida, India. Remote projects welcome from any country.
+                Flutter, React Native, Kotlin and Next.js. 4+ years of development experience, 28+ clients served, 20+ projects delivered.
               </p>
               {/* CTA Buttons */}
               <motion.div 
                 className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto"
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 1.0, ease: [0.16, 1, 0.3, 1] }}
+                initial={{ y: 20 }}
+                animate={{ y: 0 }}
+                transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               >
                 <MagneticButton
                   href="/contact"
                   className="w-full sm:w-auto text-center bg-[#0A0A0A] text-white px-8 py-4 font-label-mono text-label-mono uppercase tracking-widest hover:bg-primary transition-all duration-300 cursor-pointer"
                 >
-                  Start Your Project
+                  Get a quote
                 </MagneticButton>
                 <MagneticButton
                   href="/projects"
@@ -130,7 +130,7 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
               transition={{ duration: 1.2, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
             >
               <ParallaxSection speed={15}>
-                <AbstractMockup />
+                <div aria-hidden="true"><AbstractMockup /></div>
               </ParallaxSection>
             </motion.div>
           </div>
@@ -210,7 +210,7 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
                 href={`/services/${service.slug}`}
                 className="group flex flex-col h-full p-6 md:p-8 hover:bg-[#F5F8FF] transition-colors duration-300"
               >
-                <span className="material-symbols-outlined text-primary text-[32px] mb-6" aria-hidden="true">{service.icon}</span>
+                <Icon name={service.icon} className="text-primary text-[32px] mb-6" />
                 <h3 className="font-headline-md text-lg font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">
                   {service.name}
                 </h3>
@@ -231,10 +231,10 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
           <div className="max-w-md">
             <span className="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-widest block mb-3">
-              WORKING WITH CLIENTS IN
+              WHERE YOU ARE
             </span>
             <p className="font-body-main text-on-surface-variant">
-              Remote freelance projects with written updates and milestone reviews through email and WhatsApp.
+              See the hours we share, how payment works and what to settle first.
             </p>
           </div>
           <ul className="flex flex-wrap gap-3 md:justify-end">
@@ -455,7 +455,7 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
                 <details key={faq.q} className="group py-6">
                   <summary className="flex justify-between items-start gap-6 cursor-pointer list-none font-body-main font-bold text-[17px] text-on-surface">
                     {faq.q}
-                    <span className="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+                    <Icon name="add" className="text-primary transition-transform duration-300 group-open:rotate-45" />
                   </summary>
                   <p className="font-body-main text-on-surface-variant leading-relaxed mt-4 max-w-2xl">{faq.a}</p>
                 </details>
@@ -502,7 +502,7 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
               </span>
-              Taking new freelance projects: India, USA, UK, UAE & worldwide.
+              Taking new projects from India and abroad.
             </p>
           </div>
         </div>

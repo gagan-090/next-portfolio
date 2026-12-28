@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { supabase } from '@/lib/supabase';
@@ -149,7 +150,7 @@ export const ChatBot = () => {
                 aria-label="Close chat"
                 className="text-white/70 hover:text-white transition-colors"
               >
-                <span className="material-symbols-outlined text-[20px]">close</span>
+                <Icon name="close" className="text-[20px]" />
               </button>
             </div>
 
@@ -230,7 +231,7 @@ export const ChatBot = () => {
                 disabled={!input.trim() || isLoading}
                 className="w-10 h-10 rounded-md bg-[#0A0A0A] flex flex-shrink-0 items-center justify-center text-white disabled:bg-outline-variant disabled:text-outline transition-colors hover:bg-primary"
               >
-                <span className="material-symbols-outlined text-[18px]">send</span>
+                <Icon name="send" className="text-[18px]" />
               </button>
             </form>
           </motion.div>
@@ -245,9 +246,7 @@ export const ChatBot = () => {
         aria-label={isOpen ? 'Close AI assistant' : 'Open AI assistant'}
         className="pointer-events-auto w-14 h-14 rounded-full bg-[#0A0A0A] border border-[#333] shadow-[0_8px_30px_rgb(0,0,0,0.12)] flex items-center justify-center text-white hover:bg-primary transition-colors duration-300 relative"
       >
-        <span className="material-symbols-outlined text-[24px]">
-          {isOpen ? 'close' : 'smart_toy'}
-        </span>
+        <Icon name={isOpen ? 'close' : 'smart_toy'} className="text-[24px]" />
         {!isOpen && (
           <span className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 border-2 border-white rounded-full"></span>
         )}

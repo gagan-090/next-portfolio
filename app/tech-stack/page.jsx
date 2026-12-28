@@ -3,9 +3,9 @@ import { JsonLd, breadcrumbSchema } from '@/components/seo/JsonLd';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Tech Stack — Flutter, React Native, Next.js, Node.js & Supabase',
+  title: 'Tech Stack: Flutter, React Native, Next.js | Gagan Shukla',
   description:
-    "Gagan Shukla's engineering toolkit: Flutter, React Native, React/Next.js, Node.js, PostgreSQL, Supabase, Firebase and AWS, used to build apps, websites, CRM and ERP systems.",
+    'The tools Gagan Shukla uses to build apps and websites: Flutter, React Native, Kotlin, Next.js, Node.js, Supabase, PostgreSQL, Firebase and AWS.',
   path: '/tech-stack',
   keywords: ['Flutter Developer Skills', 'React Native Skills', 'Full Stack Developer Skills', 'Next.js Developer'],
 });

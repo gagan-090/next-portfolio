@@ -5,9 +5,9 @@ import { JsonLd, breadcrumbSchema } from '@/components/seo/JsonLd';
 import { pageMetadata, absoluteUrl } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Projects — Websites, Apps, SaaS, HRMS & Bid Management',
+  title: 'Projects by Gagan Shukla | Apps, CRM & Websites',
   description:
-    "Explore Gagan Shukla's work: VRC Mobility, bid management software, SaaS, HRMS, CRM and mobile apps. Hire a freelance developer for your next project.",
+    "Case studies by Gagan Shukla: TruckMitr logistics app, TMConnect CRM, HRMS, shopping apps, VRC Mobility and a bid management system.",
   path: '/projects',
   keywords: ['Flutter Projects', 'React Native Projects', 'App Development Portfolio', 'CRM Case Study', 'E-commerce App Case Study'],
 });

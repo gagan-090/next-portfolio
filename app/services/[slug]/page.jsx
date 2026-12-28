@@ -1,3 +1,4 @@
+import Icon from '@/components/ui/Icon';
 import Link from 'next/link';
 import ScopeTable from '@/components/services/ScopeTable';
 import DeliveredWork from '@/components/projects/DeliveredWork';
@@ -54,7 +55,7 @@ export default async function ServicePage({ params }) {
         </nav>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-end">
           <div className="md:col-span-8">
-            <span className="material-symbols-outlined text-primary text-[48px] mb-6 block" aria-hidden="true">{service.icon}</span>
+            <Icon name={service.icon} className="text-primary text-[48px] mb-6 block" />
             <h1 className="font-display-lg-mobile md:font-display-lg text-[36px] sm:text-[48px] md:text-[64px] text-on-surface leading-[1.05] tracking-tighter mb-6">
               {service.name}
             </h1>
@@ -81,14 +82,14 @@ export default async function ServicePage({ params }) {
         <SectionLabel>QUICK ANSWER</SectionLabel>
         <h2 className="font-headline-md text-2xl font-bold mb-4">{service.faqs[0].q}</h2>
         <p className="font-body-main text-lg text-on-surface-variant leading-relaxed max-w-3xl mb-5">{service.faqs[0].a}</p>
-        <p className="font-body-main text-on-surface-variant mb-4">4+ years of development experience · 28+ clients served · 20+ projects delivered. Freelance project contracts for clients in India and worldwide.</p>
-        <div className="flex flex-wrap gap-5"><Link className="text-primary underline" href="/guides/freelance-software-development-cost">Cost and timeline: what affects your quote →</Link><Link className="text-primary underline" href="/guides/plan-custom-software-project">Prepare your requirements →</Link></div>
+        <p className="font-body-main text-on-surface-variant mb-4">4+ years of development experience · 28+ clients served · 20+ projects delivered.</p>
+        <div className="flex flex-wrap gap-5"><Link className="text-primary underline" href="/guides/freelance-software-development-cost">What an app costs →</Link><Link className="text-primary underline" href="/guides/plan-custom-software-project">Project brief template →</Link></div>
       </section>
       {/* Intro + problems */}
       <section className="max-w-[1200px] mx-auto px-gutter py-section-padding border-b border-outline-variant">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
           <div className="md:col-span-6">
-            <SectionLabel>OVERVIEW</SectionLabel>
+            <SectionLabel>IN SHORT</SectionLabel>
             <p className="font-body-main text-[18px] md:text-[20px] text-on-surface leading-relaxed">{service.headline}</p>
           </div>
           <div className="md:col-span-6">
@@ -96,7 +97,7 @@ export default async function ServicePage({ params }) {
             <ul className="flex flex-col gap-4">
               {service.problems.map((p) => (
                 <li key={p} className="flex gap-4 border border-outline-variant p-5">
-                  <span className="material-symbols-outlined text-primary flex-shrink-0" aria-hidden="true">priority_high</span>
+                  <Icon name="priority_high" className="text-primary flex-shrink-0" />
                   <span className="font-body-main text-on-surface-variant leading-relaxed">{p}</span>
                 </li>
               ))}
@@ -109,12 +110,12 @@ export default async function ServicePage({ params }) {
       <section className="max-w-[1200px] mx-auto px-gutter py-section-padding border-b border-outline-variant">
         <SectionLabel>WHAT YOU GET</SectionLabel>
         <h2 className="font-headline-md text-[32px] md:text-headline-md text-on-surface mb-16 max-w-3xl">
-          {service.shortName}, built for real business use.
+          What is included
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {service.deliverables.map((d) => (
             <div key={d.title} className="border border-outline-variant p-8 bg-surface-container-lowest">
-              <span className="material-symbols-outlined text-primary text-[32px] mb-4 block" aria-hidden="true">{d.icon}</span>
+              <Icon name={d.icon} className="text-primary text-[32px] mb-4 block" />
               <h3 className="font-body-main font-bold text-on-surface text-lg mb-2">{d.title}</h3>
               <p className="font-body-main text-[14px] text-on-surface-variant leading-relaxed">{d.desc}</p>
             </div>
@@ -135,7 +136,7 @@ export default async function ServicePage({ params }) {
           <h2 className="font-headline-md text-2xl font-bold mb-4">{section.heading}</h2>
           <p className="font-body-main text-on-surface-variant leading-relaxed">{section.text}</p>
         </div>)}
-        <h2 className="font-headline-md text-2xl font-bold mb-4">Compare your first-release scope</h2>
+        <h2 className="font-headline-md text-2xl font-bold mb-4">What a first release can cover</h2>
         <ScopeTable {...service.comparison} />
       </section>
       <RelatedProjects ids={service.relatedProjects} />
@@ -144,7 +145,7 @@ export default async function ServicePage({ params }) {
       <FaqSection faqs={service.faqs} heading={`${service.shortName}: common questions`} />
       {service.relatedGuides?.length > 0 && (
         <section className="max-w-[1200px] mx-auto px-gutter py-12 border-b border-outline-variant">
-          <h2 className="font-headline-md text-2xl font-bold mb-6">Plan your freelance project</h2>
+          <h2 className="font-headline-md text-2xl font-bold mb-6">Guides</h2>
           <ul className="space-y-4">
             {service.relatedGuides.map((slug) => guidesData.find((g) => g.slug === slug)).filter(Boolean).map((g) => (
               <li key={g.slug}><Link href={`/guides/${g.slug}`} className="text-primary underline underline-offset-4">{g.title}</Link><p className="text-sm text-on-surface-variant mt-2 max-w-2xl">{g.description}</p></li>
@@ -160,7 +161,7 @@ export default async function ServicePage({ params }) {
           {others.map((s) => (
             <li key={s.slug}>
               <Link href={`/services/${s.slug}`} className="inline-flex items-center gap-2 border border-outline-variant px-4 py-3 font-body-main text-[15px] hover:border-on-surface hover:text-primary transition-colors">
-                <span className="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">{s.icon}</span>
+                <Icon name={s.icon} className="text-[18px] text-primary" />
                 {s.name}
               </Link>
             </li>

@@ -18,6 +18,7 @@ Env vars (`.env.local`, and in Vercel → Settings → Environment Variables):
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | was `VITE_SUPABASE_ANON_KEY` |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | optional, Search Console |
 | `NEXT_PUBLIC_BING_SITE_VERIFICATION` | optional, Bing Webmaster |
+| `NEXT_PUBLIC_GA_ID` | optional, GA4 measurement ID. Turns on enquiry tracking |
 
 ## Where things live
 

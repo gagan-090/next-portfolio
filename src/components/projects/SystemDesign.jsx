@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import AnimatedArchitecture from './AnimatedArchitecture';
@@ -55,7 +56,7 @@ export const SystemDesign = ({ overview, mermaidCode, animatedGraph }) => {
     <section className="max-w-[1200px] mx-auto px-gutter py-16 md:py-24 border-t border-outline-variant">
       <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
         <div className="flex items-center gap-3 mb-6">
-          <span className="material-symbols-outlined text-[#2563EB] text-[32px]">architecture</span>
+          <Icon name="architecture" className="text-[#2563EB] text-[32px]" />
           <h2 className="font-headline-md text-3xl md:text-5xl font-bold text-on-surface tracking-tighter">System Architecture</h2>
         </div>
         

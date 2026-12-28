@@ -1,5 +1,6 @@
 'use client';
 
+import Icon from '@/components/ui/Icon';
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -236,7 +237,7 @@ const CaseStudyHeader = ({ num, title, subtitle, heroSrc, heroAlt, techType, git
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 font-label-mono text-[11px] uppercase tracking-widest text-on-surface hover:text-primary transition-colors border border-outline-variant px-4 py-2 hover:border-primary bg-surface-container"
             >
-              <span className="material-symbols-outlined text-[16px]">code</span>
+              <Icon name="code" className="text-[16px]" />
               View on GitHub
             </a>
           </div>
@@ -295,7 +296,7 @@ const NextProjectCTA = ({ label, to }) => (
       <p className="font-label-mono text-label-mono mb-4 md:mb-6 uppercase tracking-[0.3em] text-white/50">Next Project</p>
       <h2 className="font-headline-md text-xl md:text-[2.5rem] font-bold mb-6 md:mb-10 text-white leading-tight">{label}</h2>
       <Link href={to} className="inline-flex items-center gap-3 font-body-main text-lg md:text-2xl italic hover:text-primary transition-colors text-white">
-        View Case Study <span className="material-symbols-outlined">arrow_forward</span>
+        View Case Study <Icon name="arrow_forward" className="" />
       </Link>
     </motion.div>
   </section>
@@ -306,7 +307,7 @@ const FeatureCards = ({ cards, cols = 3 }) => (
   <div className={`grid grid-cols-1 ${cols === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3'} gap-4 md:gap-8`}>
     {cards.map(({ icon, title, desc }) => (
       <div key={title} className="p-5 md:p-8 border border-outline-variant bg-surface-container-lowest">
-        <span className="material-symbols-outlined text-primary mb-3 md:mb-4 text-[28px] md:text-[32px] block">{icon}</span>
+        <Icon name={icon} className="text-primary mb-3 md:mb-4 text-[28px] md:text-[32px] block" />
         <h3 className="font-body-main font-bold mb-2 text-on-surface text-sm md:text-base">{title}</h3>
         <p className="text-xs md:text-sm text-on-surface-variant leading-relaxed">{desc}</p>
       </div>
@@ -341,7 +342,7 @@ const FeatureWithPhone = ({ heading, lead, bullets, phoneSrc, phoneAlt, phoneLab
         <div className="space-y-5 md:space-y-8">
           {bullets.map(({ icon, title, desc }) => (
             <div key={title} className="flex items-start gap-3 md:gap-4">
-              <span className="material-symbols-outlined text-primary text-[22px] md:text-[28px] flex-shrink-0 mt-0.5">{icon}</span>
+              <Icon name={icon} className="text-primary text-[22px] md:text-[28px] flex-shrink-0 mt-0.5" />
               <div>
                 <h4 className="font-bold text-on-surface text-sm md:text-base mb-1">{title}</h4>
                 <p className="text-xs md:text-sm text-on-surface-variant leading-relaxed">{desc}</p>
@@ -481,7 +482,7 @@ const HashKartDetail = ({ projectInfo }) => (
     ]} />
     <BriefSection
       heading="Full-Stack E-Commerce Engine"
-      lead="HashKart was built to deliver lightning-fast item browsing and instant Razorpay transactions for millions of retail buyers."
+      lead="HashKart was built to deliver lightning-fast item browsing and instant Razorpay transactions for retail buyers."
       body="Modern digital shoppers expect seamless rendering and immediate checkout confirmation. HashKart fulfills this expectation through a high-performance rendering stack. It supports real-time multi-resolution image rendering galleries, seamless checkout configurations via Razorpay API integrations, and robust real-time synchronization with a blazing fast Rust-based analytics inventory backend."
     />
 
@@ -565,7 +566,7 @@ const TruckMitrDetail = ({ projectInfo }) => (
           { icon: 'school', title: 'Training & Safety', desc: 'Access to driver training programs, safety protocols, and welfare support structures specifically for road operatives.' },
         ].map(({ icon, title, desc }) => (
           <motion.div key={title} variants={fadeUp} className="p-5 md:p-6 border border-outline-variant bg-surface-container-lowest">
-            <span className="material-symbols-outlined text-primary mb-3 md:mb-4 text-[36px] md:text-[40px] block">{icon}</span>
+            <Icon name={icon} className="text-primary mb-3 md:mb-4 text-[36px] md:text-[40px] block" />
             <h3 className="font-body-main font-bold text-base md:text-lg italic mb-2 text-on-surface">{title}</h3>
             <p className="text-xs md:text-sm text-on-surface-variant leading-relaxed">{desc}</p>
           </motion.div>
@@ -574,39 +575,37 @@ const TruckMitrDetail = ({ projectInfo }) => (
     </section>
 
     <SystemDesign overview={projectInfo.systemDesignOverview} mermaidCode={projectInfo.mermaidFlow} imageSrc={projectInfo.architectureImage} animatedGraph={projectInfo.animatedGraph} />
-    <NextProjectCTA label="TMConnact: Logistics Sync" to="/projects/TMConnact" />
+    <NextProjectCTA label="TMConnect: Telecalling CRM" to="/projects/tmconnect" />
   </motion.div>
 );
 
 /* ════════════════════════════════════════
-   TMCONNACT DETAIL
+   TMCONNECT DETAIL
 ════════════════════════════════════════ */
-const TMConnactDetail = ({ projectInfo }) => (
+const TMConnectDetail = () => (
   <motion.div initial="hidden" animate="visible" variants={staggerContainer} className="w-full">
     <CaseStudyHeader
       num="Case Study 05"
-      title={"TMConnact:\nLow-Latency Logistics Sync"}
-      subtitle="Real-time sync bridging system for dispatcher networks over lightweight sockets and SMS."
+      title={"TMConnect:\nCRM for Calling & Field Teams"}
+      subtitle="A Flutter CRM that gives telecallers, field agents and managers each the screen they need."
       techType="Flutter"
     />
     <StatsRow stats={[
-      { label: 'Role', value: 'Lead Flutter Developer' },
-      { label: 'Duration', value: '3 Months' },
-      { label: 'Platforms', value: 'Android, iOS & Web' },
-      { label: 'Key Tech', value: 'Flutter, Riverpod, WebSockets' },
+      { label: 'Role', value: 'Flutter Developer' },
+      { label: 'Duration', value: 'Under 3 months' },
+      { label: 'Platforms', value: 'Cross-platform' },
+      { label: 'Key Tech', value: 'Flutter' },
     ]} />
     <BriefSection
-      heading="Low Connectivity Bridging"
-      lead="TMConnact acts as a critical link in the transport network, solving live synchronization in extreme off-grid environments."
-      body="Logistics coordinators operating on highways or remote dispatch centers often suffer from severe internet outages. TMConnact addresses this by employing a dual-channel real-time sync structure. The primary synchronization pipeline functions over high-speed lightweight websockets, while the automated standby system operates over encrypted SMS channels to broadcast telemetry even when completely offline."
+      heading="One record, three kinds of user"
+      lead="Telecallers, field agents and managers look at the same customers for different reasons."
+      body="A telecaller needs the next number and a quick way to log what was said. A field agent needs today’s visits. A manager needs to see progress without asking anyone for a report. TMConnect was built from scratch around those three jobs, with role-based dashboards that show each person only what is relevant to them."
     >
       <FeatureCards cols={2} cards={[
-        { icon: 'sync_alt', title: 'Dynamic Websockets', desc: 'Continuous lightweight client-server telemetry transmission with auto reconnection protocol.' },
-        { icon: 'cell_tower', title: 'SMS Fallback Sync', desc: 'Binary payload compression algorithm enabling data broadcasts over network standard SMS protocols.' },
+        { icon: 'support_agent', title: 'For telecallers', desc: 'A working list and call outcomes, without moving between spreadsheets and chat.' },
+        { icon: 'group', title: 'For field agents and managers', desc: 'Separate dashboards by role, so access and screens match the job.' },
       ]} />
     </BriefSection>
-
-    <SystemDesign overview={projectInfo.systemDesignOverview} mermaidCode={projectInfo.mermaidFlow} imageSrc={projectInfo.architectureImage} animatedGraph={projectInfo.animatedGraph} />
     <NextProjectCTA label="HRMS & CRM: Enterprise Suite" to="/projects/hrms-crm" />
   </motion.div>
 );
@@ -632,10 +631,10 @@ const HRMSDetail = ({ projectInfo }) => (
     <BriefSection
       heading="The Brief"
       lead="The objective was to deconstruct fragmented enterprise silos and reconstruct a unified platform for leave, payroll, and attendance management."
-      body='Large-scale enterprises often struggle with "data ghosts"—discrepancies between HR attendance records and payroll systems. We were tasked with building a source of truth that could handle thousands of concurrent requests while maintaining a surgical level of precision in reporting.'
+      body='Growing companies often struggle with "data ghosts"—discrepancies between HR attendance records and payroll systems. The app was built as one source of truth for both.'
     >
       <FeatureCards cols={2} cards={[
-        { icon: 'group_add', title: 'Unified Workforce', desc: 'Centralizing 5,000+ employee records into a single, real-time synchronized database.' },
+        { icon: 'group_add', title: 'Unified Workforce', desc: 'Employee records, attendance and leave in one place.' },
         { icon: 'account_balance_wallet', title: 'Automated Payroll', desc: 'Eliminating manual data entry by bridging attendance logs with financial payouts.' },
       ]} />
     </BriefSection>
@@ -658,7 +657,7 @@ const ProjectDetail = ({ projectId }) => {
         <div className="max-w-[1200px] mx-auto px-gutter pt-8">
           <div className="bg-[#f0f4f8] border-l-4 border-[#2563EB] p-6 rounded-r-lg">
             <h2 className="font-label-mono text-xs uppercase tracking-widest text-[#2563EB] mb-2 flex items-center gap-2">
-              <span className="material-symbols-outlined text-[16px]" aria-hidden="true">smart_toy</span>
+              <Icon name="smart_toy" className="text-[16px]" />
               Project Summary
             </h2>
             <p className="font-body-main text-sm text-on-surface-variant leading-relaxed">
@@ -679,7 +678,7 @@ const ProjectDetail = ({ projectId }) => {
       {projectId === 'glowcart'  && <GlowCartDetail projectInfo={projectInfo} />}
       {projectId === 'hashkart'  && <HashKartDetail projectInfo={projectInfo} />}
       {projectId === 'truckmitr' && <TruckMitrDetail projectInfo={projectInfo} />}
-      {projectId === 'TMConnact' && <TMConnactDetail projectInfo={projectInfo} />}
+      {projectId === 'tmconnect' && <TMConnectDetail />}
       {projectId === 'hrms-crm'  && <HRMSDetail projectInfo={projectInfo} />}
 
       {projectInfo.faqs?.length > 0 && (

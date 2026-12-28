@@ -16,7 +16,7 @@ export const Footer = () => {
             <img src="/favicon.svg" alt="GS Logo" width={48} height={48} className="h-12 w-auto" />
           </Link>
           <p className="font-body-main text-[14px] text-on-surface-variant max-w-[280px] mb-4">
-            Available for freelance projects only. Full stack developer building mobile apps, websites, CRM, ERP and SaaS products for clients in India and worldwide.
+            Freelance app developer in Noida, India. Logistics apps, mobile apps, websites, CRM and SaaS products.
           </p>
           <p className="font-label-mono text-[11px] text-on-surface-variant">© {new Date().getFullYear()} GAGAN SHUKLA. BUILT WITH PRECISION.</p>
         </div>
@@ -35,7 +35,7 @@ export const Footer = () => {
         </nav>
 
         <nav aria-label="Freelance services by location" className="flex flex-col gap-4">
-          <span className="font-label-mono text-[11px] text-on-surface-variant uppercase tracking-widest">Project locations</span>
+          <span className="font-label-mono text-[11px] text-on-surface-variant uppercase tracking-widest">Countries</span>
           <ul className="flex flex-col gap-2">
             {locationsData.map((l) => (
               <li key={l.slug}>
@@ -56,7 +56,6 @@ export const Footer = () => {
             <Link className={linkClass} href="/experience">Experience</Link>
             <Link className={linkClass} href="/resume">Resume</Link>
             <Link className={linkClass} href="/guides">Guides</Link>
-            <Link className={linkClass} href="/locations">City directory</Link>
             <Link className={linkClass} href="/blog">Blog</Link>
             <Link className={linkClass} href="/contact">Contact</Link>
           </div>
@@ -65,7 +64,7 @@ export const Footer = () => {
         <div className="flex flex-col gap-4">
           <span className="font-label-mono text-[11px] text-on-surface-variant uppercase tracking-widest">Get in touch</span>
           <a href={`mailto:${site.email}`} className="font-body-main text-[14px] text-on-surface hover:text-primary">{site.email}</a>
-          <a href={site.whatsapp} className="font-body-main text-[14px] text-on-surface hover:text-primary">WhatsApp project enquiries</a>
+          <a href={site.whatsapp} className="font-body-main text-[14px] text-on-surface hover:text-primary">WhatsApp</a>
           <div className="flex gap-4">
             <a aria-label="LinkedIn" className="w-10 h-10 border border-outline-variant flex items-center justify-center hover:bg-on-surface hover:text-white transition-all duration-200" href={site.linkedin} target="_blank" rel="noopener noreferrer">
               <LinkedinIcon size={20} strokeWidth={1.5} />
