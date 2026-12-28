@@ -92,6 +92,14 @@ export default async function GuidePage({ params }) {
                 {s.body.map((b, i) => <Block key={i} block={b} />)}
               </section>
             ))}
+            {guide.sources && (
+              <section>
+                <h2 className="font-headline-md text-xl font-bold text-on-surface mt-12 mb-4">Sources</h2>
+                <ul className="list-disc pl-6 space-y-2 text-[15px] text-on-surface-variant">
+                  {guide.sources.map((x) => <li key={x.href}><a href={x.href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">{x.text}</a></li>)}
+                </ul>
+              </section>
+            )}
           </div>
           <aside className="flex flex-col gap-8">
             <nav aria-label="On this page" className="lg:sticky lg:top-28">

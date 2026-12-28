@@ -99,9 +99,10 @@ export const servicesData = [
     ],
     "relatedGuides": [
       "logistics-app-development-requirements",
-      "choose-best-freelance-developer",
-      "freelance-software-development-cost",
-      "plan-custom-software-project"
+      "offline-driver-app",
+      "proof-of-delivery-app",
+      "e-way-bill-transport-app",
+      "freelance-software-development-cost"
     ],
     "faqs": [
       {
@@ -174,7 +175,8 @@ export const servicesData = [
       "bid management software development",
       "tender management system developer",
       "procurement software developer",
-      "custom bidding software"
+      "custom bidding software",
+      "bid management software for IT services"
     ],
     "intro": "I build bid management systems for companies that tender regularly and are tired of tracking deadlines in spreadsheets. The system keeps each opportunity, its documents, its approvals and its submission date together, so nobody finds out on the last afternoon that a certificate has expired or a signature is missing.",
     "problems": [
@@ -239,6 +241,10 @@ export const servicesData = [
       {
         "q": "Can tenders be imported automatically?",
         "a": "Sometimes. It depends on whether the portal offers a feed or an export and what its terms allow. I check the portals you use before promising automation, and design manual entry to be fast either way."
+      },
+      {
+        "q": "Do you build bid software for IT services companies?",
+        "a": "Yes. IT services bids reuse a lot: case studies, team CVs, security answers and rate cards. The system keeps an approved library of each, so a new response starts from current material and not from last year’s document."
       }
     ],
     "buyerSections": [
@@ -291,10 +297,9 @@ export const servicesData = [
     "metaTitle": "Freelance Flutter & React Native Developer | Gagan Shukla",
     "metaDescription": "Freelance Flutter and React Native developer in India. Android and iOS apps with offline sync, payments, maps and push, through to store release.",
     "relatedGuides": [
-      "choose-best-freelance-developer",
-      "logistics-app-development-requirements",
-      "freelance-software-development-cost",
-      "plan-custom-software-project"
+      "flutter-vs-react-native-for-business",
+      "offline-driver-app",
+      "freelance-software-development-cost"
     ],
     "keywords": [
       "Mobile App Development Services",
@@ -796,8 +801,9 @@ export const servicesData = [
     },
     "cta": "Send your operations brief",
     "relatedGuides": [
-      "freelance-software-development-cost",
-      "plan-custom-software-project"
+      "e-way-bill-transport-app",
+      "plan-custom-software-project",
+      "freelance-software-development-cost"
     ]
   },
   {
@@ -1302,7 +1308,7 @@ export const servicesData = [
     },
     "cta": "Send your automation brief",
     "relatedGuides": [
-      "freelance-software-development-cost",
+      "ai-chatbot-cost",
       "plan-custom-software-project"
     ]
   }

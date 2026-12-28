@@ -27,6 +27,9 @@ export async function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
 }
 
+// Search results cut descriptions at about 155 characters, so end on a whole word.
+const clip = (text = '') => (text.length <= 155 ? text : `${text.slice(0, 152).replace(/\s+\S*$/, '').replace(/[,;:.]$/, '')}...`);
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const blog = await getPost(slug);
@@ -34,7 +37,7 @@ export async function generateMetadata({ params }) {
 
   const meta = pageMetadata({
     title: blog.meta_title || blog.title,
-    description: blog.meta_description || blog.excerpt,
+    description: clip(blog.meta_description || blog.excerpt),
     path: `/blog/${slug}`,
     type: 'article',
     keywords: blog.category?.name ? [`${blog.category.name} tutorial`, `${blog.category.name} development`] : [],
@@ -47,6 +50,8 @@ export async function generateMetadata({ params }) {
     authors: [blog.author?.full_name || site.name],
     section: blog.category?.name,
   };
+  const title = blog.meta_title || blog.title;
+  meta.title = { absolute: title.length <= 45 ? `${title} | Gagan Shukla` : title };
   return meta;
 }
 

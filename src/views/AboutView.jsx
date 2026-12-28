@@ -5,7 +5,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import nanoBananaDev from '../assets/nano_banana_dev.png';
+import authorPhoto from '../assets/author.png';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -53,7 +53,7 @@ export const About = () => {
   ];
 
   return (
-    <div className="w-full bg-white select-none">
+    <div className="w-full bg-white">
 
       {/* Section 1: Introduction */}
       <section className="max-w-[1200px] mx-auto px-gutter pt-12 md:pt-20 pb-section-padding">
@@ -99,10 +99,10 @@ export const About = () => {
           </motion.div>
 
           <motion.div variants={fadeUp} className="md:col-span-5 flex items-center justify-center">
-            <div className="relative w-full aspect-[4/5] border border-outline-variant overflow-hidden bg-surface-container">
+            <div className="relative w-full aspect-square border border-outline-variant overflow-hidden bg-surface-container">
               <Image
-                src={nanoBananaDev}
-                alt="Gagan Shukla's app development workspace"
+                src={authorPhoto}
+                alt="Gagan Shukla, app developer in Noida, India"
                 fill
                 sizes="(min-width: 768px) 460px, 100vw"
                 placeholder="blur"

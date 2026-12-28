@@ -11,7 +11,7 @@ import { fadeUp } from '../utils/animations';
 
 export const Experience = () => {
   return (
-    <div className="w-full bg-white select-none">
+    <div className="w-full bg-white">
       {/* Header */}
       <section className="max-w-[1200px] mx-auto px-gutter pt-12 pb-stack-lg border-b border-outline-variant">
         <motion.div 
@@ -61,7 +61,7 @@ export const Experience = () => {
             </div>
 
             {/* Right Column Contributions */}
-            <div className="md:col-span-8 md:border-l border-outline-variant md:pl-12 py-4 select-none">
+            <div className="md:col-span-8 md:border-l border-outline-variant md:pl-12 py-4">
               <ul className="space-y-6 font-body-main text-body-main text-on-surface-variant leading-relaxed">
                 {job.contributions.map((bullet, bIdx) => (
                   <li key={bIdx} className="flex gap-4">

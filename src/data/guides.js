@@ -1156,6 +1156,643 @@ export const guidesData = [
     ],
     "intro": "Start with Zoho, HubSpot or Salesforce unless your sales process cannot fit inside them. A custom CRM pays off when per-user fees keep growing, when field staff need a simple phone app, or when your team already works around the CRM in spreadsheets.",
     "updated": "2026-12-28"
+  },
+  {
+    "slug": "offline-driver-app",
+    "title": "How a Driver App Should Work When There Is No Signal",
+    "metaTitle": "Offline Driver App: How It Should Work | Gagan Shukla",
+    "description": "How to design a driver app that survives dead zones: what to store on the phone, how syncing works, conflicts between users, and tests before launch.",
+    "keywords": [
+      "offline driver app",
+      "offline first logistics app",
+      "driver app no internet",
+      "sync queue mobile app"
+    ],
+    "published": "2026-12-28",
+    "readingTime": 6,
+    "relatedServices": [
+      "logistics-app-development",
+      "mobile-app-development"
+    ],
+    "sections": [
+      {
+        "heading": "Save on the phone first, send second",
+        "body": [
+          {
+            "type": "p",
+            "text": "The common mistake is to send each tap straight to the server and show an error if it fails. The driver taps again, gives up or calls the office. In an offline-first app the tap is written to a small database on the phone, usually SQLite, and the screen moves on at once. Sending is a separate job that runs in the background."
+          },
+          {
+            "type": "p",
+            "text": "This has a useful side effect. The app also feels faster when the signal is good, because the driver never waits for the network."
+          }
+        ]
+      },
+      {
+        "heading": "Decide what must work offline",
+        "body": [
+          {
+            "type": "p",
+            "text": "Not everything can. Go through each action and put it in one of three groups before anyone designs a screen."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Action",
+              "Offline?",
+              "Why"
+            ],
+            "rows": [
+              [
+                "See today’s trips and addresses",
+                "Yes",
+                "Download at the start of the shift"
+              ],
+              [
+                "Mark arrived, loaded or delivered",
+                "Yes",
+                "Save with the time it actually happened"
+              ],
+              [
+                "Take a delivery photo or signature",
+                "Yes",
+                "Queue the file and upload it later"
+              ],
+              [
+                "Accept a new load",
+                "No",
+                "Two drivers could accept the same load"
+              ],
+              [
+                "Take an online payment",
+                "No",
+                "The bank has to confirm it"
+              ],
+              [
+                "Navigate to a stop",
+                "Partly",
+                "Hand over to a maps app with offline areas saved"
+              ]
+            ],
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "heading": "The four details that cause most bugs",
+        "body": [
+          {
+            "type": "ul",
+            "items": [
+              "Two times, not one. Store when the driver tapped and when the server received it. Reports should use the first, and the office should be able to see the gap.",
+              "A unique ID for every action, created on the phone. If the same update is sent twice after a weak connection, the server recognises it and ignores the copy.",
+              "Order. A “delivered” update must not arrive before “loaded”. Send the queue in sequence for each trip.",
+              "Photos. Compress them before saving and upload them separately from the status, so a large file never holds up a small, urgent message."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "When two people change the same trip",
+        "body": [
+          {
+            "type": "p",
+            "text": "A driver marks a trip delivered in a dead zone while the office cancels it. Someone has to win, and the rule is a business decision, not a technical one. A sensible starting point is that the driver’s record of physical events stands, while the office controls assignments and prices. Anything that breaks the rule goes to a short list for a person to settle."
+          }
+        ]
+      },
+      {
+        "heading": "Show the driver what is pending",
+        "body": [
+          {
+            "type": "p",
+            "text": "Drivers trust an app that is honest. A small label such as “3 updates waiting” is enough, along with a clear sign when everything has been sent. Never show a green tick for something that has only been saved locally, because the driver will uninstall the app after the first argument with the office."
+          }
+        ]
+      },
+      {
+        "heading": "Tests to run before you accept the app",
+        "body": [
+          {
+            "type": "ul",
+            "items": [
+              "Turn on aeroplane mode, complete a whole trip, then reconnect. Is everything correct, in order and with the original times?",
+              "Kill the app halfway through an upload and reopen it.",
+              "Restart the phone while updates are waiting.",
+              "Use it on a very slow connection, which breaks more apps than no connection does.",
+              "Fill the phone’s storage and try to take a delivery photo.",
+              "Set the phone’s clock wrong and see what the report shows."
+            ]
+          },
+          {
+            "type": "tip",
+            "text": "Ask your developer to run the aeroplane-mode trip in front of you at the first milestone. If it fails there, it is cheap to fix. After launch it is not."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can a driver app work fully offline?",
+        "a": "Most of the daily work can: viewing trips, updating status, taking photos and collecting signatures. Accepting shared loads and online payments need a connection, because the server has to confirm them."
+      },
+      {
+        "q": "How long can data stay on the phone before syncing?",
+        "a": "As long as the phone has storage, so days are possible. In practice, set a limit after which the app warns the driver and the office, because an old unsent update usually means something is wrong."
+      },
+      {
+        "q": "Does offline support make an app more expensive?",
+        "a": "Yes, it adds real work to design, sync and testing. It is much cheaper to include from the start than to add later, because it changes how the whole app stores data."
+      },
+      {
+        "q": "Does live tracking work without internet?",
+        "a": "No, but the phone can record its GPS position without internet and send the route once it reconnects. The office sees a gap that fills in later."
+      }
+    ],
+    "intro": "A driver app should treat no signal as normal, not as an error. The day’s trips live on the phone, every action is saved there first, and a queue sends it to the office when the connection returns. TruckMitr is built on this pattern, because Indian highways have long stretches without coverage.",
+    "updated": "2026-12-28"
+  },
+  {
+    "slug": "proof-of-delivery-app",
+    "title": "Proof of Delivery App: What to Capture So Disputes End Quickly",
+    "metaTitle": "Proof of Delivery App: What to Capture | Gagan Shukla",
+    "description": "What a proof of delivery app should record, how to handle refusals and partial deliveries, and when to buy a ready-made app instead of building one.",
+    "keywords": [
+      "proof of delivery app",
+      "electronic proof of delivery",
+      "ePOD app development",
+      "delivery signature app"
+    ],
+    "published": "2026-12-28",
+    "readingTime": 6,
+    "relatedServices": [
+      "logistics-app-development",
+      "mobile-app-development",
+      "web-development"
+    ],
+    "sections": [
+      {
+        "heading": "The minimum record",
+        "body": [
+          {
+            "type": "table",
+            "headers": [
+              "Capture",
+              "What it proves",
+              "Watch out for"
+            ],
+            "rows": [
+              [
+                "Receiver’s name and phone number",
+                "Who took responsibility",
+                "Let the driver pick from earlier contacts to save typing"
+              ],
+              [
+                "Photo of the goods at the drop point",
+                "Condition and place",
+                "Require it inside the app, not from the gallery"
+              ],
+              [
+                "Signature or one-time code",
+                "Agreement by the receiver",
+                "A code sent to the customer is harder to fake"
+              ],
+              [
+                "Time and GPS position",
+                "When and where",
+                "Store the accuracy too, since GPS drifts near tall buildings"
+              ],
+              [
+                "Quantity received",
+                "Full or partial delivery",
+                "Ask for the count, not just a yes or no"
+              ]
+            ],
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "heading": "Plan for deliveries that go wrong",
+        "body": [
+          {
+            "type": "p",
+            "text": "Apps are usually designed for the perfect delivery, and those are not the ones that cause disputes. Each of these needs its own short path with a reason and a photo:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "The customer refuses some or all of the goods.",
+              "Nobody is there.",
+              "Part of the load is damaged.",
+              "The address or contact is wrong.",
+              "The receiver will not sign.",
+              "The driver leaves goods with security or a neighbour."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "If the app only has a “Delivered” button, drivers will press it for all of these. Your records will look tidy and be wrong."
+          }
+        ]
+      },
+      {
+        "heading": "Make the record trustworthy",
+        "body": [
+          {
+            "type": "p",
+            "text": "A customer will only accept your proof if it could not have been altered after the complaint. Lock the record once it is submitted, keep corrections as separate entries with a name and time, and give the customer a link or PDF the same day. A record shared on the day of delivery is far more convincing than one produced a month later."
+          }
+        ]
+      },
+      {
+        "heading": "Link it to the invoice",
+        "body": [
+          {
+            "type": "p",
+            "text": "The financial benefit is speed of payment. If the invoice waits for paper to come back from the driver, you are lending your customer money for that whole time. When the delivery record reaches the accounts team the same day, billing can start immediately."
+          }
+        ]
+      },
+      {
+        "heading": "Buy or build?",
+        "body": [
+          {
+            "type": "p",
+            "text": "Good ready-made products exist. Track-POD, Detrack and Onfleet, for example, all offer photo and signature capture, and Track-POD and Detrack also work offline. If you run straightforward deliveries, try one of these first. Building makes sense when proof of delivery is one step in your own system, when your drivers need another language or a much simpler screen, or when per-driver fees no longer make sense at your size."
+          },
+          {
+            "type": "tip",
+            "text": "Run a ready-made app with three drivers for two weeks before deciding to build. Even if you build in the end, you will know exactly what your version has to do differently."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is electronic proof of delivery?",
+        "a": "It is a digital record that goods were received, usually a photo, a name or signature, a time and a location, captured on the driver’s phone in place of a signed paper copy."
+      },
+      {
+        "q": "Is a photo enough as proof of delivery?",
+        "a": "It helps with condition and place, but it does not show who accepted the goods. Combine it with a name and either a signature or a code sent to the customer."
+      },
+      {
+        "q": "How long should delivery records be kept?",
+        "a": "At least as long as a customer can raise a claim or a tax authority can ask for them. That differs by country and contract, so confirm the period with your accountant and set it in the system."
+      },
+      {
+        "q": "Can customers confirm a delivery with an OTP?",
+        "a": "Yes. The customer receives a code by SMS or WhatsApp and reads it to the driver. Have a fallback for customers who cannot receive messages, or the driver will be stuck at the door."
+      }
+    ],
+    "intro": "A proof of delivery app should record who received the goods, when, where and in what condition, as one record that cannot be quietly edited later. A signature alone rarely settles an argument. A photo, a name, a time and a location captured together usually do.",
+    "updated": "2026-12-28",
+    "sources": [
+      {
+        "text": "Track-POD: proof of delivery apps compared",
+        "href": "https://www.track-pod.com/blog/proof-of-delivery-apps/"
+      },
+      {
+        "text": "Detrack: driver app features and offline mode",
+        "href": "https://www.detrack.com/?p=56679"
+      },
+      {
+        "text": "Onfleet: proof of delivery apps for couriers",
+        "href": "https://onfleet.com/blog/proof-of-delivery-apps-couriers/"
+      }
+    ]
+  },
+  {
+    "slug": "e-way-bill-transport-app",
+    "title": "E-Way Bills in a Transport App: What to Track and Automate",
+    "metaTitle": "E-Way Bill Tracking in Transport Apps | Gagan Shukla",
+    "description": "What an Indian transport app should do with e-way bills: vehicle changes, validity countdown, expiry alerts and driver documents, with the rules.",
+    "keywords": [
+      "e-way bill app",
+      "e-way bill tracking software",
+      "transport app India",
+      "e-way bill expiry alert"
+    ],
+    "published": "2026-12-28",
+    "readingTime": 6,
+    "relatedServices": [
+      "logistics-app-development",
+      "erp-development",
+      "crm-development"
+    ],
+    "sections": [
+      {
+        "heading": "The rules your app has to know",
+        "body": [
+          {
+            "type": "p",
+            "text": "An e-way bill has two parts. Part A describes the goods and Part B holds the vehicle details. For road transport, the points that affect software are these:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "The bill is not valid for movement until Part B is filled in. There is an exception for short trips of under 50 km within the same state between the business and the transporter.",
+              "Validity depends on distance. Normal cargo gets one day for the first 200 km, and one more day for each further 200 km or part of it. Over-dimensional cargo gets one day per 20 km.",
+              "The clock starts with the first Part B entry. Changing the vehicle later does not restart it.",
+              "The vehicle can be updated as often as needed while the bill is valid."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Rules and portal interfaces change, and GSTN announced changes to its e-way bill APIs effective from 1 August 2026. Keep the limits in settings that an administrator can edit, not buried in code, and confirm them with your tax adviser."
+          }
+        ]
+      },
+      {
+        "heading": "Worked example: how many days do you get?",
+        "body": [
+          {
+            "type": "table",
+            "headers": [
+              "Trip distance",
+              "Validity, normal cargo"
+            ],
+            "rows": [
+              [
+                "180 km",
+                "1 day"
+              ],
+              [
+                "350 km",
+                "2 days"
+              ],
+              [
+                "620 km",
+                "4 days"
+              ],
+              [
+                "1,400 km",
+                "7 days"
+              ]
+            ],
+            "caption": "One day for each 200 km or part of it."
+          },
+          {
+            "type": "p",
+            "text": "The 620 km row is the one that catches people out. Three full blocks make 600 km, and the last 20 km adds a fourth day."
+          }
+        ]
+      },
+      {
+        "heading": "What the app should do",
+        "body": [
+          {
+            "type": "ul",
+            "items": [
+              "Read the bill number, distance and expiry once, at booking, and attach them to the trip.",
+              "Show the time left on the dispatcher’s trip list, sorted by the bills that expire soonest.",
+              "Warn early. Compare the remaining distance with the remaining time and alert when the truck is unlikely to make it, not only when the bill has expired.",
+              "Tie vehicle changes together. If a dispatcher changes the truck on a trip, the app should ask for the Part B update before the trip can continue.",
+              "Give the driver the current bill, invoice and lorry receipt in one place that opens without internet."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Breakdowns and transfers",
+        "body": [
+          {
+            "type": "p",
+            "text": "This is where money is lost. A truck breaks down at night, the goods move to another vehicle, and nobody updates Part B until morning. Give the driver one button for “vehicle changed” that asks for the new number and a photo, and immediately alerts the person who can update the bill. The office should not have to discover it from a phone call at a checkpost."
+          }
+        ]
+      },
+      {
+        "heading": "Manual entry, file upload or API?",
+        "body": [
+          {
+            "type": "p",
+            "text": "Start simple. Typing the bill number and expiry takes a few seconds per trip and proves whether your team will use the system. Importing files from the portal or your accounting software is the next step. A direct API connection usually goes through a GST Suvidha Provider and brings registration, fees and maintenance, so it is worth it when you handle enough bills each day to save someone hours of work."
+          },
+          {
+            "type": "tip",
+            "text": "Before paying for an API connection, count how many bills expired or needed an urgent vehicle update last month. That number tells you whether alerts alone would solve most of the problem."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How is e-way bill validity calculated?",
+        "a": "For normal cargo by road, you get one day for up to 200 km and one additional day for each further 200 km or part of it. A 350 km trip gets two days. Over-dimensional cargo gets one day per 20 km."
+      },
+      {
+        "q": "Does changing the vehicle extend the e-way bill?",
+        "a": "No. Updating the vehicle in Part B keeps the original validity period. An extension is a separate step for when goods are delayed by something outside the transporter’s control."
+      },
+      {
+        "q": "Can an app generate e-way bills automatically?",
+        "a": "Yes, through the official API, normally with a GST Suvidha Provider. Many small transporters get most of the benefit from tracking and expiry alerts, without generating bills in the app."
+      },
+      {
+        "q": "Do drivers need a printed e-way bill?",
+        "a": "Drivers should be able to produce the bill or its number when asked. Keep a copy in the app that opens offline, and ask your tax adviser whether your routes or customers still call for paper."
+      }
+    ],
+    "intro": "A transport app does not need to replace the e-way bill portal. It needs to stop trucks moving with an expired or incomplete bill. That comes down to three things: link every bill to a trip, show how much validity is left, and make a vehicle change impossible to forget.",
+    "updated": "2026-12-28",
+    "sources": [
+      {
+        "text": "Tally Solutions: e-way bill rules, validity and Part B",
+        "href": "https://tallysolutions.com/gst/eway-bill-rules"
+      },
+      {
+        "text": "TaxGuru: validity rules as on 1 April 2026",
+        "href": "https://taxguru.in/?p=1035112"
+      },
+      {
+        "text": "ClearTax: e-way bill rules and Part B",
+        "href": "https://cleartax.in/s/eway-bill-gst-rules-compliance"
+      },
+      {
+        "text": "ClearTax: modifying e-way bills, with the August 2026 API update",
+        "href": "https://cleartax.in/s/modify-gst-eway-bills"
+      },
+      {
+        "text": "Zoho Books: updating the vehicle number",
+        "href": "https://www.zoho.com/in/books/kb/e-way-bills/update-vehicle-number.html"
+      }
+    ]
+  },
+  {
+    "slug": "ai-chatbot-cost",
+    "title": "What Does an AI Chatbot Cost to Run for a Small Business?",
+    "metaTitle": "AI Chatbot Cost for Small Business | Gagan Shukla",
+    "description": "What an AI chatbot really costs to run: per-conversation platform fees against raw AI model fees, with a worked example at 500 chats a month.",
+    "keywords": [
+      "ai chatbot cost",
+      "chatbot running cost",
+      "custom chatbot vs platform",
+      "ai chatbot price small business"
+    ],
+    "published": "2026-12-28",
+    "readingTime": 5,
+    "relatedServices": [
+      "ai-chatbot-automation",
+      "web-development"
+    ],
+    "sections": [
+      {
+        "heading": "What platforms charge",
+        "body": [
+          {
+            "type": "p",
+            "text": "These were published prices in late 2026. Check the current page before you decide, because this market changes every few months."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Platform",
+              "AI price",
+              "Counted per"
+            ],
+            "rows": [
+              [
+                "HubSpot Customer Agent",
+                "$0.50",
+                "Resolved conversation"
+              ],
+              [
+                "Intercom Fin",
+                "$0.99",
+                "Resolution"
+              ],
+              [
+                "Salesforce Agentforce",
+                "$2.00",
+                "Conversation"
+              ]
+            ],
+            "caption": "AI usage only. Most platforms also charge a monthly or per-seat subscription."
+          },
+          {
+            "type": "p",
+            "text": "Read what counts as a conversation. Some platforms bill for any chat the AI replies to, and others only when it solves the problem. For the same visitors, that difference can double the bill."
+          }
+        ]
+      },
+      {
+        "heading": "What the AI model itself costs",
+        "body": [
+          {
+            "type": "p",
+            "text": "One comparison of current prices puts raw model fees for 1,000 conversations between about $1.35 on a small model and $135 on a large one. Most website bots that answer questions from a set of documents run well on small models. The large ones earn their price on long, complicated requests."
+          }
+        ]
+      },
+      {
+        "heading": "Worked example: 500 conversations a month",
+        "body": [
+          {
+            "type": "table",
+            "headers": [
+              "Option",
+              "AI cost per month",
+              "What else you pay for"
+            ],
+            "rows": [
+              [
+                "Platform at $0.50",
+                "$250",
+                "Subscription"
+              ],
+              [
+                "Platform at $2.00",
+                "$1,000",
+                "Subscription"
+              ],
+              [
+                "Custom bot, small model",
+                "Under $1",
+                "Build, hosting, upkeep"
+              ],
+              [
+                "Custom bot, large model",
+                "About $68",
+                "Build, hosting, upkeep"
+              ]
+            ],
+            "caption": "Calculated from the prices above."
+          },
+          {
+            "type": "p",
+            "text": "The custom rows look unbeatable, and they are not the whole story. You pay once to have it built, and then someone has to update the content, watch the conversations and fix things. At a hundred chats a month, a platform is usually cheaper overall. At several thousand, the per-conversation fee becomes the biggest number on the page."
+          }
+        ]
+      },
+      {
+        "heading": "Costs people forget",
+        "body": [
+          {
+            "type": "ul",
+            "items": [
+              "Preparing the content. A bot is only as good as the answers you give it, and most companies find theirs are out of date.",
+              "WhatsApp message charges, which are billed separately from the AI.",
+              "Reviewing conversations, at least weekly for the first two months.",
+              "Handing over to a person. Someone has to be there when the bot says it does not know."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to keep the bill under control",
+        "body": [
+          {
+            "type": "ul",
+            "items": [
+              "Set a monthly spending limit with the AI provider on the first day.",
+              "Limit how many messages one visitor can send in an hour.",
+              "Answer your ten most common questions with fixed replies, which cost nothing.",
+              "Use a small model first and move up only for the questions it fails."
+            ]
+          },
+          {
+            "type": "tip",
+            "text": "Collect fifty real customer questions before you compare options. Test every platform and every quote against the same fifty."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is it cheaper to build a chatbot or use a platform?",
+        "a": "For low volumes a platform is normally cheaper, because there is no build cost. Building pays off when you have thousands of conversations a month, or when the bot must work inside your own app and systems."
+      },
+      {
+        "q": "How much does the AI itself cost per conversation?",
+        "a": "On a small model, often well under one US cent. Large models can cost ten cents or more for a long conversation. The size of your documents and the length of the chat affect it as well."
+      },
+      {
+        "q": "Can I put a limit on chatbot spending?",
+        "a": "Yes. AI providers let you set usage limits, and a custom bot can also limit messages per visitor. Ask what visitors see when the limit is reached, because it should be a contact form and not an error."
+      },
+      {
+        "q": "Does a chatbot replace support staff?",
+        "a": "It takes over repeated questions and works outside office hours. People are still needed for complaints, exceptions and anything involving judgement, and customers should always be able to reach one."
+      }
+    ],
+    "intro": "There are two very different ways to pay for an AI chatbot. Ready-made platforms often charge $0.50 to $2.00 for every conversation or resolved question. A custom bot pays the AI model directly, which is usually a small fraction of that, but someone has to build and maintain it.",
+    "updated": "2026-12-28",
+    "sources": [
+      {
+        "text": "SumGenius: pricing across 15 chatbot platforms, 2026",
+        "href": "https://sumgenius.ai/blog/ai-chatbot-pricing-2026/"
+      },
+      {
+        "text": "Sobot: AI chatbot pricing models, 2026",
+        "href": "https://www.sobot.io/blog/ai-chatbot-pricing-2026/"
+      },
+      {
+        "text": "Boei: AI chatbot cost breakdown, 2026",
+        "href": "https://boei.help/blog/how-much-does-an-ai-chatbot-cost/"
+      }
+    ]
   }
 ];
 

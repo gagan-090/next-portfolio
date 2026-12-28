@@ -41,6 +41,10 @@
 ## Guides
 - [What a freelance app costs, with budgets buyers posted](https://www.gaganshukla.in/guides/freelance-software-development-cost)
 - [Logistics app requirements checklist](https://www.gaganshukla.in/guides/logistics-app-development-requirements)
+- [How a driver app should work without signal](https://www.gaganshukla.in/guides/offline-driver-app)
+- [Proof of delivery app: what to capture](https://www.gaganshukla.in/guides/proof-of-delivery-app)
+- [E-way bills in a transport app](https://www.gaganshukla.in/guides/e-way-bill-transport-app)
+- [What an AI chatbot costs to run](https://www.gaganshukla.in/guides/ai-chatbot-cost)
 - [How to hire a freelance app developer in India](https://www.gaganshukla.in/guides/hire-freelance-app-developer-india)
 - [How to choose a freelance developer](https://www.gaganshukla.in/guides/choose-best-freelance-developer)
 - [Software project brief template](https://www.gaganshukla.in/guides/plan-custom-software-project)

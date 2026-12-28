@@ -21,6 +21,14 @@ Last changed: 28 December 2026. Older audit: `reports/seo-aeo/2026-10-12/`.
 - Icon names are no longer readable text, and the icon font is about 12 KB instead of about 1.1 MB.
 - GA4 loads when `NEXT_PUBLIC_GA_ID` is set, and records WhatsApp clicks, email clicks and form enquiries.
 
+Second round, same day:
+
+- Next.js upgraded to 16.5.3 for security fixes.
+- New guides: offline driver app, proof of delivery, e-way bills in a transport app, AI chatbot running cost.
+- Icons are self-hosted, so pages no longer load anything from Google Fonts.
+- Text on the site can be selected and copied. Home page sections use real headings.
+- RSS feed at `/feed.xml`, and IndexNow for Bing.
+
 ## Rules to keep
 
 - One page per real topic. Never publish a page made by swapping a city or country name.
@@ -33,4 +41,5 @@ Last changed: 28 December 2026. Older audit: `reports/seo-aeo/2026-10-12/`.
 2. Search Console: resubmit the sitemap. Request indexing for `/`, `/projects`, `/contact`, `/services/logistics-app-development`, `/services/mobile-app-development`, `/services/crm-development`, `/hire/usa`, `/projects/truckmitr`, `/projects/tmconnect` and `/guides/freelance-software-development-cost`.
 3. Create a GA4 property, set `NEXT_PUBLIC_GA_ID` in Vercel, redeploy and mark `generate_lead` as a key event.
 4. Send one real test enquiry. Check that the row reaches `contact_messages` and that the email arrives.
-5. Get links: LinkedIn and GitHub profiles, client sites with permission, Upwork, and useful articles on DEV or LinkedIn.
+5. Run `npm run seo:indexnow` so Bing picks up the changes.
+6. Get links. Drafts are in `reports/off-site-kit.md`.

@@ -38,7 +38,7 @@ const SkillBar = ({ skill, index }) => {
   }, [springValue]);
 
   return (
-    <div ref={ref} className="flex flex-col group select-none relative mb-10 last:mb-0">
+    <div ref={ref} className="flex flex-col group relative mb-10 last:mb-0">
       <div className="flex justify-between items-end mb-3 relative z-10">
         <div>
           <span className="font-headline-sm font-bold text-[16px] text-on-surface block group-hover:text-primary transition-colors duration-300">
@@ -88,7 +88,7 @@ export const Skills = () => {
   const heroOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
   return (
-    <div className="w-full bg-white select-none overflow-hidden">
+    <div className="w-full bg-white overflow-hidden">
 
 
       {/* ════════════════════════════════════════════════════════ */}

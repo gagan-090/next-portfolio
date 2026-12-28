@@ -42,7 +42,7 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
   const heroOpacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
 
   return (
-    <div className="w-full bg-white select-none">
+    <div className="w-full bg-white">
 
       {/* ════════════════════════════════════════════════════════ */}
       {/* SECTION 1 — CINEMATIC HERO                              */}
@@ -268,7 +268,8 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
               02 / SELECTED WORK
             </motion.span>
             <AnimatedText 
-              text="Crafted with Precision" 
+              tag="h2"
+              text="App case studies" 
               splitBy="word" 
               className="font-headline-md text-headline-md text-on-surface"
             />
@@ -321,7 +322,8 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
                 03 / JOURNAL
               </motion.span>
               <AnimatedText 
-                text="Latest Writings" 
+                tag="h2"
+              text="Latest articles" 
                 splitBy="word" 
                 className="font-headline-md text-headline-md text-on-surface"
               />
@@ -484,7 +486,8 @@ export const HomeView = ({ latestBlogs = [], faqs = [] }) => {
               05 / CONNECT
             </motion.span>
             <AnimatedText 
-              text="Let's build the next big thing." 
+              tag="h2"
+              text="Tell me what you want to build." 
               splitBy="word" 
               className="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-[64px] text-on-surface leading-[1.05]"
               stagger={0.1}

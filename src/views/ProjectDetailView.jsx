@@ -651,7 +651,7 @@ const ProjectDetail = ({ projectId }) => {
   const projectInfo = projectsData.find(p => p.id === projectId) || projectsData[0];
 
   return (
-    <div className="pt-8 w-full bg-white select-none overflow-x-hidden">
+    <div className="pt-8 w-full bg-white overflow-x-hidden">
       {/* AI & Recruiter Summary Block */}
       {projectInfo.ai_summary && (
         <div className="max-w-[1200px] mx-auto px-gutter pt-8">

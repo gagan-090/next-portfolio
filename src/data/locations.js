@@ -80,7 +80,7 @@ export const locationsData = [
     ],
     popularServices: ['mobile-app-development', 'logistics-app-development', 'web-development', 'crm-development'],
     relatedProjects: ['truckmitr', 'hrms-crm', 'hashkart'],
-    relatedGuides: ['logistics-app-development-requirements', 'custom-crm-vs-zoho-hubspot-salesforce'],
+    relatedGuides: ['proof-of-delivery-app', 'logistics-app-development-requirements'],
     faqs: [
       { q: 'How much of the UK working day do you overlap with?', a: 'The morning. 9:00 am in London is 2:30 pm in Noida in winter and 1:30 pm in summer, which leaves around four hours when we are both at our desks.' },
       { q: 'Can you take over an app another developer started?', a: 'Yes. I start with a short paid review of the code, how it is deployed and the open bugs, then tell you what is worth keeping before quoting the rest.' },
@@ -166,7 +166,7 @@ export const locationsData = [
     ],
     popularServices: ['mobile-app-development', 'logistics-app-development', 'crm-development', 'hrms-software-development'],
     relatedProjects: ['truckmitr', 'hrms-crm', 'tmconnect'],
-    relatedGuides: ['logistics-app-development-requirements', 'plan-custom-software-project'],
+    relatedGuides: ['offline-driver-app', 'logistics-app-development-requirements'],
     faqs: [
       { q: 'What hours do we share if I am in Sydney?', a: 'Your afternoon. 1:00 pm in Sydney is 8:30 am in Noida during standard time and 7:30 am during daylight saving, so we can talk before you finish for the day.' },
       { q: 'Can a field app work offline for a whole shift?', a: 'Yes, if that is planned from the start. Jobs download at the beginning of the shift, work is saved on the phone, and everything uploads when there is signal, with a clear list of what is still waiting.' },
@@ -209,7 +209,7 @@ export const locationsData = [
     ],
     popularServices: ['logistics-app-development', 'mobile-app-development', 'web-development', 'erp-development'],
     relatedProjects: ['truckmitr', 'tmconnect', 'hrms-crm'],
-    relatedGuides: ['logistics-app-development-requirements', 'freelance-software-development-cost'],
+    relatedGuides: ['offline-driver-app', 'freelance-software-development-cost'],
     faqs: [
       { q: 'What is the time difference between South Africa and India?', a: 'India is three hours and thirty minutes ahead of South Africa all year. 9:00 am in Johannesburg is 12:30 pm in Noida, which gives us about five shared working hours.' },
       { q: 'Can you connect to our vehicle tracking provider?', a: 'If the provider offers an API or data feed, yes. Send me the provider name and your contract contact, because access often has to be switched on by them before any development starts.' },
@@ -246,7 +246,7 @@ export const locationsData = [
     ],
     popularServices: ['logistics-app-development', 'crm-development', 'hrms-software-development', 'erp-development'],
     relatedProjects: ['truckmitr', 'tmconnect', 'hrms-crm'],
-    relatedGuides: ['custom-crm-vs-zoho-hubspot-salesforce', 'hire-freelance-app-developer-india'],
+    relatedGuides: ['e-way-bill-transport-app', 'custom-crm-vs-zoho-hubspot-salesforce'],
     faqs: [
       { q: 'Are you a freelancer or an app development company in Noida?', a: 'A freelancer. You talk to the person who writes the code, and there is no sales team in between. For work that needs several developers at the same time, an agency may suit you better, and I will say so.' },
       { q: 'Do you build apps in Hindi?', a: 'Yes. Hindi and other Indian languages can be offered alongside English, with a language switch in the app. Give me the wording your drivers or staff actually use, not a formal translation.' },

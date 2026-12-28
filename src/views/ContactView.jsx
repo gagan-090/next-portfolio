@@ -84,7 +84,7 @@ export const Contact = () => {
   };
 
   return (
-    <div className="w-full bg-white select-none">
+    <div className="w-full bg-white">
       {/* Hero Header */}
       <section className="max-w-[1200px] mx-auto px-gutter pt-12 pb-stack-lg border-b border-outline-variant">
         <motion.div
